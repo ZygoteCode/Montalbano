@@ -1,0 +1,660 @@
+{
+  "leakosint": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {},
+      "size": 0,
+      "took": 221
+    }
+  },
+  "osintcat_phone": {
+    "data": {
+      "account_aggregates": {
+        "business": {
+          "jobs_and_employment": {
+            "checked": 0,
+            "registered": 0
+          },
+          "money_transfer_remittance": {
+            "checked": 2,
+            "registered": 0
+          },
+          "science_and_education": {
+            "checked": 1,
+            "registered": 0
+          },
+          "technology": {
+            "checked": 1,
+            "registered": 0
+          },
+          "total_registration": 0
+        },
+        "personal": {
+          "betting_and_gaming": {
+            "checked": 2,
+            "registered": 0
+          },
+          "dating": {
+            "checked": 1,
+            "registered": 0
+          },
+          "delivery": {
+            "checked": 3,
+            "registered": 0
+          },
+          "ecommerce": {
+            "checked": 9,
+            "registered": 0
+          },
+          "email_service": {
+            "checked": 0,
+            "registered": 0
+          },
+          "entertainment": {
+            "checked": 2,
+            "registered": 0
+          },
+          "messenger": {
+            "checked": 2,
+            "registered": 1
+          },
+          "real_estate": {
+            "checked": 1,
+            "registered": 0
+          },
+          "social_media": {
+            "checked": 9,
+            "registered": 1
+          },
+          "technology": {
+            "checked": 1,
+            "registered": 0
+          },
+          "total_registration": 2,
+          "travel": {
+            "checked": 2,
+            "registered": 0
+          }
+        },
+        "total_registration": 2
+      },
+      "cnam_details": {
+        "name": "FUGALLO MARIA"
+      },
+      "id": "69c3f69e-ebd4-48ae-a332-3431b21dfe9e",
+      "phone": 393332775622,
+      "provider_carrier_details": {
+        "carrier": "Vodafone Italia S.p.A.",
+        "country": "IT",
+        "disposable": false,
+        "phone_is_valid": true,
+        "type": "MOBILE"
+      },
+      "risk_scores": {
+        "global_network_score": 25.78
+      },
+      "seon_fraud_history": {
+        "customer_hits": 0,
+        "first_seen": null,
+        "flags": [],
+        "fraudulent_decline_customer_hits": 0,
+        "fraudulent_decline_first_seen": null,
+        "fraudulent_decline_hits": 0,
+        "fraudulent_decline_last_seen": null,
+        "hits": 0,
+        "last_seen": null
+      }
+    },
+    "error": {},
+    "success": true
+  },
+  "breachvip": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "ghosint.breachvip": []
+      },
+      "size": 0,
+      "took": 325
+    }
+  },
+  "xkeyscore_old": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022elasticsearch error: map[error:map[index:leaks index_uuid:_na_ reason:no such index [leaks] resource.id:leaks resource.type:index_or_alias root_cause:[map[index:leaks index_uuid:_na_ reason:no such index [leaks] resource.id:leaks resource.type:index_or_alias type:index_not_found_exception]] type:index_not_found_exception] status:404]. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "osintcat_breach": {
+    "api": "OsintCat",
+    "elapsed_ms": 3529.87,
+    "timestamp": "Dec 11th 12:57",
+    "results_count": 0,
+    "breach_data": [],
+    "_meta": {
+      "plan": "enterprise",
+      "lookups_left": "unlimited"
+    }
+  },
+  "akula": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279ac6dcf25b41d107\u0027,cH: \u0027r5aPs7cgb5f1jqbsyeGCykxiOpZrMlPWL7TJTVWf.Xo-1765475832-1.2.1.1-xsAcH1ACjODG5u50PElIFnooedxFsK34I7jpiGWZkBFHlamMhS5toteRjqUulKI4\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/akula?__cf_chl_tk=qtXtFmiDgj9XIuYOG2IXiyqRJXEKQ2sxBiFPcdjFcIk-1765475832-1.0.1.1-7kYPisSWi8Aavf.mcUIk2BwALuQTjrKqrItneKwOlaQ\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765475832\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/akula?__cf_chl_f_tk=qtXtFmiDgj9XIuYOG2IXiyqRJXEKQ2sxBiFPcdjFcIk-1765475832-1.0.1.1-7kYPisSWi8Aavf.mcUIk2BwALuQTjrKqrItneKwOlaQ\\\u0022,md: \u0027IyqS5iTCgzJyUW32IpPtP7W3gi.loDdSUPYLVh1e3.M-1765475832-1.2.1.1-2APh.Yf2YXTzhs35bJZYlmDFYAc1NUJ6TsOe6jUlddbRlSP7Da4hQqTLU4hekYc44NOiY5dIjEQLnnW0XqgSkXzvGzzrIJoKd8kCFBFmmxJ2Lw2HeJZrDjIh.sHoQPuEFKgYsxSZMXCrrFfLiHO_dO8GtlTqTJbF9HndQ4E_I82RhZDQ6Qua4jQRIGdUDosJoqKhZzNoylxcBxnY8nFYWxpnK6MBughtti7uXbL8KCwiQ.z.MUeMofFXyYfCfoq3eQU_I7X8F_KxKSq_iPZuA..omp6IV23mmzpBoZLk9HAlxC3aelx_0ZA8mkSgEURRJcfUTp8Hn533f73vQpBaD.i74hy2XlfUlMKv8TYX1u5vhP72kDLUH1y736e24ui._6uU0JHM55lka.bbIcaikutiwthde07BifzGMlR2H7.cs_378EdVx1io__eGj5mZ83XyEAFfspqqPyjr2ugEhSRRFXim_VD1z3Sb220ZFjKh5U5T_GMkXAVLi1fO04tXzPKUQf1dhnsbGspCJ6EtIiI.O6DpZHSRgAflqrycG4hR47_Rrk9qodV6LvtZN1.oiZkHfehKGdDWZ_3M9iLZfKM5yXBcGLmqguK2sq4HgnrrOezQAQaWdMTSdJL.VHHGFROT3W_AGJtcOZ8BkkzhbxrOfODJlVEX3aXW3Gz7aYr5Uhpzlbrbl1H5p8KEkNP5.g.7ZLl8tVyiJ6lywwB.kjcx.t1C1kF4jObk0f3SowD5D1Q3vMH89Q18mRiG8gAsQ7KY.a663dBkBGH2ZqTXvujbTsmOMT8rSmAQKqxqD3oLwGsQoY3XTNPkKl0tVT5tdRweKKu92tRGkVHdieqYlA\u0027,mdrd: \u00272MNdG4xkc.Mzoa_PwwZij2TtEZo4cQ_ar1eBUY3WbAE-1765475832-1.2.1.1-1TvZKajdBIT5eWyC_9LE1YxoLBOdsBTFimsuEMt9_jdUxOnzAw3t1jU2iENlrNh5Ol5aRhGmgTlpH2DNikrH23aI2oIgp7KIJ4yvTdXoAs3C9UzMWup9f6B4b4DrZf7ZG4MSy2Ot4dw6kyGy6fV1RJsz9Se_JcCgzNDbwcC4Pb.G09NDw182lhyP5Stlhmd.iLb_zBECHqQrF_EwE.27VqKcoTdLXFu6Cji.CNXFhi9yoTFah9nqQ8glpG530WhFjUIUZaTEomUlikf.0RcfMWm1rqMlKj2cH8uiAEOZuLKj0g8oeua6Q2O62wp8E9HHPBxROvAQSiyoe0oBTPwNC9AufRv6dnLLX4.7_PKsQ2bq79yeirqtNQ3W2pCUXlS_hJmtR55lzDmRJVIScUyKUJaUo2DIUHzTrEvJx1lpn1Wul55adxhdgqAEq1kAe0HPw1ZppFVhXOnma.fTkoYgtRalhSlgfrUSIhHXO9gxrN_AOY7jE01rFUl2qjGMKvLffmXfEuxFp_ymYTvQM0EZq.lze2iOP7cHBqfrtLnRdejIJ.9SP0b7lD9PiGxvdZg777aSwtUeUqsqgXm90tTmeYctm28W77DD4myaw8a51B5UAIlHMxA.7GjPMBjU76q8XCQxG8HFKkksQDIisWmmwUDDEoylvYQKXnOBrD2nZGoJn5F_Ilw0qrTsie36ESbt.Aj3j4piwBvfOVjWwnv.e0f3UpLicpez_ZzAWo41DuoF8AchC2lM8ox.Iwom.sGG_GCUWlKO.uxp7Amunboyfq7VC4LFQC9JkNs0CpOf0xQC5CUE.gO7Ctpcr6h65SX9bPaYawTJmJKG_0gUqjl6EyrhrxZsrisNlshGDfAmqglKUipY1kkHn.WJ3Ais.zH4BOxnmU.UzBjWiHA9wpmZu1T6ekwWb7CXO9I7hQkx9iUYqootyWimsjETnSxGgGpVriJFUmaHDectHyF5i6INzOUHh06q94ZgYQXbhlQcgPTqYW62koRyzrABiiIJnZxYEjtkkW5PYaCjVkcQBzq1Fxd7ENvo4o8gVGT3MY4kcE9mDhHKLyXV0T4ZayRsIEGzBxuWBG.YpdobiBAVSqeZOvaw.H77SxWf0MmL6HSDMOtkSfe_xEV_Qi9IxuTFGg_wTg9o5UII2OjFdOK3b5HRfu6aPfoEhOiZATeR9ZfkL3vSUsxUL4fA57qHTuu.OI9eDGxmDvK1Fq6wLuemd4TRdZTCvEgZlQr1fJejJqwli7uV_J2S_qlgwwB.mgvzWe78Fw0Nsx_wFEAipbFlC8OO.ShBgEg4d1b2H3nAEN0.RDcBAfEW0lTXU4YCTULtr7soTnBDZtawqHBE9.767FWddihA9F1PcsShyzITJTtiqLOyn0P6kbmxORpVmVQ2lBrfRT6544UCHhHNzCLtK5tDujPD12XW3YtU3ggGHaiW97JweI3lguaPAAYkK5pQ3sIAr83XLOG1H_fCR3G_qVMwVDO3hon.xIsqWMI4hHQaVBSMgKpvG846fx7weSPaOGzxBc20dKhNElc1vcWEq1IsZrzTvZqMW5UB66Sf6pkm8ZEFEYWl0pTBN3q5fRpmHtX0B8wrQsdTzp8jQG0zl7JlH8Jcz8R1j9zBX4_Gehgw8hzPlC2piY8zTzTLbiglmztnJv9K0SBsANim_LJHYwiVsFmOFMulug7ijztuT8eL2xT2b4Fdvwhnwf5qGJMf2LuZJpHuvfFWTaC0AeFnp.lNFOQwJ3mzK1G6VWsvNaFb9LcuDABrH3F.kpOYM06TGGvShhvhqs4SCxqYTKr_aFPYvUCIHvn65k992_PcPPPQbR9eABaUwRNSdhs_qaPag97LKfFjxdvE5WUl8j592jw3VpNKWvaYl2J2FbQiWa2n6_irZLQk3ZZ1KoEaawZJAornxmyt_kSByOHZRgW7Ho.1Efm7mxfHAc_wzMterk_OiVq0EmffS.I.PUSU.Aa0BQ_oK7is0TLRQVjqDJyMXWKeDdkgTc.RSONk8C9B8UAtyCp6hveGh1oNCXBzP9y_FD0iZvRb.t4w3_D4y5tHnc2BzAlG6p.BmunST.PTs_OXMAohqkQFuAdGmSPZ2dd_p5gv\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9ac6dcf25b41d107\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/akula?__cf_chl_rt_tk=qtXtFmiDgj9XIuYOG2IXiyqRJXEKQ2sxBiFPcdjFcIk-1765475832-1.0.1.1-7kYPisSWi8Aavf.mcUIk2BwALuQTjrKqrItneKwOlaQ\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "leakcheck": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {},
+      "size": 0,
+      "took": 180
+    }
+  },
+  "hackcheck": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {},
+      "size": 0,
+      "took": 525
+    }
+  },
+  "oathnet_stealerlogs": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {},
+      "size": 0,
+      "took": 1724
+    }
+  },
+  "osintsnow": {
+    "success": true,
+    "data": {
+      "query": {
+        "value": "393332775622",
+        "timestamp": "2025-12-11T17:57:18.460Z"
+      },
+      "services": {
+        "osintdog": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": true,
+            "data": {
+              "success": true,
+              "credit": "Lookup made by https://osintdog.com",
+              "search_term": "393332775622",
+              "search_type": "phone",
+              "results": {
+                "snusbase": {
+                  "errors": [
+                    "Unknown search type(s) provided. Please make sure your search types only include: email, username, lastip, hash, password, name, _domain."
+                  ]
+                },
+                "leakcheck": {
+                  "success": true,
+                  "quota": 999999,
+                  "found": 0,
+                  "result": []
+                },
+                "keyscore": {
+                  "error": "Insufficient credits. Required: 1, Available: 0. Visit https://docs.keysco.re/ for more information.",
+                  "status": "failed",
+                  "http_status": 402
+                },
+                "hackcheck": {
+                  "error": "invalid query type, must be one of email, password, username, full_name, ip_address, phone_number, hash, domain",
+                  "status": "failed",
+                  "http_status": 400
+                }
+              }
+            },
+            "results_count": 0,
+            "timestamp": "2025-12-11T17:57:13.412Z"
+          },
+          "error": null
+        },
+        "osintcat": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": true,
+            "data": {
+              "data": {
+                "account_aggregates": {
+                  "business": {
+                    "jobs_and_employment": {
+                      "checked": 0,
+                      "registered": 0
+                    },
+                    "money_transfer_remittance": {
+                      "checked": 2,
+                      "registered": 0
+                    },
+                    "science_and_education": {
+                      "checked": 1,
+                      "registered": 0
+                    },
+                    "technology": {
+                      "checked": 1,
+                      "registered": 0
+                    },
+                    "total_registration": 0
+                  },
+                  "personal": {
+                    "betting_and_gaming": {
+                      "checked": 2,
+                      "registered": 0
+                    },
+                    "dating": {
+                      "checked": 1,
+                      "registered": 0
+                    },
+                    "delivery": {
+                      "checked": 3,
+                      "registered": 0
+                    },
+                    "ecommerce": {
+                      "checked": 9,
+                      "registered": 0
+                    },
+                    "email_service": {
+                      "checked": 0,
+                      "registered": 0
+                    },
+                    "entertainment": {
+                      "checked": 3,
+                      "registered": 0
+                    },
+                    "messenger": {
+                      "checked": 2,
+                      "registered": 1
+                    },
+                    "real_estate": {
+                      "checked": 1,
+                      "registered": 0
+                    },
+                    "social_media": {
+                      "checked": 9,
+                      "registered": 1
+                    },
+                    "technology": {
+                      "checked": 1,
+                      "registered": 0
+                    },
+                    "total_registration": 2,
+                    "travel": {
+                      "checked": 2,
+                      "registered": 0
+                    }
+                  },
+                  "total_registration": 2
+                },
+                "cnam_details": {
+                  "name": "FUGALLO MARIA"
+                },
+                "id": "8ac37a66-c3c9-4eda-b057-b71f039928be",
+                "phone": 393332775622,
+                "provider_carrier_details": {
+                  "carrier": "Vodafone Italia S.p.A.",
+                  "country": "IT",
+                  "disposable": false,
+                  "phone_is_valid": true,
+                  "type": "MOBILE"
+                },
+                "risk_scores": {
+                  "global_network_score": 25.78
+                },
+                "seon_fraud_history": {
+                  "customer_hits": 0,
+                  "first_seen": null,
+                  "flags": [],
+                  "fraudulent_decline_customer_hits": 0,
+                  "fraudulent_decline_first_seen": null,
+                  "fraudulent_decline_hits": 0,
+                  "fraudulent_decline_last_seen": null,
+                  "hits": 0,
+                  "last_seen": null
+                }
+              },
+              "error": {},
+              "success": true
+            },
+            "timestamp": "2025-12-11T17:57:18.434Z"
+          },
+          "error": null
+        },
+        "snusbase": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": true,
+            "data": {
+              "errors": [
+                "Unknown search type(s) provided. Please make sure your search types only include: email, username, lastip, hash, password, name, _domain."
+              ]
+            },
+            "timestamp": "2025-12-11T17:57:12.903Z"
+          },
+          "error": null
+        },
+        "seon": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": true,
+            "error": {},
+            "data": {
+              "id": "358a55a8-c6ba-4ce9-8a0a-64a4aa8eaeb9",
+              "phone": 393332775622,
+              "risk_scores": {
+                "global_network_score": 25.1
+              },
+              "account_aggregates": {
+                "total_registration": 2,
+                "business": {
+                  "total_registration": 0,
+                  "technology": {
+                    "registered": 0,
+                    "checked": 1
+                  },
+                  "science_and_education": {
+                    "registered": 0,
+                    "checked": 1
+                  },
+                  "jobs_and_employment": {
+                    "registered": 0,
+                    "checked": 0
+                  },
+                  "money_transfer_remittance": {
+                    "registered": 0,
+                    "checked": 2
+                  }
+                },
+                "personal": {
+                  "total_registration": 2,
+                  "email_service": {
+                    "registered": 0,
+                    "checked": 0
+                  },
+                  "technology": {
+                    "registered": 0,
+                    "checked": 1
+                  },
+                  "delivery": {
+                    "registered": 0,
+                    "checked": 3
+                  },
+                  "ecommerce": {
+                    "registered": 0,
+                    "checked": 7
+                  },
+                  "entertainment": {
+                    "registered": 0,
+                    "checked": 3
+                  },
+                  "social_media": {
+                    "registered": 1,
+                    "checked": 8
+                  },
+                  "travel": {
+                    "registered": 0,
+                    "checked": 1
+                  },
+                  "betting_and_gaming": {
+                    "registered": 0,
+                    "checked": 1
+                  },
+                  "dating": {
+                    "registered": 0,
+                    "checked": 1
+                  },
+                  "real_estate": {
+                    "registered": 0,
+                    "checked": 1
+                  },
+                  "messenger": {
+                    "registered": 1,
+                    "checked": 2
+                  }
+                }
+              },
+              "seon_fraud_history": {
+                "fraudulent_decline_first_seen": null,
+                "fraudulent_decline_last_seen": null,
+                "fraudulent_decline_customer_hits": 0,
+                "fraudulent_decline_hits": 0,
+                "first_seen": null,
+                "last_seen": null,
+                "customer_hits": 0,
+                "hits": 0,
+                "flags": []
+              },
+              "provider_carrier_details": {
+                "carrier": "Vodafone Italia S.p.A.",
+                "country": "IT",
+                "disposable": false,
+                "phone_is_valid": true,
+                "type": "MOBILE"
+              }
+            }
+          },
+          "error": null
+        }
+      },
+      "summary": {
+        "totalServices": 4,
+        "successfulServices": 4,
+        "rateLimitedServices": 0,
+        "failedServices": 0,
+        "hasResults": true
+      },
+      "mode": "individual",
+      "timestamp": "2025-12-11T17:57:18.460Z"
+    }
+  },
+  "intelvault": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279ac6dcf2ec8fd107\u0027,cH: \u002786rFNL9G_GLxWeXxj6MfLlr3uu0zTQT7Fx9vmXh1f5A-1765475832-1.2.1.1-hLDLChcViR42JmQZH2pxQpbLU3BOBlhN3txV58Ie3FUl8qIxAT7CjFN4Qm5bT8aA\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/intelvault?__cf_chl_tk=gI7sy.vJFVU1wu2s8Vb03enNZgismmV9JoxpLBzRl5Q-1765475832-1.0.1.1-wO4Rm7vh1wAZpAAvRTd_VHV2Zkkp6s7fkSavI5rTwJc\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765475832\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/intelvault?__cf_chl_f_tk=gI7sy.vJFVU1wu2s8Vb03enNZgismmV9JoxpLBzRl5Q-1765475832-1.0.1.1-wO4Rm7vh1wAZpAAvRTd_VHV2Zkkp6s7fkSavI5rTwJc\\\u0022,md: \u002779xszqyBKNRaYt9iTcG7CpDt.FaTM3zftuC9nyVGUsE-1765475832-1.2.1.1-SlvnPq643An69nJSZkpjJArDIyimadaeCYcoc_WRI9LPqSR4RqeqKRrLuCP5GfRD2mSwzBW6rwO2abzqHsUC8VcoXLsSMsO38Gu9tVVsMJFk75Zv1v8BfzToYtxLAJlG8zmK_HFiFzMC3iZqMrQ0x8izZVKA_4_mawl4vCm2MAHZY8qI4xp.CyjneS0C1Oaf55xgNE1bYQSaqQOkuZze_vc_NTOXfI9v7Ldd7x_B3QxMqBI4TLPNCrwzuOwg6nDngVnVKC4Wn00c221E9A.D4TBPs59FSsc4Wi78LZwaNJ29v035wib7YvOXfStZit.bD1U6br4wZDQyv3y_aBG4Yslk0hN9Vfze6dE.vcWqkgEkmnPsTRJjtrC66tb.Khtg7jKtp99mXcga3s0Y3_Vs1YWCntgNcHSYM5QiBlvg2Hg4azDjvwMFiTasf_LG5bxxDlkdV8a9qDlBfmhhNUTsboysUPDLUSwKYEjz8HFXvdNkWp6c6fBQhMedceWMt3Ag485781ADMOrEpjPKbeSKVsKF9VthvWRh4LU.tlols7qt9MaAnp346v1xwrnIndYJZS.zTmgWH8Z.cDH9Ixh1jvRVu43SUtF1617Y4q.5xyIrKVSKtVFE_llQ.4pDWPw21fksY1Jz0OzQAVyfFrNpoMs1KxcwIRVYEkh8vEHgr7sWtywd7ASLTo6pZ.lN5U8OuD47i7qVl_9r7jfghuzy7si_E_R16nZAuYxLkE5Mtb1W7g7xeIK2rW913peeLypZcyDP94wggmHGRIYAIspl.aNbXvOR9JdpQzk0jdZz8cXQTI8id6pODGpJJeiEzy6EN1hY2gk_kv3f_flki0Gw2g\u0027,mdrd: \u0027ylwGiKJBJolQm4GLRxGgp59NK96duS.G9jgccuDB0Ag-1765475832-1.2.1.1-tNsgKRe645ib0_DifYTUQxcLag6Hv5lcSOS.YkTLnau4yByz8.im6vv7pViDOtelPErIgq.bQzCD_FPK9C9VTjJlpBDYJqAK0K0s.YATMbN44.fVSxOmeehvQToPavMvIMHjzpZlzleRY9RDltxeXMFnCkJMEI3CA9EvAFU7IqqUqNGsw5.vz6Hz_wMCVk3l4e0OgjU2iYjaL88AjLbGHyKKYhj58J1ZHhSCOrSXYoV_WYBeldasHP1hxoKPE2bNtFCP0Qmv4mb193CMborqDMdhNF_7BzTWTpFMzz89y2G7j.7ARkMZFuUfilKy9ZCPgV6ZkxauwhvACnWje0P_8pUBFN6gsg0BYg7DxjNJbNh9qYXd7BXP_LUIOWP3yas8scfDCEGT39s0kri4575XZZ_0S6dJl5JlX.VgrbFc2_P91ByzmfiVqgCdM0QwA0MkZu0aOwY85m4XbpjI.8214Uh5SC37uYEZain7g18NnvSmZivvu01N71ofZdgXLjMghjoa9aL08zKkTFVuVtXAHJVvszRGrKsA3eCoIy54WgtVHmEswmULVhZbxnYYEbDBE3O_cPAVQnktRBnTYcbkEauN8HGgfLKaHfdryz2J9boXPdtYPyTA7o94j9lRa62MUn2yo2V1oD6pNSHFBUK8VxkYBmsjukYF8S2nd99rpAabFDtrWHzKSGXV_5bOky1CX8Fmi8HbgyrkYe8SYWJlVqcpSkI0YBIlw_DKZ05jTKriBtDmANQ3bBiABe_gpv1CUEycB.dA6mqmcJDbEI.dPx7QMWra_phiwaNBhH_3x8CxcEbV6SBgCmx4_aPQn6ZS2V4_BjAbE4WQPVbgf8TQhrVb.Mf.yXrNV1d5SdnOhWTeEyUAYKhO93yzCV8aRYgxMjHiVLH1rBVRfpl3GPHSQ1KP2i26HY2TPk2uAo7LxqatCoCvF04C4glpAaQ8maW.s2onfZt1Mse5ODreNyvL8ntajAp7_T0bynskT5hAdEEKQpeVito1tCMbnlcHWY2k1E_DkHeICDhw6K8NiAx1dsJ8LlQy0WFlrdER.cxmjDb1CnxeJPFrqxDF5dKaKzeWZ9G2gYTSOWyCcuP.n7mozD4U5SlqdzcyTFHDK6K8KpDHJv5LfqTWwH.27QiT5XkMOSdMfNmhx5j0RPA.ryNKDmLv_6aMOYPz8GhiwomS9_EK.6jntnUU._q88TfRQdF4nMAvB4a6YAHiNYaWbpjd67Af7yy.rzFLXkOhaDtq4s.bbVvjpk83Bw4c8HLOuXn98zMKpQRyTp.yMkq1XMeQPBD2C_TN_ocQE5.nFp8MW4pgfML3hL0javCwXNY6M14OVXBxoCs.w44ASFYs7.g5pqXua3kG2OZS6kA1CNS0CuhoVPNpnXO3kEuXudCCoxtjiPAq84Pg8HUEjLu7wGic9bSTsecWholNxBNL.FfY7quRTkDTZcPOQ2OLY_xnR7PwKfmHZLKyDhumuumZxaZl7NrkMDo12j3MtN7ueAWr.lcwzi.8JavJ5UiJSOoHKaAPkPteI3Ikrpy6eYyjt.xhz2E51KK_McNO0kNOOdfsvQvecS6fVnWUR2Dfh864jDj5I.FBHwpzmLQB25f5TgqA0rX1Ep8LNXcBOZz0nEuIzwuVJ02jh1zcRYN7uUWIj3Q7SxPD1iCIoRiRwJvWGpmnLUvQMLtDyQIKhlvDOgt.swk_kyv1G9mMXlmiV8fjCpilq6CA3c1sU.uAKwrgjIH0f0nQUB.dU86u1kEXmhWmqXRi8p2L6U0yS5GTz6.vPq_2SodzBFUa8o7WCvQdOZ6LSLnFAbYeQDM43acj7b1zk_9V6_l5fSHsfPV31Mt.NSuRVCyqYQeF.bWk6XJKMOVESkTNYyLm6RcwOgK1X4A6olPLzDHzGoFYWdKllwYNDPT02ZFSHWXnDiqpOmMu0NHUIqbpSi26pgwJCPVzvZn3w4uhdA7oGQAjQs7h9HQlvkvjuRriq02CBLQX.vDJACVdnz1fxf96RWdpSLEBy5CFDPKcsqHjKHapT4NYHNpSFJkcOgqLLFa1lcV4dGR9esDlFylfKPcBalcPNlDFRKCer8669KzIcGLO3nf_dZ7ytotS\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9ac6dcf2ec8fd107\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/intelvault?__cf_chl_rt_tk=gI7sy.vJFVU1wu2s8Vb03enNZgismmV9JoxpLBzRl5Q-1765475832-1.0.1.1-wO4Rm7vh1wAZpAAvRTd_VHV2Zkkp6s7fkSavI5rTwJc\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "leaksight": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279ac6dcf25b3ed107\u0027,cH: \u0027xInnYTSsOnFpICLGDzDQrtR7W9ueAVd_kwQh4FRwfQI-1765475832-1.2.1.1-zoOqldBdUCB7uwvVX8dB8TTXsL3S0oS.Sw8GPMjSVYSy1pvztkIAY2h9MomlLQyv\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/leaksight?__cf_chl_tk=e_2t2Q5duQONeLcCut6t8Z8z4jQQdb0vLLaPXaCBSmg-1765475832-1.0.1.1-DzgeiXeWAMhT1TFe11M4wObRvLMAvPa8J4ApOB3p84U\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765475832\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/leaksight?__cf_chl_f_tk=e_2t2Q5duQONeLcCut6t8Z8z4jQQdb0vLLaPXaCBSmg-1765475832-1.0.1.1-DzgeiXeWAMhT1TFe11M4wObRvLMAvPa8J4ApOB3p84U\\\u0022,md: \u0027H1fKJvrVdsg3s67M.c8qB45plahvdmwT4ADgPIvTp6M-1765475832-1.2.1.1-U8Vl6_ZhvNfUq_c0NGVRzI5ouphl3H5RlJQXqPS.qM0T3yWzHhJraxnJhr7vlz_kuaX82tdIGRZyOpSGYA3vrcW43g2OtFCroiFIVJAac1jiA88zVuscbLoUjZQw9UP5Dhc1T4OZuk673mBh3nvvPz4Q7ze8aaz31F.NIzflTepgruLsyqYQMcazlCmICdYwSvy8TZUl6T9RSrh3ZoDUhJfWzEu7OhESfmeYtmYLmTrhZGNR317YkcVNahxd_5NFNcyJH4mcpKODAtZ_64yiQtsHzwWGtHYumQekKqYa0NEI_VQp6tG17_O2mDgIxSI.V8NF.Qz36HfRL_Ln7_O3jKEu0bXMf5WNDQM6IJu_d6ZT6Ls1yJFkCDM1bcj0ddrjz0VTVz1kbBjpMXvfVZqOycGBPJXZmPnLs4GCdNXPJIlD7IuopqSqsQhYLELRT5hoiXDzqwJDROy2rZH9_IPMqrsUhn2U5hWfDCKL3sykYn2yZQ..NjOALxTJcYLihLKieGnSzo0FfGsnmnQvRFSCFyLTUWmLjXV8KzdQFn3jzCuEr72tD9NJrn_KhZZ9svJ0qb6DrpPz.k8CaSWPZpMNCPLD2D0qfTaHilIGtLy231eQGC8PEXhTUQzPVUPmKHfQpLTxz43JdjN8LVWMcNV0zU3oxrLaEMWu4zOpZ1HKwABpICmAW84fZMWkbC4iGa4FHZ0ivP_vi1uT3krg7HOk3EdpLDuTS6zqapKGYi13yCV7LSU1fczMgLxIGMSQ1yugOPVzQVvV4epa2tRnpyIacVubF1qwq4lvrP5yEV0Hg7e4JQaGK.0LeeeAlOZSEMnvmxAZLKmcZfzJVGLyot1h0A\u0027,mdrd: \u0027bqPA5HV6EFhPvakhmVTg6q4_kRGi50d23i2n7JMTu.o-1765475832-1.2.1.1-VO3lZo9sx_ZQ95pPUL9QXCq2teTqO6QrEdqxr6R8aXz.FMAE1Uo34fWkWOGaItFUQdIWorNEwxByImg.SgWG2KzxUbMx4WucDfGKOnAehaci8fRFnNO0aLW3UkBSntkz2lffuc157t_5wVQ_Qy9kYqKm4Jd0GQR9WAWDqe3E64uKzHqxrbnaMINVxqgV6GkXNLgW8NRNu7or5aDo_xHR1fmGyq.G9RZcBFtua4MOSysc.taKMabL0zVm9gNhPRnq_8t57EmADMUipp9LvTXTfsXQn2gH.7lvAOLCsq65wooRUzrFOf1Bs59mD9P6p8MSzV0k_B1PsgkQMBZNH2eDWV7nHbq_IaUyKOSg._o2uDSMpe2SY4VAkt_AbmLn7SV6vlOdnT2H0Kr3sszjvKHmEIkknDr2.8hvW4IJOWuBBrCpeRB0Q.Pza9jnKeR1JmKZnFES8fulJMAnlM.uCtE9zeKh0nDq8iUIsjV1Gk5B75mxFZplnpRjB4eXcGMzqM4.mVkmxBk66IIeAPZPBb3Do4PKcNCb_B8Kbnsj.o4Al.C9rRe__HNLQ48jzzHUOKfQVZcOSJOujNGNSSeDCG7VAVuzzjgrXM2CJP1eUpTCqTKB5Ovu5NBoD6WpI5VHLwnEAu9g3AmlfS8iAyW4WODlyHiTt1JrNbs0NNxJzjKjlV40wJ8z_YFqXbRiG2QVTp6tEDLxS5sxMQ_UUMB31B8vczQpFcl3LT6zugig48tJkaKlAO7SeX1WKGdH6CuRkfJQrkichkFVfTU3zW7PnTgze84BBAd2tz_l_8iJ8RrkWcHr2VSMEgCy_VwYKaw9TH_po2ANwp88TaEnGAmbqZ60z_cy7vnlCO1a6h.DySezwUwYZ0.vtpeEUhnuTUl70VdAwYGqLYsdyVL_Po.yd3QUJNJvowmb2m5LkWV9SkX0nCSr.PmUx2SdgIb4sA8EgLcUdYnvOBjHSM141krj.e1HOCV7rpouaQAhaV._L6Cm4ZH5Bo.WZIPn64WJjf6370JyH6fFO.w4f_wEw.1XCtZkt96RdfL5cDCJ5Zoq8Va7n.XlSCHtq7_eH0MU1.RA6tzXIyxz5._H6eyTAAV__YNGpiSgH9k2wqmFAfMd_8ai1kK1Ei7KD3tW22sK4RwvhSClG7ae8upw_2tnbRjn.7Is33IYHsmeigTXY1aWJGFktnTbcKbEMlnojalKig90FcCRaUQk3YvBfQNktGJGh6fLW6N1.jnMG30l7EL_sFptKd6PiiPzHPKfArmhq8_Nozm2FfAjaLXRrsXjXy6YEAigVT5e8o0.olnndr.FlfvUm6EIpP3sB9Ps.Wpuu.V8pZ0CG1IvQjuYB4uTCxuhJ10fL8WWxJKfJJjQuywYKw2dfkylHpr_YTzSzgyVT8NZy7QkcI72mKcwZA1IUdyxOjTO8s.uQtcmINQYwmiI366myXPvHbPi.NAvXkkKEdSbP_n5GHJnMFFOTLg3Yyi1u1OT3byfKAUd1ZuFtchh305jN6n47Xazm1rXCOibk61Brc4CHtMTrQaQXIK2fRclXbrrxnnZCeVxKIY6ZlwFAxJgMpnaOA4u51kHYwehoZ4nHCI2PDir9C1HgtVj7La6kW077NARJtIw5TsxOehURXvKBS46rgnjLfbo0H0wxZPu_e7SvBo8jA8RagYqJN6fuOzvEDHF5s81j..2ydsMjifGKISBAzRO3T5I31hm3WV3Rae447wFWYVf0xg4_XYUrqhLIVcbtw3OSflW7FF_hhKPlHCSLZ_h2srZMXRA3NqP7Wz_cPh0bcGG5kpcJBTYmFUpkXRks3PALQRL_lca2MCB7SZPK1e8fd.voNki2bvkcNPyIKP5BMp6vlDzz_RxIy3ZdLkQwpNwwmcozeYXpf.4NJUToKr5_9vk1Omnp3qca1kA6z8CTTcHWSrDjWPl6jcE_BgV_bknfQvPq2juAvH2ecTQlGqtee0WfOvgBidwUQfkKkbFTXc1lXGhC5_sEmHkBgsdgmmKYD6rNXkCd3o.RNxnacOhaaQ84dAURYhRVCEmZP8YXC6AUJvXbnnhchyCFtGEj2mu05beYCrkoxug4V96xdi7BaGvIhRYfi9k60RhzsVw2H9TtHf5YYGkqmcAT.ffPz0f4X8_oRaVCXagxiitCbCQCtt2f2i5Ommx_dhpCzeZknnkacww86cNGuNIeirv2MaMjr8ghDo3KdgCRwTiBGhXydB4dEViDNhno88943NIsKPbLCR2tW4QYdXDMehzO0I5SB93N.mpGaREBgXCPaNYKNng9qhir_uaPxtx2yUIqRBDg3NOEyToH0l01IS7CDn0SIm6EC5VqQfWN2bwzJcYA0bjje7zdRO2N_dPVCj4CvDkNf9mGV_Att0DZqxdal8B8oUcQZX3ae3otFVYeAZk32Hgq44T8dqABpJmxn9T9QNxzg5BF9gznVEchLCuQcADEQxRr98C6mBiB7qwtTvdevlrPtsC4dXta3AUaeC1fayv.hZezD6MwNgQ5Mr.Pbi6NZZtfGlwj1QvynmS3YP6DdinZvTSCzMrt_cVpmQWT3tILZZuG9byTCsyZ1h7inHGdYMzLxeF7WkDgzE_QyqBuv4SKSnW7Tq6ryeftthVX9tgS.fRMMdlhtie5j8dHXLo6ZtzKiuGJmtXHPEm8odrN0FTcNoJI98hRgjAbtGw6f0LFhCOSB7o6Yxt7PKK4TINWEssycykH1pFIp2tbuoSIuogZpRc684nfMx5CuxenkKvcAa5ftS66sndHELsQvw8goC4LzxKvlpsxvZZJ.0d0PjeJdob8FspR.RoSmPeW3vEcJCKTyCFrCvB8lAu7f4bFMlJUIiwlF1q0fTAb70dTMgz6x0zFCQxnsOV0tMyQS5QNZA81MutpVGdRbW4j3RhAE5FxlTRgO5mddQVeaWtSY2OC4y0t.8Ulp7dknz4DSxYh_Qbj9MMu6kDR7E1vLcphq8IWhDJqSfFYN9FhVnzyVhtSGcNiIDSyNafFV5qVOS21hyx6_P8J7mlfG8nE.GalN6kp8DuzeczsOTVugeP.L0G8T9XAhe1HNRl0zmuh2ZGVwD6VAxH5jqYUXLNtdFNn07bJmwqgHJ.ix2B16MRyEDxz0Ba5.e9xyp6MIu_l7z6xAhfROk1v0c5IlXbpxe7Bwo2Veoul9Jn.2HUE09xptEKGpgu_D9LFZmTkIeaH.O9FF2EeIE5rhvKtZukcQEMyT5fL6UEEHrPtpTbjRmzsvgWicsqz0THime7Q6Besg3JyLFJSpcwg4a3KGfM47Jz.GODV5ualNNZSbVuDuRzR3L2L85z2Z3K5OC.0ccVRhj2ivBG2zlZ5xU5qLjq2i3zZE6TtJImybjJ5COm8AuJwSghi.IV4sdHF6TBvhZl_NWWJo_xME_x8ci8L3x5FXJx_bAoCxBQeitFszuG32s5NFanQiEQHNlxKAoM236y30ad3l8Vp3XAUZkbtqVPqHESo5sz1P0kpeCn9xCCR79bUwnHJeR2J_DeczynODcVqHYTRFrL7CodQTBcDFtB_rd5vCyS6Tu7SvJ8YIFFYo8PCynA7Psf_lV_i._Jv.ZCxwWZQzspVyaOHgqfRF_HSMjzn4cPDuJ2Cn1soeouUUycNB3xMJjCE7iX_eVz0cQvysHM8YGwCrsDrQ3Dyd6eD0HXrBorprV_WHN2fK32xtJFf2gWxb0T3RHK5QqKxvr56uFyT2bddEHqkMGwtVue5BJjlDJ_jeg25tyKb_.vXRZf6p.z4LadgPwn3EmnecD_3YJbs7t.GHNykiduOzbTj1071EDrmP1.kG_AwwE42sDq63GepSdf6sA0kfY_cOnwn1lDXR3iKuDS8dkT.96FOCc4tjuPn04.9N5m.ekqJkIwN5pedB3WapSDUOE7VzaQOZBbdB6OsrTrdkiP17x3sg.hgmP99ye4zMYLpj8wNvsEoRqe1bWfB6SxhC3Jxu1Wgdre0mH_usDEWET44y_68nSiQn40infeCcVtOJmdYK8smWyssvpcH5UAGZj0xg9705sKbuszetWcs6vZvjZoQ.CzWPjfqMDg2EflTrD.GV67xc3UxQnfTi5ZvQB8ojsWA0B4bGs1rHRqCdvHtDFx1lQ8T663exhiwkKiO33q1KOgEflu9.xKn2LF_Qs6VNXyzz5J.7mX4NmQdiH47xx3eWj3eoF4lSBsQzLuKmPHLlGAhXrlq8IX_PpXMz8NNKellaow4IFleUvGrkCMHw\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9ac6dcf25b3ed107\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/leaksight?__cf_chl_rt_tk=e_2t2Q5duQONeLcCut6t8Z8z4jQQdb0vLLaPXaCBSmg-1765475832-1.0.1.1-DzgeiXeWAMhT1TFe11M4wObRvLMAvPa8J4ApOB3p84U\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "xkeyscore": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {},
+      "size": 0,
+      "took": 309
+    }
+  },
+  "oathnet_breaches": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {},
+      "size": 0,
+      "took": 1768
+    }
+  },
+  "breachbase": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279ac6dcf2fcdad107\u0027,cH: \u0027PTBPhVSiJqn_.pMURg_bP3QSOOow1gZZDNUYrJln5pw-1765475832-1.2.1.1-AwRzREa.oasO56div4aeMOzEzKo5vFW82jX6g_K9GdsFcB9i.YQXtKo9ydpBhpx1\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/breachbase?__cf_chl_tk=v5HbH4JP8p84GY0gF93pC2nwEy959oiXgXIIqMvkQAU-1765475832-1.0.1.1-dSGsNoSQ9GapZv1Nw6XugRnEet4ht_CGCH75_MyI9q0\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765475832\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/breachbase?__cf_chl_f_tk=v5HbH4JP8p84GY0gF93pC2nwEy959oiXgXIIqMvkQAU-1765475832-1.0.1.1-dSGsNoSQ9GapZv1Nw6XugRnEet4ht_CGCH75_MyI9q0\\\u0022,md: \u00274GAEhrLwsQea9kFKAGLJpgq1skutiLddbJmX5zeFnzY-1765475832-1.2.1.1-rx5K2Gmh8BnpC.pG6nDKhSlyEtXq8RLWGMQ3gTlnd2ZtojCTEAYKnXOAvO.2p0t_10UQd5qmjRjOcMxQYdd6KmBMYBNIcPJ.drBsSo3tbc90tKPn8qwSDglclOVOPh1u7YcdQG44j8A1bqQYhIs7aLvc0RCi3jX51Fx5Hrv4atL9F4IgxiXTgzIJAGWef60.fE8NkoCZgIODL1oDitflvaMXXUeubxVfQzRClj78VxX.zQDiwjMC.hG.lJ2pks7.k7Iomme27rZNIRDOnzsyvvODMJPnCLQ.t2nr0dZaiXVdITR0OKGeSsVu4Gu.qk0jUri68OFJxE7uZlLp3YoPRx724_2wDqicjg3uyfSgW_O1EvOK5N1ZzG41ExZq.TX0XMddxcb47mgp_4EZWnSO3u51H0s3FBYBVpTMXF77sJZdHf7VSoTxzhsX83KFy79N8bKxPTuNH.ZE1S0Y1wBXmdunouDi7hlr1zQjG8OomVCE6Xqb2RlpQifcc6QwMEvCr5IbNUqNP40Fr8_67BHcgZ6BrmV0hrhdNn30dTq9Aet7a7EZv1t7gkI5JyM9O.aCdryTD.sOs6BJWs5FqEy9W82f2MCPn9EQE1.0yD7UhMJkUwVOY8bo6t0_nVhJrlX2Ce1fkETkaqhFVST23wgM2ZPUzY_PHeClmT6ABXyCYje63C15X96KmxfILwrwS7PDCe.ujE3FFxIYLGB7ZL3oh8wJortMBexZ04yw94811kKixDCUdyMWhMIr3H9EuX_1xjAsjqlS4GNxuuWz4FppqBYJfDx.7bHCtxlVpUtOH_tB5sUC4mJWtwnVUZGZYYs7hnS9pikCnRTtJ0oSm4s6AA\u0027,mdrd: \u0027V87z82UFGdSCckjs8pqDDIe1VAmw9OJGKeVLxH6O_F4-1765475832-1.2.1.1-HMcwc_9AYfpIx8q2__ovZgyqk4hIHPzKhBpHIxByzGeKkG0_HQm.vz9.aw7JUdQCxCutH9CZtsUwWTvd4JkFBWewklVa5HtwAUF1iCKg9J0N1e0xEzC6cryNjMFEquySGD6hEtcxsgY7TjCchme0U60FJHVN37dgSxEJSlQyT3Dgt_CqJSjXQJIcPvyLbkYoQc9xMwiQVhqIIFMxuxqA6qjwewxpZVTdHZ0oUBh0wKMXpCX31qTglf0TsLQ1sXYNduB._E.2JIpwzY19nemN.PzfMhGxVUC54mafG5WK5NMOYRcTr1CLXtl2ak4o4jdfsJ8ppJC3NvQFQQxDJnCb5MqIXgcSuCc74QG36zRlxfCQz0HwllYtULHvWXQcrclPs2SutpNN4UedA0.hV362dzm3RGhO2yLyajeLEac5yZgdJ6bfp875OaCKlVA1g37yiPfwxHAzcFnpFL0NZSYJv7qMgloeRl8DUPEc6Y8afAKGTAX2g5QNsfOCuIuftyuIZgIbSh7Ud5rFT9MOIx15CZsrwe3TpVqMllYF39jqNB9mz_JKvpcC86am41ACvG0r5inKME1krpuGt_CJYJDFcm_dUlBNeM_kr2ACPb0jnEQBwKDizKqMtXbY1dwHYFlFu733fC2w1xSlFZkmfB5sBKQMRiJCWdeeF6jAv8gl0MUNeHoXeyaXWyO42vg7ZvX4JZDv7bpAGkYPfPlbzREiIUQUc7t_TIn_RIVPkZHvaXwYehSfrIt0HCpl0FkZPA3PNP8wmDvmf0cO6qoMJHGF.KuD_tCAj1lZEJ0r5UwKqxH2Pbo8MHuwrE3JfZOWhFEYiBOde3cpmli8WQh2Xb22yyxY9Tqm_3VLqlLo.PpodyPYHc_E6OdcIwi2Pc6pMni_1VPf2u3z0St_lIwW8wDTSfGybHnSBevFPRhQW30X_qfhH_u_0X5QU_Q.ox_zVhIVfVPPNdOf9SH5XGBGvkY3uMVZ2rJIf7ks5VqMhSasquYKWxD_TXzoscs2zw3VzyzX6FF_l6H6kEZq1DXRzQnQtKiB9u26q0pjai.KqPUgQmhfXK4rYn1V.7z7.GJ6xToE8SfEch.cubE04ShpmRRrepxonf.3_.R.ACZGvnGZ2QRc1Jz3T7SRV6kcti7Q0f1BhjRFSIxTR5l8FPE7MomV2vR3soko15RK0J32yBbb2tYIfdVRj8EJG3avC37nyOqnN6NQIgDNSd2RYGh3lWbKeaUh_GkZtQH4Xoc4UNeNbLOfhOtDpJ0d9OpJeSXxQrttzfum_oxtglC04grHMB9U9Vm1fVxHVFliJ4VpcUS_GgcabLBm65UsnFfOcdyumT7oG_jaOzDSQ2cHTImSSJUetr0cCOs_DDUZsiMkdh3K5PtCefADpDrtO17h4jf026vGNjxtxFRA9KFXkF8e6ugEDkcoQ3zEBqIU8PUG7JNfWqhn416J7kSCkRT780FlaL.OhMkbnGhg1DBxJN4jHK.4NY3e7ZrvdHU7JJRdSZF0sWIUmPDGJICE4Ao6gVTmtVZM1n4.QocRGwHaAc0IedBE_g0L42BSx5gigOkYoL3lOOR_rofQQvNMPZ9V7Dlj5p0tP7zhDp8H7oMjqSCCiuIyajN8lv93WOdZ75DpN4PQSDaHzHmG6NLkt8UY0z2QjpKZObaLnMG9bhvCF99vB_vH6EBGk9cnJJevZgSMBRVLBSOtMehtZVuvO_0alwApd.VDs6OTpDZd0uiXvFENddDWvh3DYTl7NPPEhxSYFL3ljG4wpt3nAvKz9K_.eEjzVtw8QTz8cS0AVVw4d5HZdaKQfycYE_kGQBuE64whw3cXjo3BCOhHq.Gn0PMxCzMT0__mU05QHx057shTjIG4GWdUtmqU4W6uQ0sAEZPeYR.kphFrUX6MxopAwBb2T9Id261cWBn6ezxWaSm4II.69RShd.pAAQhN0.Q2C8SkKHRCBme8fXie08UYYAsf8Hna8hQM5BcqEvXMN6Cviy7VISc8PrIg9aoqbHKllzLxg4nvvK2KWjgJ7XJYLST1Gt3cOt6DaKJgbBhmqTQsJHTw.U3XL1WwkrEzEqh4IYPZF.aIB.LhbvH.tVanTGDF0sWWl1vwqkONvuX2E.nc0lxDgroyQA\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9ac6dcf2fcdad107\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/breachbase?__cf_chl_rt_tk=v5HbH4JP8p84GY0gF93pC2nwEy959oiXgXIIqMvkQAU-1765475832-1.0.1.1-dSGsNoSQ9GapZv1Nw6XugRnEet4ht_CGCH75_MyI9q0\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "seon1": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "ghosint.seon": {
+          "account_details": {},
+          "applied_rules": [
+            {
+              "id": "PH102",
+              "name": "No online profiles were found",
+              "operation": "\u002B",
+              "score": 4
+            }
+          ],
+          "carrier": "Vodafone Italia S.p.A.",
+          "country": "IT",
+          "disposable": false,
+          "number": 393332775622,
+          "score": 4,
+          "type": "mobile",
+          "valid": true
+        }
+      },
+      "size": 0,
+      "took": 1986
+    }
+  },
+  "inf0sec_leaks": {
+    "success": true,
+    "data": {
+      "success": true,
+      "credit": "Lookup made by https://osintdog.com",
+      "service": "INF0SEC Leaks",
+      "results": {
+        "success": true,
+        "time_taken": "0.28s",
+        "count": 0,
+        "results": []
+      }
+    },
+    "results_count": 0,
+    "timestamp": "2025-12-11T17:57:13.040Z"
+  },
+  "inf0sec": {
+    "success": true,
+    "data": {
+      "success": true,
+      "credit": "Lookup made by https://osintdog.com",
+      "service": "INF0SEC HLR",
+      "results": {
+        "success": true,
+        "time_taken": "1.09s",
+        "result": {
+          "active": true,
+          "number": "\u002B39 333 277 5622",
+          "country": "Italy",
+          "country_code": "IT",
+          "network_provider": "Vodafone",
+          "type": "mobile",
+          "description": "",
+          "mobile_country_code": "222",
+          "mobile_network_code": "10",
+          "is_ported": true,
+          "is_roaming": false,
+          "is_mobile": true
+        }
+      }
+    },
+    "results_count": 0,
+    "timestamp": "2025-12-11T17:57:13.736Z"
+  },
+  "seon2": {
+    "success": true,
+    "rate_limited": false,
+    "data": {
+      "success": true,
+      "error": {},
+      "data": {
+        "id": "a99316d0-e74f-463f-b7c8-c9959438c350",
+        "phone": 393332775622,
+        "risk_scores": {
+          "global_network_score": 25.78
+        },
+        "account_aggregates": {
+          "total_registration": 2,
+          "business": {
+            "total_registration": 0,
+            "technology": {
+              "registered": 0,
+              "checked": 1
+            },
+            "science_and_education": {
+              "registered": 0,
+              "checked": 1
+            },
+            "jobs_and_employment": {
+              "registered": 0,
+              "checked": 0
+            },
+            "money_transfer_remittance": {
+              "registered": 0,
+              "checked": 2
+            }
+          },
+          "personal": {
+            "total_registration": 2,
+            "email_service": {
+              "registered": 0,
+              "checked": 0
+            },
+            "technology": {
+              "registered": 0,
+              "checked": 1
+            },
+            "delivery": {
+              "registered": 0,
+              "checked": 3
+            },
+            "ecommerce": {
+              "registered": 0,
+              "checked": 9
+            },
+            "entertainment": {
+              "registered": 0,
+              "checked": 2
+            },
+            "social_media": {
+              "registered": 1,
+              "checked": 9
+            },
+            "travel": {
+              "registered": 0,
+              "checked": 2
+            },
+            "betting_and_gaming": {
+              "registered": 0,
+              "checked": 2
+            },
+            "dating": {
+              "registered": 0,
+              "checked": 1
+            },
+            "real_estate": {
+              "registered": 0,
+              "checked": 1
+            },
+            "messenger": {
+              "registered": 1,
+              "checked": 2
+            }
+          }
+        },
+        "seon_fraud_history": {
+          "fraudulent_decline_first_seen": null,
+          "fraudulent_decline_last_seen": null,
+          "fraudulent_decline_customer_hits": 0,
+          "fraudulent_decline_hits": 0,
+          "first_seen": null,
+          "last_seen": null,
+          "customer_hits": 0,
+          "hits": 0,
+          "flags": []
+        },
+        "provider_carrier_details": {
+          "carrier": "Vodafone Italia S.p.A.",
+          "country": "IT",
+          "disposable": false,
+          "phone_is_valid": true,
+          "type": "MOBILE"
+        }
+      }
+    },
+    "error": null
+  }
+}

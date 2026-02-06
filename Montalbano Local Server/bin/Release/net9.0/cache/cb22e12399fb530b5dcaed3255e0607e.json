@@ -1,0 +1,997 @@
+{
+  "leakosint": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022LeakOSINT API error (400). Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "breachvip": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "ghosint.breachvip": []
+      },
+      "size": 0,
+      "took": 439
+    }
+  },
+  "xkeyscore_old": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022elasticsearch error: map[error:map[index:leaks index_uuid:_na_ reason:no such index [leaks] resource.id:leaks resource.type:index_or_alias root_cause:[map[index:leaks index_uuid:_na_ reason:no such index [leaks] resource.id:leaks resource.type:index_or_alias type:index_not_found_exception]] type:index_not_found_exception] status:404]. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "akula": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279ac006ed5a7a2a0a\u0027,cH: \u0027UjSQDoTHhm.PGJNTCjI_Tcc8JkMV6Qz2ZDFNR6uVAxg-1765404151-1.2.1.1-eg8Oj0VBH4qGPLmhUAPI3u5NFFnaZKp70zAu.tNaRFfmRBD5S8YB4PIQ6dI23Du7\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/akula?__cf_chl_tk=xlwc9alfDx8GVRnjN1opfhFc5RJ2yR3PZQT.mAaOVjo-1765404151-1.0.1.1-xTHodqnEdnK2bSBVISSxcWiNmkwgLocqlzBtIRghKPw\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765404151\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/akula?__cf_chl_f_tk=xlwc9alfDx8GVRnjN1opfhFc5RJ2yR3PZQT.mAaOVjo-1765404151-1.0.1.1-xTHodqnEdnK2bSBVISSxcWiNmkwgLocqlzBtIRghKPw\\\u0022,md: \u0027_mgc0rAAy4QCCzePRJrc4Fin8ALbeWSox78pYo_cJdc-1765404151-1.2.1.1-p7OETaMK3__C6uTv3tFcfGFr43hxJTPTqkjzmMWq7NZnAot4S.qew2JZyzsmrTIIoToAS4X6vLJBINuv4N2jFoSNjRL3E.1hFsz60oDKv6TILDRJOQF95eoIH4DAAf6RtirFiHpubK5196kVrRseCNlzhnZ7YCeMbvBLRddqLQDAkSRrU8GuGI3QVc85PrEjH1ygSPBTlUX5ZPcUK6PUFcMMv6SaPn1yBxbLxotoNodwcuiSKPDh70P0IkWdcz.iliMaNX2paOHX65fPdotAq95xgT6Q8r_9c6u.AiRTX8PO8_pI7ZIRIdu8augHrW5E0ZVPgfRyED8Cxon4EdaZNKVE1NcVP3jVBAbYsXpmlK4DehAHhoSN12nK0Y7D4nSom..K8E5PKtN6vDnyIWZK9PKzObcvb8bBG1aQGNXYDy9owWv6fsN1eXadFYWrQyeMtOzhV3caZE2hU88TGFF5gPnS8wS8qt3wKCsp3y2RbmewyzAMCUYaGHHP5PKpORX_LqiSBwRLgn35dkSQKcWb_UsKrnQjmgbsHfkLssb0WwihqmQTbB4_VD8MUwLUMVYfJ3XkC3_bp1IfpWreQUxA4hoi6Go9lfhwFbLonqDu5IkBQB.iWVB_22IaoLkBSiwycE31YOsqyNmQvt_naC_NG6mtk3ieNs9qrABbwaDljYR1d2tMdnPC1YpBLD9awOK6hKVyywudYe89vbnIJG.s2D2WpeafEU5LelI3h80d5B9rR3C9yM117Q5hZ2aPLA2QafG7fBWZaUh65ChENgB3MGQfPhEjJ1g.IAkO8V1G0iNPW8dqxhAESYiU6jLlySJ59XJiHt6p4xe_38cz2lFn0A\u0027,mdrd: \u0027x_vCYjIeD5eJPpKhWEyk_jUIC8K6foBqn94dUVr9XWA-1765404151-1.2.1.1-hHXg886W22_XanTTj50eZJdLvoNNkSA26YI1jU.VF3GEWoxf8hAlVqa.lg9WXBkfKvsvyXlG9Wv362WeraWzHm6VTBZNcfAxwiXBM_HMfgCVysmUiHOaI4Qzw0Zxvgzg9.tHBsTIjQKkFNUtqA.wyuwQmtTEEF_reN4DIIpicRHnd6rC04rlaWjA_F5nwfjq.mkTU88Ejr5v7RaCxFcvj.FsFqN_bMzYCqOG02EADhzmC2AsN_iycJWAXoHhrw4zhyQCPFOvtwYgNK02Va.Ilvnf4STqIqjEqXueDRKs4t32OUJsPF_fPLNiRjv.nbyePbwX9uXmwTBXS6RZUoGksosy6LUvhUZIG4NRQSK5NYyMO5PCDSgWhbz7bKEx2XWP_b74PMnifusUJEbBnjcrCkM5n0oPuN5sRjUy99pq_F3TjFRlJ_9Nddfos.jEM4Id8pTdJpeSaegJdI6DmyAoZHCJhxTvLR9lh0MKeX0hZ_lqqjWvjBDXy4MKZdewY8A9lG.ccnQsVAw35p2IsqMO3_t63na0IpErOKE9ctibOuiuDKTMyY7RKuASuMGxmSjIuMpCntJF0UhqRyJ68yKQrDwz4VdTCsUGUJY_ePVXDJtb_nxFfgarKNpemnp4Wr85exaaoTvBUQ1iYJnxdBOFRE6dzMT7YlPbIZ.RikbR2Yk76IESh3.LdyPLy84yiVOoRys4H2.VSxyBGIR4KdnJF5DoeB6IUpjTTllkcg8P30woKYEsWMxv.ImTZa0T2LdGj0KVPGPSgsun09CG78Xx3SemOtHxngpLnfm2M6nddlolua9A4A1vAngaGEJYUCTnnCZxibV1h86HKlexcUA7b2pnCoHXDOnfW3XTKW0l7Lr_2ivs5zAqg0MZfYnqbB8.ZOr1D6cVHAEy76KsLKnfGxcmtgz3aogCfnqanPPfZ.v5K0xf806JEDGa_v_McQxHmdaOuH3XHSpAGe3YThi0IVO_UQQrPmDdGiMslzXD0EhuXfYi_tg25lO7_NGg_7r.wtc6nG2znKSH8I6ePqQ5FWP1PyN310z3PeX38CWOK02pvO1_6u0Ry8G1LwNLfubJcuQgy8Fvs1A6yZGTcndHuMYCMCQ3_lThdK2thKbOGjHmdto1XXgiz_SknqBWrQ_NNMCEHbPDnC4KLjgRBWJs9kQ_PDzdT8FcK6I9i0dl4sTt4CUqsCTx.zgiUJgginW.e40F1xp.7g.FB8K2pUduELn4uY79yBwWHda2w5YnEcWGkSe8uIYYZCmxcQac7QHa3E7x_apArJu.zZTXvU7LdsFLgcUz7oyV_bJNGLUxkzLBm9aJ5.NJQPo1Cl13gwn.NHloGzqcdOmL4Y4RMKQLmPhHoO8gcJgTRALBRALhaCBRhBMR37cFMaSg8yRzuO.KRjyOSF_oauCws.pl8dSeu8wnky3m.K9eei7SdMbixbIuQACD.cHAzcfpxUCkEiGPW2wSkzG65FaxTtEYTl1jofoGi1RyuM_aNDeRglJNIqSTBrj3XGTaGj8BU28JuEXFGs5PecoAUpGzoImKdC9AZ1PXRgJj82lXCbjYMGsibUD6Yb2bNPFfr9KaW.CtrFfXN54FmXAcTzXme.JspcXR9KWflr9yhwUoNGycaFNrstf9h5yNpYXh1zALHt7qsbEeW6iAqojtcXAcSkPY13OHSdvC584sW1X2F2bv0Qi4la1gnc_fxnk7t22j5uvljQVS9JB23CNxKQP5dGWnYxp3EMhYhMuTL.hp3hx898vATes49Ige9gP4mYX2vE7m4sJzXAybG3xyvizYIZOcvh4iAv7BYy_fKKFFHuoQQBzQKJ05XkM_sNZMTWIA9kyJ47zEnV.dBf8JDBBP5nVBZZz.2HdCyVJHftD4QGrs0VrO.I0AZferKUqB2CPtX_DKzEfLFl7kxK5kZ0dImqamK.0JboDLb1T_4d.0HnaUfdt1HI8UoV8o7nJbaTiZ8kvB7oqeCI7w9fsl_Rq_hfOqLu0XHsgYGtprnk0vqzsU9CVVX8zLBcW53rRcwnMzxfe.9Ml3DLgjniQGHcNG8R3bu7B8mBnp1RKmfLQmrXRLD_OHRNjleCEme5KXM9OMNbWRuU0UUeVVk3dlnkadQu_dF91_jw\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9ac006ed5a7a2a0a\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/akula?__cf_chl_rt_tk=xlwc9alfDx8GVRnjN1opfhFc5RJ2yR3PZQT.mAaOVjo-1765404151-1.0.1.1-xTHodqnEdnK2bSBVISSxcWiNmkwgLocqlzBtIRghKPw\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "leakcheck": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "Stealer Logs": [
+          {
+            "available_fields": [
+              "password",
+              "username",
+              "origin"
+            ],
+            "compilation": 1,
+            "password": "radio2023",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0,
+            "username": "gabriafton"
+          },
+          {
+            "available_fields": [
+              "username",
+              "password",
+              "origin"
+            ],
+            "compilation": 1,
+            "password": "gabriele12",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0,
+            "username": "gabriafton"
+          },
+          {
+            "available_fields": [
+              "password",
+              "username",
+              "origin"
+            ],
+            "compilation": 1,
+            "password": "1q2w3e4r5t6y7u8i9o",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0,
+            "username": "gabriafton"
+          },
+          {
+            "available_fields": [
+              "password",
+              "username",
+              "origin"
+            ],
+            "compilation": 1,
+            "password": "gabriafton",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0,
+            "username": "gabriafton"
+          },
+          {
+            "available_fields": [
+              "username",
+              "password",
+              "origin"
+            ],
+            "compilation": 1,
+            "password": "12345678",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0,
+            "username": "gabriafton"
+          },
+          {
+            "available_fields": [
+              "username",
+              "password",
+              "origin"
+            ],
+            "compilation": 1,
+            "password": "G.24122011",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0,
+            "username": "gabriafton"
+          },
+          {
+            "available_fields": [
+              "password",
+              "username",
+              "origin"
+            ],
+            "compilation": 1,
+            "password": "24122011",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0,
+            "username": "gabriafton"
+          }
+        ]
+      },
+      "size": 7,
+      "took": 76
+    }
+  },
+  "hackcheck": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {},
+      "size": 0,
+      "took": 212
+    }
+  },
+  "oathnet_stealerlogs": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "stealer_logs": [
+          {
+            "LOG": "BnX9M66KmaqmzgqWgQxmbrJB_wO0ST53-DUZCnxDdLwf4JAsUtM2kKGudjeBclJFUquAP2JTpypk9qobA6PGMA==@com.discord/:Gabriafton2@gmail.com:gabriafton",
+            "_version_": 1845719621429100500,
+            "email": [
+              "gabriafton2@gmail.com"
+            ],
+            "id": "abe9cc73ea386000"
+          }
+        ]
+      },
+      "size": 1,
+      "took": 1879
+    }
+  },
+  "osintsnow": {
+    "success": true,
+    "data": {
+      "query": {
+        "value": "gabriafton",
+        "timestamp": "2025-12-10T22:02:41.771Z"
+      },
+      "services": {
+        "osintdog": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": true,
+            "data": {
+              "success": true,
+              "credit": "Lookup made by https://osintdog.com",
+              "search_term": "gabriafton",
+              "search_type": "username",
+              "results": {
+                "keyscore": {
+                  "error": "Insufficient credits. Required: 1, Available: 0. Visit https://docs.keysco.re/ for more information.",
+                  "status": "failed",
+                  "http_status": 402
+                },
+                "leakcheck": {
+                  "success": true,
+                  "quota": 999999,
+                  "found": 7,
+                  "result": [
+                    {
+                      "password": "radio2023",
+                      "source": {
+                        "name": "Stealer Logs",
+                        "breach_date": null,
+                        "unverified": 0,
+                        "passwordless": 0,
+                        "compilation": 1
+                      },
+                      "username": "gabriafton",
+                      "origin": [
+                        "accounts.google.com"
+                      ],
+                      "fields": [
+                        "password",
+                        "username",
+                        "origin"
+                      ]
+                    },
+                    {
+                      "source": {
+                        "name": "Stealer Logs",
+                        "breach_date": null,
+                        "unverified": 0,
+                        "passwordless": 0,
+                        "compilation": 1
+                      },
+                      "username": "gabriafton",
+                      "password": "gabriele12",
+                      "origin": [
+                        "accounts.nintendo.com"
+                      ],
+                      "fields": [
+                        "username",
+                        "password",
+                        "origin"
+                      ]
+                    },
+                    {
+                      "password": "1q2w3e4r5t6y7u8i9o",
+                      "source": {
+                        "name": "Stealer Logs",
+                        "breach_date": null,
+                        "unverified": 0,
+                        "passwordless": 0,
+                        "compilation": 1
+                      },
+                      "username": "gabriafton",
+                      "origin": [
+                        "auth.rec.net",
+                        "www.instagram.com"
+                      ],
+                      "fields": [
+                        "password",
+                        "username",
+                        "origin"
+                      ]
+                    },
+                    {
+                      "password": "gabriafton",
+                      "source": {
+                        "name": "Stealer Logs",
+                        "breach_date": null,
+                        "unverified": 0,
+                        "passwordless": 0,
+                        "compilation": 1
+                      },
+                      "username": "gabriafton",
+                      "origin": [
+                        "discord.com"
+                      ],
+                      "fields": [
+                        "password",
+                        "username",
+                        "origin"
+                      ]
+                    },
+                    {
+                      "username": "gabriafton",
+                      "password": "12345678",
+                      "source": {
+                        "name": "Stealer Logs",
+                        "breach_date": null,
+                        "unverified": 0,
+                        "passwordless": 0,
+                        "compilation": 1
+                      },
+                      "origin": [
+                        "gamejolt.com"
+                      ],
+                      "fields": [
+                        "username",
+                        "password",
+                        "origin"
+                      ]
+                    },
+                    {
+                      "username": "gabriafton",
+                      "password": "G.24122011",
+                      "source": {
+                        "name": "Stealer Logs",
+                        "breach_date": null,
+                        "unverified": 0,
+                        "passwordless": 0,
+                        "compilation": 1
+                      },
+                      "origin": [
+                        "www.instagram.com",
+                        "instagram.com"
+                      ],
+                      "fields": [
+                        "username",
+                        "password",
+                        "origin"
+                      ]
+                    },
+                    {
+                      "password": "24122011",
+                      "username": "gabriafton",
+                      "source": {
+                        "name": "Stealer Logs",
+                        "breach_date": null,
+                        "unverified": 0,
+                        "passwordless": 0,
+                        "compilation": 1
+                      },
+                      "origin": [
+                        "accounts.google.com"
+                      ],
+                      "fields": [
+                        "password",
+                        "username",
+                        "origin"
+                      ]
+                    }
+                  ]
+                },
+                "snusbase": {
+                  "took": 72,
+                  "size": 0,
+                  "results": {}
+                },
+                "hackcheck": {
+                  "found": 0,
+                  "databases": 0,
+                  "first_seen": "",
+                  "last_seen": "",
+                  "elapsed": "84ms",
+                  "results": []
+                }
+              }
+            },
+            "results_count": 0,
+            "timestamp": "2025-12-10T22:02:32.145Z"
+          },
+          "error": null
+        },
+        "osintcat": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": false,
+            "error": "The operation was aborted due to timeout",
+            "data": {},
+            "timestamp": "2025-12-10T22:02:41.767Z"
+          },
+          "error": null
+        },
+        "snusbase": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": true,
+            "data": {
+              "took": 106,
+              "size": 0,
+              "results": {}
+            },
+            "timestamp": "2025-12-10T22:02:31.992Z"
+          },
+          "error": null
+        },
+        "seon": {
+          "success": false,
+          "rate_limited": false,
+          "data": null,
+          "error": "SEON does not support query type: username. Supported types are: email, phone, ip"
+        },
+        "keyscore": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": true,
+            "data": {
+              "Stealer Logs": [
+                {
+                  "available_fields": [
+                    "password",
+                    "username",
+                    "origin"
+                  ],
+                  "compilation": 1,
+                  "password": "radio2023",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0,
+                  "username": "gabriafton"
+                },
+                {
+                  "available_fields": [
+                    "username",
+                    "password",
+                    "origin"
+                  ],
+                  "compilation": 1,
+                  "password": "gabriele12",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0,
+                  "username": "gabriafton"
+                },
+                {
+                  "available_fields": [
+                    "password",
+                    "username",
+                    "origin"
+                  ],
+                  "compilation": 1,
+                  "password": "1q2w3e4r5t6y7u8i9o",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0,
+                  "username": "gabriafton"
+                },
+                {
+                  "available_fields": [
+                    "password",
+                    "username",
+                    "origin"
+                  ],
+                  "compilation": 1,
+                  "password": "gabriafton",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0,
+                  "username": "gabriafton"
+                },
+                {
+                  "available_fields": [
+                    "username",
+                    "password",
+                    "origin"
+                  ],
+                  "compilation": 1,
+                  "password": "12345678",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0,
+                  "username": "gabriafton"
+                },
+                {
+                  "available_fields": [
+                    "username",
+                    "password",
+                    "origin"
+                  ],
+                  "compilation": 1,
+                  "password": "G.24122011",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0,
+                  "username": "gabriafton"
+                },
+                {
+                  "available_fields": [
+                    "password",
+                    "username",
+                    "origin"
+                  ],
+                  "compilation": 1,
+                  "password": "24122011",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0,
+                  "username": "gabriafton"
+                }
+              ],
+              "ghosint.breachvip": [],
+              "stealer_logs_27_06_2025": [
+                {
+                  "login": "gabriafton",
+                  "password": "12345678",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "gamejolt.com/join",
+                  "url_domain": "gamejolt.com",
+                  "url_full_domain": "gamejolt.com",
+                  "url_path": "/join"
+                },
+                {
+                  "login": "gabriafton",
+                  "password": "1q2w3e4r5t6y7u8i9o",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "auth.rec.net/Account/Login",
+                  "url_domain": "rec.net",
+                  "url_full_domain": "auth.rec.net",
+                  "url_path": "/account/login",
+                  "url_subdomain": "auth"
+                },
+                {
+                  "login": "gabriafton",
+                  "password": "gabriafton",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "discord.com/channels/317703287241703424/350207581261922304",
+                  "url_domain": "discord.com",
+                  "url_full_domain": "discord.com",
+                  "url_path": "/channels/317703287241703424/350207581261922304"
+                },
+                {
+                  "login": "gabriafton",
+                  "password": "gabriele12",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "accounts.nintendo.com/register_child",
+                  "url_domain": "nintendo.com",
+                  "url_full_domain": "accounts.nintendo.com",
+                  "url_path": "/register_child",
+                  "url_subdomain": "accounts"
+                }
+              ],
+              "stealer_logs_28_06_2025": [
+                {
+                  "login": "gabriafton",
+                  "password": "1q2w3e4r5t6y7u8i9o",
+                  "source_db": "stealer_logs_28_06_2025",
+                  "url": "www.instagram.com/",
+                  "url_domain": "instagram.com",
+                  "url_full_domain": "www.instagram.com",
+                  "url_path": "/",
+                  "url_subdomain": "www"
+                },
+                {
+                  "login": "gabriafton",
+                  "password": "radio2023",
+                  "source_db": "stealer_logs_28_06_2025",
+                  "url": "accounts.google.com/signup/v2/webcreateaccount",
+                  "url_domain": "google.com",
+                  "url_full_domain": "accounts.google.com",
+                  "url_path": "/signup/v2/webcreateaccount",
+                  "url_subdomain": "accounts"
+                },
+                {
+                  "login": "gabriafton",
+                  "password": "24122011",
+                  "source_db": "stealer_logs_28_06_2025",
+                  "url": "accounts.google.com/signup/v2/webcreateaccount",
+                  "url_domain": "google.com",
+                  "url_full_domain": "accounts.google.com",
+                  "url_path": "/signup/v2/webcreateaccount",
+                  "url_subdomain": "accounts"
+                },
+                {
+                  "login": "gabriafton",
+                  "password": "G.24122011",
+                  "source_db": "stealer_logs_28_06_2025",
+                  "url": "www.instagram.com/",
+                  "url_domain": "instagram.com",
+                  "url_full_domain": "www.instagram.com",
+                  "url_path": "/",
+                  "url_subdomain": "www"
+                }
+              ]
+            },
+            "count": 15,
+            "took": 418,
+            "source": "both",
+            "raw": {
+              "results": {
+                "Stealer Logs": [
+                  {
+                    "available_fields": [
+                      "password",
+                      "username",
+                      "origin"
+                    ],
+                    "compilation": 1,
+                    "password": "radio2023",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0,
+                    "username": "gabriafton"
+                  },
+                  {
+                    "available_fields": [
+                      "username",
+                      "password",
+                      "origin"
+                    ],
+                    "compilation": 1,
+                    "password": "gabriele12",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0,
+                    "username": "gabriafton"
+                  },
+                  {
+                    "available_fields": [
+                      "password",
+                      "username",
+                      "origin"
+                    ],
+                    "compilation": 1,
+                    "password": "1q2w3e4r5t6y7u8i9o",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0,
+                    "username": "gabriafton"
+                  },
+                  {
+                    "available_fields": [
+                      "password",
+                      "username",
+                      "origin"
+                    ],
+                    "compilation": 1,
+                    "password": "gabriafton",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0,
+                    "username": "gabriafton"
+                  },
+                  {
+                    "available_fields": [
+                      "username",
+                      "password",
+                      "origin"
+                    ],
+                    "compilation": 1,
+                    "password": "12345678",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0,
+                    "username": "gabriafton"
+                  },
+                  {
+                    "available_fields": [
+                      "username",
+                      "password",
+                      "origin"
+                    ],
+                    "compilation": 1,
+                    "password": "G.24122011",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0,
+                    "username": "gabriafton"
+                  },
+                  {
+                    "available_fields": [
+                      "password",
+                      "username",
+                      "origin"
+                    ],
+                    "compilation": 1,
+                    "password": "24122011",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0,
+                    "username": "gabriafton"
+                  }
+                ],
+                "ghosint.breachvip": [],
+                "stealer_logs_27_06_2025": [
+                  {
+                    "login": "gabriafton",
+                    "password": "12345678",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "gamejolt.com/join",
+                    "url_domain": "gamejolt.com",
+                    "url_full_domain": "gamejolt.com",
+                    "url_path": "/join"
+                  },
+                  {
+                    "login": "gabriafton",
+                    "password": "1q2w3e4r5t6y7u8i9o",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "auth.rec.net/Account/Login",
+                    "url_domain": "rec.net",
+                    "url_full_domain": "auth.rec.net",
+                    "url_path": "/account/login",
+                    "url_subdomain": "auth"
+                  },
+                  {
+                    "login": "gabriafton",
+                    "password": "gabriafton",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "discord.com/channels/317703287241703424/350207581261922304",
+                    "url_domain": "discord.com",
+                    "url_full_domain": "discord.com",
+                    "url_path": "/channels/317703287241703424/350207581261922304"
+                  },
+                  {
+                    "login": "gabriafton",
+                    "password": "gabriele12",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "accounts.nintendo.com/register_child",
+                    "url_domain": "nintendo.com",
+                    "url_full_domain": "accounts.nintendo.com",
+                    "url_path": "/register_child",
+                    "url_subdomain": "accounts"
+                  }
+                ],
+                "stealer_logs_28_06_2025": [
+                  {
+                    "login": "gabriafton",
+                    "password": "1q2w3e4r5t6y7u8i9o",
+                    "source_db": "stealer_logs_28_06_2025",
+                    "url": "www.instagram.com/",
+                    "url_domain": "instagram.com",
+                    "url_full_domain": "www.instagram.com",
+                    "url_path": "/",
+                    "url_subdomain": "www"
+                  },
+                  {
+                    "login": "gabriafton",
+                    "password": "radio2023",
+                    "source_db": "stealer_logs_28_06_2025",
+                    "url": "accounts.google.com/signup/v2/webcreateaccount",
+                    "url_domain": "google.com",
+                    "url_full_domain": "accounts.google.com",
+                    "url_path": "/signup/v2/webcreateaccount",
+                    "url_subdomain": "accounts"
+                  },
+                  {
+                    "login": "gabriafton",
+                    "password": "24122011",
+                    "source_db": "stealer_logs_28_06_2025",
+                    "url": "accounts.google.com/signup/v2/webcreateaccount",
+                    "url_domain": "google.com",
+                    "url_full_domain": "accounts.google.com",
+                    "url_path": "/signup/v2/webcreateaccount",
+                    "url_subdomain": "accounts"
+                  },
+                  {
+                    "login": "gabriafton",
+                    "password": "G.24122011",
+                    "source_db": "stealer_logs_28_06_2025",
+                    "url": "www.instagram.com/",
+                    "url_domain": "instagram.com",
+                    "url_full_domain": "www.instagram.com",
+                    "url_path": "/",
+                    "url_subdomain": "www"
+                  }
+                ]
+              },
+              "size": 15,
+              "took": 418
+            }
+          },
+          "error": null
+        }
+      },
+      "summary": {
+        "totalServices": 5,
+        "successfulServices": 4,
+        "rateLimitedServices": 0,
+        "failedServices": 1,
+        "hasResults": true
+      },
+      "mode": "individual",
+      "timestamp": "2025-12-10T22:02:41.771Z"
+    }
+  },
+  "room101": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279ac006ed6a832a0a\u0027,cH: \u0027pRaJFKIksI2KFn.f.wJhZR.xup7UE2ZSS0B3KyW1wsw-1765404151-1.2.1.1-ARxkWEd6xQp..mfZYQ9AGu8eR6eaZHmopBF2vcxZudBwEysLHojoaq.9YcM3I3EW\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/room101\\\\/analyze\\\\/gabriafton?model=gpt-4\\u0026sources=true\\u0026use_case=investigation\\u0026__cf_chl_tk=KqZZdNfwezNiR2I_quKCWTo4epKSiIhFUXNCjNyM8Uw-1765404151-1.0.1.1-TDbWg5YuO1BHwEyonwM4libLBSFt.H0Vky7yvjL37ug\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765404151\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/room101\\\\/analyze\\\\/gabriafton?model=gpt-4\\u0026sources=true\\u0026use_case=investigation\\u0026__cf_chl_f_tk=KqZZdNfwezNiR2I_quKCWTo4epKSiIhFUXNCjNyM8Uw-1765404151-1.0.1.1-TDbWg5YuO1BHwEyonwM4libLBSFt.H0Vky7yvjL37ug\\\u0022,md: \u0027t78crClKBo5awK_R.hj8LL.mbxXboemLu5LyzwFIPms-1765404151-1.2.1.1-mIJARc_MsoPq5zYebyCdVunhlvEgNhvaJOOp2eReF2fhuzL5aJoMPRb7.ctKCj5pjISCS0pt5XecXzCxx937vyT4rpnc8QybuAW9rKhsQwB6Jcat9TqWhJaeeooOigyCQnsDNQUI1eeQAro77rEm0IcPx5ZTn_83FQvePcjNe39SvTQCi6Y9AekJGT0RHRXOCV.H_tuE8lQ2h4mA4Fqvpx9pOB7IJgD6Vxf7gLmotfO5HojzuoCwdztR_4zPMFvQXmSiwmIM0EygSSG2qhnko..yA23x.vvhn_y1v.WIJLaPJikUTVNc7OXmkGjPQ6gAamjiGTEhyTacTqSF14sb9HyD8pixpht_ImvokwPTJpaJM0Wsw7x940c3ZwzDRBodwxGMGMKJBPR52TmbVg4JL2aAqVgi.pDaWu1TWrA_4qox16mG.jGItEsa.LG5Iyn3AVxnGLvm7Xoxk5tvDkJU6qN4h2qh4aiPU5gF1TB6NWVTxzKOfK86dZgUyj8ReqckXXnwgcTmVU9e9B2KSsNuBhrNNp0gmbgcq4AjHX7fflvH6CN2n553ffGFsYZO8pwPNmLibmexS.1WSVKK8oWEcaMnmu1NTSPpF52YhMj7WOiVDI3jDULDNNuCEOAlE4Cxb_kVP6CVEbSBZOzDZljMqoY8lgeT8HJ6vQ.YBds5jgFrO7q1szDh1fgZiRG4wAomMP0LbNmt.biK8z3cKVoEyYJ6uILvMOFpceknLbfEqg5HhomJhX.SDb5fU9OzFulR7Dce0HdWgWUA4gIyYITU_D_sYnXVUWhTpI_6fpdVYqkzoSnVU8MYF14Uv3hI6DikgS0D9dT7QPfX.t8I8yZm0QCjnVK2uvr8ZI7Yy2lVQPlBuowXU2kjT8T.8vEX3RDDHxZGQ6svBL2YkxajH9HLgbLJeRBTrHpFsCGFOh084RE\u0027,mdrd: \u0027TNUzr_cTIuPg45SqClTyFcEhjkPyTXIB7YUuAMJs6VI-1765404151-1.2.1.1-GbEfy6Qh6dhV8nW44mpEZ..0xIFVZQSScXM9BzV_oaxS7BcNyPCOBiqFD3EnQDQN23Hw87VFVwgT5agi6AnBHTYKfUUAcgW5Ad.emLtE7XonLk3_7DhPFUkhGHP.6myfqbr8MhBtYNRGI3PfyQZD6BQg2aGw.z96WW0rsILSpAC1vtqCNbUrHJo4hLjKLcbOVw7PNoSxkQED6DhD5n..75m0svv3P6WBDliJAbHBrn4q3TVZUNzjhBdkhH6JVr8FEsTccWIXaySrgC1eVxdGoQQ7rRUhUniM8cOyZX8JRL6J1NYqHuHfXmncWwdfCEN9C_9MfJklyHIHi942mlTsvrGw3gUwc7MguZJTIvR3ExjGx.nUeLjbovC669dIEb892K.6wN18Y36nO6rbxbF6IprsCCjOs8T8ZfXFpRHfVCXjMCFkkT1HJI25djk9O2Zd67zsAETP.MnjGYaLSrg093TqErqZkiEGTMsQtl28wv3n5Sc8aOETJnin02h3r_QvSJzEnvbCy6cxXXjLLk0uoFzvtjyVD2FvoAH2hLs.AEsoe5Na7Rx6ZCEZ9D3j0eZR6YdDNBMfTYUvnb79XoeeZ9C3Ks6VWiubGWjJsV79qlGUDx2NGqkO6l42VDLw9ZvJa4AgVG4BxZTwUP4iZEpStnuENd7W2AlJwWQ0OuVNZCkkPR6sY5H4Nh03uPK5nm8jOP0j8QGM51o.2SNEfgnZuNd.IWVq2uT7Ey6YmfwX7TSLBmrtDb0ScnD6VDqTNpNZ51XnRly50ufYMeW9n8pX5VpTzIXerZTJ.q.EU338rtzfk9U3mGt8dINUSel.DS3NN.92FJeXrkjbPILpLh_C3EkQGqyUs9wVpuvmJRE8BIpmog3r1p2Q52_q7Ey7zmuZ233oXaFOSzi6gKQHPeGg5u33_0kDu87kf17khCdH33CD3k5fH_BjiytqW1AhKKR3wxBATiPZFX5RGuP4H8SCJWtvi0C.jYI3zUGAEWbHeDom8qdiGlmTTy_2oSSxu3BNHGsuHBvHTGST3TTZ1BtOJGYaQn0oKkTXQzOk4UGUoEPa3c1MeT5Ad5.hF0_n3QYnt9ULa3ROXEqSYLC5VmCIQ2Zh6.oHTh13pHQKN4CzH.CilBHCRGr5AemnfLIFLxHYzZgozDouFMIkIzizhRWU6lKPBQ1kuMBNScvxclj3d9EEVAlXp03l89YtgD9PNZqITtbrJ5.a8Dtsh6yTIgkkKmcGmUIlE6FBqByW5jyEtFOLfbUc6B.FWOatVZO8ERx9f7HwMFSuMeJidvfDQYhyhixzZk7RqF_lDQ.PnoOlIIaDLcg4_oxfjgIiz5oXVPl15p2kW9PUxynKefeoB9I4pNv2TE8C0Jk6wxeiwYmrfYVos43o1lr2h7k7mSWsaW.s3FNDshpzfc0Pn8t7HMzxCvJ6YZG6tV8Qp6LADLnqZWwZscvUoyLR8a_6b1wz28h_ZiseolPmL1bIhIGhrKE.cqTFeh87GxDlZqJVKAJYEPTLCWV3WzHXAGVsV4ES8ZyYmv2vNyfl8lt6Szp1Xp9VRtwxLOEcqKhq5dDXJ9HsRWWi8CXvbQxTTd7yjXo6xWyQEYTrl1PBMJXoHFtHeVXvH9XLggkgwMoekXcLPQzE9AyMC8MLC1_8W3DIZRoIZytb_ARa75DsYN85Z427DsWkzSGQF8KwrFGWbsa5mei9oHqkTmy0FhdoAKFpMECZ3dqjne64JSej15bh27w4xfd9.kY.rA_Hy1wfRhRg9rq3un0VJnW3JhrMk9qcYDOqEliWgjRU2i3pPw2lO8JZ6YWYLBTdgMStgugkUgTmjzTkrY7UzvLUBuaJagLi0DLyU5fAyAeBV294waNEE5InkxYgtuTLvqhHN.wg3OyFXOj.iH05xsqYXbz0kbn3sXiMLhSEfzzpcai8xsVee8pPWSRvUOblaTJqr.iuhJ1V0P.cUfndDLZSorGfFUe5Srxh1hlOtBSvfVmlB98WM72JP19J4w\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9ac006ed6a832a0a\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/room101\\\\/analyze\\\\/gabriafton?model=gpt-4\\u0026sources=true\\u0026use_case=investigation\\u0026__cf_chl_rt_tk=KqZZdNfwezNiR2I_quKCWTo4epKSiIhFUXNCjNyM8Uw-1765404151-1.0.1.1-TDbWg5YuO1BHwEyonwM4libLBSFt.H0Vky7yvjL37ug\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "leaksight": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279ac006ed6a852a0a\u0027,cH: \u0027JqyseRmLOvMS0VBjCrSh9nvVh5ClZIsUtB_5JSfTEqs-1765404151-1.2.1.1-HzFwEQ3HiZYr6vdGAtVSNNNBvv_Lvi76Xq.8T1gDs31Ic5RIzHR8GCDBKW4no5KT\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/leaksight?__cf_chl_tk=Sxqll3GiRa0MG4So_sUNMkEEcdCGkgFl2PzR7e5Pw3A-1765404151-1.0.1.1-TzQv328pl1L0qd0GjB8GvSajRWauRJF6pBj_xVQEh3o\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765404151\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/leaksight?__cf_chl_f_tk=Sxqll3GiRa0MG4So_sUNMkEEcdCGkgFl2PzR7e5Pw3A-1765404151-1.0.1.1-TzQv328pl1L0qd0GjB8GvSajRWauRJF6pBj_xVQEh3o\\\u0022,md: \u00279uF8TQu9sfmjxayeRKwS6CXc5.ndpV2SkU.fMmrA5YU-1765404151-1.2.1.1-YnmkBGXn86eDbJ4vUsRIRvbckJkO3vxMwX5kcdaYGscCuaWgrzj2iV1XSmKaXsihiCX.AjaL9cI5svnbabfPkQrIiQBshA06Fs.KKFIMjKFTS5eOScWE1wqxRv8vqyGs3NTCwuHs_xGBzhAcg1oVArTmpyzFLsIQ6lqx6Fg11TygQnA9CL2vgt6nSaC2R5TfxilKlubrsBvX554zmyzwDULJ1BMGTgoCqYPfFkxrJhSZOwYjiwoUNnwCBN9.zoUQAFJ5ix90VTMIeWnqrJ.fbVEv9wqeixYlzHjN9RGMsOn82niEU9zDRCMtk_9YEMBRk7MDWKiQAjvzQJhjnPwlMi.HxvbgUjifG5r_2N8kOp1YRpf2NjBOW2PbcbgfPRV_fs.MCh6mQUlQV95sbyCvavJL1U72YN4sBZ3vH33mFypxq3.jznoLz7BI3F1Ms8kNOHvRPrcgPA0aUj.dKYm4mh4EKdiKvmTGDYOpjjG39f0a1AAkL11y5Rffv8ZZPMKFfX5_Hc2taYvMPjh.38EOMX7LfYazAsGIXBjtOkj5z4SQn1Tc06BLOk8._7NI3DT5ntplcuY3VPKOH4EZLaVC2IyWsBRJId4jYbxJreVgO0Xg_jpcdzD7ZxyhFJO9E0wuOAcbIf9PZEMwN2zWONGXtq.pCvp09IUIwZEwU72zdwItjdhP6Iy9Jglige5a6ql.tgw1rZllvodwKVM9iBccjeCE9XjNI5ebN2UoXuBshvvgwh_Ao6PE5ugoUfDZjWKcPxnLdcpSfQ3WuC3tE4zy9vP6Z9tlf6uEq2TvkyJWuvb3QvTKrCHNDXdox.wVJojZB_ZhSPuBc6uuRpi_2Rln1A\u0027,mdrd: \u0027fCBP2ZgllR1_mzfd1K8mSs0_qq9voDWD5MC82RySrdI-1765404151-1.2.1.1-dfkNJYDrfN7zCSKqa5FUx_EDhNRGh_HzEXX8GuibfL5SE.so0WPSmZCTUeOTssNvaCnZvbMCIF5B.gbew.JiXHVGj3wqcvwmWKRj3kErkLGPrhADAZJvCenxuE3EnSUnRXapCO.FPPoGDOA3elitrC.AmbgVsOrhxMRbnLSleSc5E8lYbPXB3y41Dh68_MVo.zBlTubITZ8OwA.lUIOkY5yDc3JThtZyJDhJScFgxFcRNR1YUzor5x5U33FJd8duvyFI9rQmoEBVkujzeqZMkTgrq3nHoOBgC0qXVvB4mrHdCmy1ksm5eZsRxXa0dO1EWX0Adtr8yHOJRVkLzfw4FCijthxEzx5C0xYd2BcmPL4yc37kLFB3Mpc8AF8sVg86HrG5UiviKL4dmh8hLS11_63Mm38iJEkJo_DsXtZ1hJ0t82bSdrJ0cQ4rkrSupO.QD27d3Hyl7HJNTeHJCt.h.h88OPkfhluL.eXm5NwIXjVNiFpNjJOleri1XkBYUva9ZDcAZQkoUbSr22590kT2sXMRTXs1LzNWZ6F8H9cV63LJEjDzKdwiOAamexY08A7sqA2QSMq9Jw6_iFANmdkhR3GajdnNtF4.Ze8hRRXnzUNXLo0fuvPfNW7opw3IFnxSNGGzDHtFfvnqDaRyQDw6EhKCLXiaGnSYOVvSgnJRrZwkc7xG7kU9rdz8JVFgir4cKD4ihezer4bBmBJAg.DTtYMpudOjLHJhB1Zu29CNeJfMjrXvICtDHQgcRs8u6HHEdm6iIHUm95rP7Vr4hHuwx3eb7Ro0C.CvIrWl36epyppOzhaZIOdpXiluL7mKGTP0SvrqWTP1GcZEqUZAtjNTgvPzNGIF6m68CJ6zBLfioCxoFEvz4woo76b383cjl.q_Bao7.7bizD72mKlDNbSkXtVKbYu9HXqc1hV9xBxRpr5yFMSPc1rWVkoX.Ygsy1mVMv9bJYIuGqE6dQqD0Ld2FEB9KgTQeYEf9ixhTSQjNNQcfUwv07WGlvHArq5eAj0dRiUei8_0tV42xG0PvkmQ_aKhawJjDdd6GbtVts7YQe.GTGEFNjwXiuN3JpWfVHG6_aGE8JiCo6hRCa_DLpNmwSVIZ.i61V_jKVjFaACjxwGe3osrqpfWDu7Lx0U1Gyw3JEEtlQ_SSJSpGrEwgESU_N003j.A9.20MOSKyeCZZPFLfSjMfNg1ujj475YgAT2_GxOAkWdEGOA4.9b5sVE6IIHT3Wc17Y.NQzdnWCzslR2Uw2i47Q91Y74hRdkQh5tMkSVOpStqJ2mJPbs6ywF5AlvSIkkQHGoYTQmHihevaHRs48ROmdGcno0MpIa_qg4lfaN66verZyMBSxUU7xfLtnoL8OhWrdkdDLhqP3DuvP9nVR10tc1dN3do6wngftt0cr0_IXm0zsVkZlTZXzllir.OknAqaz8im.FK5VrORYNrEFGFRr8EEtrgS7VmYodV_VWYrFPx_GjFLsI3DXyXfNFuUledpIfwigFZQQWdAeG6qXsSrGHhU2OI7atLUCuZu1ay.SHZwHVdNjVa_62dB54nmFp9O90eDtQfaUAUIiCRftcax1kN4PP3ay0aoxnRuuv57856ZY_qux8k3ui19ogU.zq6pcpsLt.paEO9CBUJjBg7nk1tnPjnwW3OqW_TW5DUvTiR2KupO6cMoXdxdyogeHWopG9uB_ksZGHAJ9w85kO8TA47sFA2i6PBpp6u9ac184eZ9a0CLoM0nDNF3njEkb6BqHNuTnVRjOSALCKtUvHFZd48vckFvPJo3QYMDgnWIJQnR6JewFoHFwAKI6lK9zG5tRlLIE5TP31s6a2QGuzBheCOT5TFodfL5Ldzy8xBqUkdZQq7QsuK9ec8FxMoqFjmGqfUI8hhX_wGdLdzRA_Q68WTYZ2tv9e9qPr_MTD94IF1dqWet9kVxh99e_wSuRPrnn.iwTvNmhF9qw.N7xKMFG8.c65IWsAcmQfqk4JaTTonsiHJedml1ZxRuBIz1PjReX8OxMBUmze2kcwp9aFVvTTjCY0a7YRlRZywcRrNX7gX_K89CgeI16hCYf0MGgfTwYdzQpVF8dg5nmvX2FP1GXIEuiHexwUB31MEVl5JyFP97oEMwl8eKtxLHA\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9ac006ed6a852a0a\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/leaksight?__cf_chl_rt_tk=Sxqll3GiRa0MG4So_sUNMkEEcdCGkgFl2PzR7e5Pw3A-1765404151-1.0.1.1-TzQv328pl1L0qd0GjB8GvSajRWauRJF6pBj_xVQEh3o\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "intelvault": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279ac006ed4a6e2a0a\u0027,cH: \u0027oijqjzCy2kPBJBn1XJls4upkhJqKQ_2L1MojH7Nv6nk-1765404151-1.2.1.1-KCNWLouob8uK20crJRMUJzuuFtzv6hyse7OPA1gN3WCuHIqrlDdJAgYhPcFHC_Ql\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/intelvault?__cf_chl_tk=YB83HZoCcD3Gjhf7UPasLJ9G1DextMaqBFrRPwm7NHk-1765404151-1.0.1.1-IfIHDA_Rhge1Nade6_7HFjBxOM5fw7LCiyOiPagd3xU\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765404151\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/intelvault?__cf_chl_f_tk=YB83HZoCcD3Gjhf7UPasLJ9G1DextMaqBFrRPwm7NHk-1765404151-1.0.1.1-IfIHDA_Rhge1Nade6_7HFjBxOM5fw7LCiyOiPagd3xU\\\u0022,md: \u00279q3rJ52JU6LajE0zamQoXqElB6U3tjs3DSBiz.C9Yi4-1765404151-1.2.1.1-kiao.EI2Yc25pyQ6opY0TqQm3i.V_oQXoCSW0Pxaijrm3lB_ZPywbE8RQX.Mto5S0SAWBP2SHpBl_mwx4yVAGYpSw6o9ocRP.nEwDjovpgSviCtGzcTXEsCnjOxgYsBA26oI6c9mf0vfQP8uUNt6k4GRsGtt0arL8EQZjuDQs02u1Fp1VGS7yXUL_2flGgq_Jyjt8ZrPsN7ZQFPhGBNUxjoaGmdu_z0zqXKGVIjKkUDsf_6aNUFKIiEXBGzoI6M23jNNv07rqrfp2OSCy_l6lfVdnW7ilx757uFIwTgAhbsfpp5oLbxGszOzeJZEedWu5atok5bzxK4au7Baoj5_UoHRnEsPIc3SspD4DGgMBqZsu0YG7rwTXyRacvlITRKvukBPbW8iDQiD0pQwdwCoXKwXo.uCFbljJQnJ0CBxR5VdP70nd5LV7UtfC5NCp.dpdFQKboMoiAXsnlmVHWyJLFMMRD19jqHRbeXSdiOIDaHTNBP6PlFtrC78Rq0FHKAIPjU0EwTa1UtGbCmXJ_TU_rHTwAVfN_pL1twap_peIPU8sPHa4D65azguDg0QQbHAK5oBfF2rpSYLoTzJyqLpxC7p6yOCibg5UFVkRko6g.jiD0e4sovASrqAe9WHGYqGYu4bPITS4WL3OUImcWJMBshITRnNjqI9iYpd5rpwpdXCHesctW45ACo1Zqea291O3rQ_GmdU19B3wKtaf9_fprPS4aCbOdDbAqI4NJ4kAb.PgZ3LjaKW9egz7JilO_GhoJmGRx53u1._R9sU2jnr.aN6qYBascxN2ZTqCu3zFd0cwD66QKr56wGK7TdtPYYmIF.A5d3AQDtYJgJL5TcG7Q\u0027,mdrd: \u0027IXwqux.avTv.ZioFOQH89xltqQPdznJQ8lnRA1f2itw-1765404151-1.2.1.1-7iyUk1so05mGqPmf15sSNmTVsHPWreS1wc.ooa4Iz3XqDB8OiKAI2ndaV.j3DHEayUm5ttDJB0uQyHuwfNIK2TK0aryNJgxRqqi2fDrW68holYmhw33_bLSPrmJjR_kSRTZmYezfrSG5BdFK.VOdrpkt8zx4FddapkyTNUUJbcJRiw2.peEFrNwH1u9bZFewAm9EMFW70b5hCd31StIq.PTnfU_ZzZgYt1Oz1qP.GrdkF1JFAapIZZ03rxUYiMe7C6.Oysx9S6sxqo2HRWlo7rhRAB_Je1tLmYPdpE0ti3Vc68XePdPftiN2wuYlk1pEdrLLxS3wa6a1iXlwtT_tjNusjAwSvLIUmpkhhjfRyP0OCG8jAa7gu6KfhPxyxQQnnmhKABhuSoWwloV_vKbG7_BbVp.rzPzJPs_IPdMB28YrL_IbF31GHqnjwWwKF05gRw67xUpXQRBhYKnkmHOmG3Of6sDJJXQIWB0hCnhroEchIkbM3Xrqq1YXMASlaU2vIGZLadYKx8FXdup6U68Rf08nt.kvBwMO1TNwv6Jj8yx3aV8ecoHHwPh2Bk8a7hC7vq570887cw3hG8fPJjFpVXNBjbfv1c8w9szWMxzwPADvnouHzvI_LIpmdilPTc3NZqzZwpapW7a0pKGjQ9yuCOWvO3AJhXfinmN5LuFxXRT88HMwdfAbLW.rpI9QLahYS2S1Wl_q_mwZX01i5SnTZvxzasKzaLEeJGzAmNhezKLL1wtrvE10BJfQY0KVq0_BMN_jo9iGIvZWUZGOyWz7XEAEvAgB9yvXJKD7wgDjR078xf0Je_kwa1stFDlc6fZybHoRUGxocFfdp03NvWRCcQRHYbcqzLcNcQFz5gtyfNfDVsdodiArsiE7Y5mK1X22wLf6eepJ4ngC39_R8umb1but7NLiCyymrEi8zOLS62gou0gIhY3jYZTV11S7a2.DSSMnjNwyZUg03OuREgRmZRIXlIBfTV9JT.ZLanXV3ciJA2NLW8BSFJIafuOEHF1o2yd2e2lRT1updlH6YbdypJ0v.o2kx9htopqECRs.wdOhst0xQU1odWJxClCjrx7wQNVLrdqd3rHHjW4tUhzs6kO9to5.Lj7JJqpbwm6lo6OuZIlr939arzOpQEKJx98KnUFEC4W4mLqbXDdPvnApjS6Rmxz0w0eaa4Vk7R6FHh4bp6LiE.bqMJ6z6_yLDnR6ksE.FfcCZqTGKkyxDFVcoDm0tdSXpO0v5C1aUNahqr3.SdnsZ2tQqBLkaiTHG6zR6TYIZPb3hv9ltCs30EYMXJqvK4yg1nKN2IDo.mQ_D_WhaiiK3nZnH7Z7z0u2yWM0wYmoOSca45ak7ZTvX91fb6WKgCzhdkiLpewFs79n4eEXvNCCQqUAH4ebWEcngnMZ1b8dADYYel6CXDpj4Pn9Wla_R9SBopWC2JYAAJAgKS8OtyD7etGXvnvXa7raDWHQNV0NHw4r7EbkRfzmj6j01Pgm_pmetVdjslgtWkfO32R17mZX9O23.96DcEVJ1qs7N724rjtsQr1qj.seBbZMf9YKeiBzG8pdZ0EmMPtYCiNRZQanCQPzPCw6Q.H_SwRRf3q2G5inXc08YedDP0kaVuE41Tz84UvpHWAJGPy.wqMMCUnr.BnJqssrN8kc3ZgbXP38vSDFFq2F5avG5LIdmT6Yt7T4YjqzpTemKGmrKTmtGG9yTywZ86CGR5AIDSJFjEtaqem8jRNQTwOaxeb2yPHt1TVFUPQv8fRcNnLlNsBvpQ9j4N4k7qNNGK2lwd9QLa8ynYECUxyFOiyLWeoghO.CusHy9terlo8RUzJbrKhxvLlOqe79_1dARW9GNGSRsqNzW8ktXlqmnxm_BSI2A6vAucTH61BIH2FtIIUKcoikhfGiux3yGTmuAHPEm9yhggxRHW95zEkIYbXcES8OZvkYCGMXfRPUaxHFOl2srKal8FD.a3qENgR5FiFrX9kJ1aoWq1fNzydRJUp3EARrf.3R1sDoWfKXPdaxPdLmuRK52ONCybikBKr18WQHv6QrqbWtZ0r8UHokj1hiEEK2pRh9N5ZxHIl9p5GTe2_YRswP6ZTDuIpD0_rNw4AzIvZF\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9ac006ed4a6e2a0a\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/intelvault?__cf_chl_rt_tk=YB83HZoCcD3Gjhf7UPasLJ9G1DextMaqBFrRPwm7NHk-1765404151-1.0.1.1-IfIHDA_Rhge1Nade6_7HFjBxOM5fw7LCiyOiPagd3xU\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "xkeyscore": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "stealer_logs_27_06_2025": [
+          {
+            "login": "gabriafton",
+            "password": "gabriafton",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "discord.com/channels/317703287241703424/350207581261922304",
+            "url_domain": "discord.com",
+            "url_full_domain": "discord.com",
+            "url_path": "/channels/317703287241703424/350207581261922304"
+          },
+          {
+            "login": "gabriafton",
+            "password": "12345678",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "gamejolt.com/join",
+            "url_domain": "gamejolt.com",
+            "url_full_domain": "gamejolt.com",
+            "url_path": "/join"
+          },
+          {
+            "login": "gabriafton",
+            "password": "1q2w3e4r5t6y7u8i9o",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "auth.rec.net/Account/Login",
+            "url_domain": "rec.net",
+            "url_full_domain": "auth.rec.net",
+            "url_path": "/account/login",
+            "url_subdomain": "auth"
+          },
+          {
+            "login": "gabriafton",
+            "password": "gabriele12",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "accounts.nintendo.com/register_child",
+            "url_domain": "nintendo.com",
+            "url_full_domain": "accounts.nintendo.com",
+            "url_path": "/register_child",
+            "url_subdomain": "accounts"
+          },
+          {
+            "login": "Gabriafton2011@Gmail.com",
+            "login_domain": "gmail.com",
+            "password": "gabriafton",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "BnX9M66KmaqmzgqWgQxmbrJB_wO0ST53-DUZCnxDdLwf4JAsUtM2kKGudjeBclJFUquAP2JTpypk9qobA6PGMA==@com.discord/",
+            "url_domain": "com.discord",
+            "url_full_domain": "com.discord",
+            "url_path": "/"
+          },
+          {
+            "login": "Gabriafton2011@gmail.com",
+            "login_domain": "gmail.com",
+            "password": "gabriafton",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "accounts.pixiv.net/signup",
+            "url_domain": "pixiv.net",
+            "url_full_domain": "accounts.pixiv.net",
+            "url_path": "/signup",
+            "url_subdomain": "accounts"
+          }
+        ],
+        "stealer_logs_28_06_2025": [
+          {
+            "login": "gabriafton",
+            "password": "1q2w3e4r5t6y7u8i9o",
+            "source_db": "stealer_logs_28_06_2025",
+            "url": "www.instagram.com/",
+            "url_domain": "instagram.com",
+            "url_full_domain": "www.instagram.com",
+            "url_path": "/",
+            "url_subdomain": "www"
+          },
+          {
+            "login": "gabriafton",
+            "password": "radio2023",
+            "source_db": "stealer_logs_28_06_2025",
+            "url": "accounts.google.com/signup/v2/webcreateaccount",
+            "url_domain": "google.com",
+            "url_full_domain": "accounts.google.com",
+            "url_path": "/signup/v2/webcreateaccount",
+            "url_subdomain": "accounts"
+          },
+          {
+            "login": "gabriafton",
+            "password": "G.24122011",
+            "source_db": "stealer_logs_28_06_2025",
+            "url": "www.instagram.com/",
+            "url_domain": "instagram.com",
+            "url_full_domain": "www.instagram.com",
+            "url_path": "/",
+            "url_subdomain": "www"
+          },
+          {
+            "login": "gabriafton",
+            "password": "24122011",
+            "source_db": "stealer_logs_28_06_2025",
+            "url": "accounts.google.com/signup/v2/webcreateaccount",
+            "url_domain": "google.com",
+            "url_full_domain": "accounts.google.com",
+            "url_path": "/signup/v2/webcreateaccount",
+            "url_subdomain": "accounts"
+          },
+          {
+            "login": "gabriafton2@gmail.com",
+            "login_domain": "gmail.com",
+            "password": "gabriafton",
+            "source_db": "stealer_logs_28_06_2025",
+            "url": "discord.com/login",
+            "url_domain": "discord.com",
+            "url_full_domain": "discord.com",
+            "url_path": "/login"
+          },
+          {
+            "login": "gabriafton2011@gmail.com",
+            "login_domain": "gmail.com",
+            "password": "gabriafton",
+            "source_db": "stealer_logs_28_06_2025",
+            "url": "discord.com/login",
+            "url_domain": "discord.com",
+            "url_full_domain": "discord.com",
+            "url_path": "/login"
+          },
+          {
+            "login": "gabriafton2011@gmail.com",
+            "login_domain": "gmail.com",
+            "password": "gabriafton",
+            "source_db": "stealer_logs_28_06_2025",
+            "url": "XRZRpC4nQEapUeA1mrRoHluEmRoSWFYulrCH3zQK7sXTJ4hqbpES_D6dkpAMs70gfiAxKKO8RkeqKO8ml0EisA==@me.pou.app/",
+            "url_domain": "pou.app",
+            "url_full_domain": "me.pou.app",
+            "url_path": "/",
+            "url_subdomain": "me"
+          }
+        ]
+      },
+      "size": 13,
+      "took": 228
+    }
+  },
+  "oathnet_breaches": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "stealer_logs": [
+          {
+            "LOG": "BnX9M66KmaqmzgqWgQxmbrJB_wO0ST53-DUZCnxDdLwf4JAsUtM2kKGudjeBclJFUquAP2JTpypk9qobA6PGMA==@com.discord/:Gabriafton2@gmail.com:gabriafton",
+            "_version_": 1845719621429100500,
+            "email": [
+              "gabriafton2@gmail.com"
+            ],
+            "id": "abe9cc73ea386000"
+          }
+        ]
+      },
+      "size": 1,
+      "took": 2103
+    }
+  },
+  "breachbase": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279ac006ed5a782a0a\u0027,cH: \u0027uUyTYFmY6r_qlnjT4Y8MOr8SRMRTd0oC8sUopKIve3U-1765404151-1.2.1.1-4hA0pX3GTG8pg.r82lzGUhHth7eLvHbc8Xql3zsFdz0OD5BOx5nSKu4S5lYr_ig_\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/breachbase?__cf_chl_tk=1oGpM71wUB3ER2qlWTWFlF5vv_.zaAjdYhVRc3qjXto-1765404151-1.0.1.1-nUZxnJ6gFf68wZKhxsRj0OBH7NQ0AyuFiKZLinCWJ1w\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765404151\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/breachbase?__cf_chl_f_tk=1oGpM71wUB3ER2qlWTWFlF5vv_.zaAjdYhVRc3qjXto-1765404151-1.0.1.1-nUZxnJ6gFf68wZKhxsRj0OBH7NQ0AyuFiKZLinCWJ1w\\\u0022,md: \u0027xxJBT_jSo_btJ.2TaRoJY1FI8OkWc6tFjw716oWyp2w-1765404151-1.2.1.1-iyg1PYxpsDhV6AUhWGyeBjKvauTVVAoh8jCW.k9G1Or.EO2Pkgj2c9Wxpvu5iOnF9YZ5PyEJEN0EYQitA7NS9Gad8XbLK1A8xGyzGVewTRCo88pdMdFwUqyX6LQL5NCtIPmGJmkVVvYtGY1v47vQFLY_ujd6UUCnrqACtEy6rI5rRQJcG.bpBjT.ZIWYzJBJjvA5jadKu97tRDjxfatXqpqheHAhCaiDD3qwZkG6BNOk9K.WvGCdsecWk9r5TS2mJErVRbyEYsVN.JMPoOSmCgixxkhlPxELuGg36XOV.cW.W.knKxwSSHL4aHugT3JZf7mnaG9CJZG0aHlaEANI0PwgJZLGoSc2VPd436Q82ayImAp3TlVL7JtUP623r9iE5P3Z8khtqI7jnRivRPbSNsitiZ2Tv7HPENEWQkLCkE7uqP9PXsz.Kcg5aZ1NVo6yl2giDLC9f7KSVzJMUHwlEriP1uAiK.yus6eOgnHu9T5POzDtp1rmoHcSE_Sa5KAWKfWLcpRyhFaU9C3YteojdKt3.38P6Wu7lxl_W_oXdnf.Jx.ZEgWpmfO_ZsoC0GA8t5gxSdbpqMhf2k3bDYBrHReWvl7A_cx.znxEENdpf7sm99KoUXCPHbLk5nnBDsOgWnmHMi7_qtnOmszbR4MHG2pVe8xeU4QjIoDElWEj8G15vE0EBpbM7K3m76vKnHRhclM1S9vuKy8Gm8XLUY1ARZiOhyTNrZvuRydow.C6T8QBgyOfUymdtG6zXkp.yjPuSbtsaAGyt2fBw.aSjZiajnoPNM4HOhSCdmVvrKSPcQoIvZoXstSJkkVdxNodF5gO_zOcepwtucazDOQ1shUx2Q\u0027,mdrd: \u0027grvQ4jV00fbXSsCjL2vCjTOLLJ7MifoR2DoDsX0T_B8-1765404151-1.2.1.1-Tvo3bRA6KvW51Fk5c5GK2vlYQWWEr.D6UBe9uAwAZXJq5Lp0xij2vSECSeXmHDTvnXfRdhSKw010fYiu2cbsTkByH_kHdn2GMt9piGnPA20prOwVNrhNuzLLQBaYsT_YCG9ZMYxf8VZaZCYG3bxTj1EFSeELxCa.d0ymAhgHpujieFnQwhXSHFVy7OuPXRNjIov79kz2syF05H15aBDGEJCZG4.7ooUFizfisDTBItAibJor_1obJbshIrcVjrRQ5d7d_fYaPtPg5HhsNxHlOjK6P2hiqSrUkQf48PLJcJeYaB_gVpFCPmhBNZFcTZpHnpuy6LYaiS95qK.ccScKSVxBVVhy0QEPaQuM0nEJOhm7FSpY2jQ3TSfviQt3GInhxOKiUZBwiT1uTQpW_yeyucXIapJ6AQoNkXmHNmo6xjS2Ur39gvvbSxa7R0cKzxcVMdLVIn.ApU2sjjA.gz7cqUpGVuJijCscSxDixjgDjaltbRmwm3QAfVBO_UwSOklsWHyZmI4gtRGtEiL.NCw2KGZ9WyFPXE8S_UHZqF8hod4qasdL1c9bg.uipPw8QCRbTMNWKeBJr6rKYrk1I1t.Btn2fk_sDhAaPGrOovOTBwXHdnnLzDBriHyvK1YsV22AnaB.MT4ZeCJtIwDvSXn5FOMg_ngDgRBKlh.jrfzQTeRCAiOm27p3qcudis4NyeavhTC.zhCdJhl9S7jEBnhD0uOnZBcmOAMSKIyUfAEzX6ZVuBTkxomQmYGjSQ7bmMecFQs4Xxla9tDmz7QIVwl5jjG3tDGbFtbatxThb468QTFZDDgI0E90AGsjwbAs5ccQXQsPOLgiiBv4hBpU3vJaXMep5TOMfxQCq5s0li_g2xO_3oaIelMkLpBXrCjfw0ZD9Nr55qpvb.cuW70AHVMI_w9RRRU23nrxYe6bcibFbWAo3XGj2RfVPbb3.aG18xvzUBLM9fazMKTKqlZsNDrzcpRKYqWOV.XLOlpZfwTchAFfDyZ2I8YZ8FlckfyXwdzPLbiymtuzaHYh9sMJjXg0xMkNxDK1knULlNi3P_NHyyl9Tc1x_TzUy165ILWRfJnZPUUFyhKL5PnI7KmQNdxK6mm0Gx.3H9d6_IAGrxCvsHynhamYB8d6Bd_P9mglTb4MFeauPtdTCEX2aftXwO9WMZ8gsvBxmNiviKc3_hNsJ4vrJ72lFEP91bsDZtItaii6EzxS77GePTy9SiojkMnn_61sBXHloqKdhNJKlkZ27cvnXFmSRLRoyBTsP.aNhgLk_Lzuq3M1e95yGUMdtf0iU1XgBS3xLeCQlDuR8RLXjVD70MWX.l.Y45_MDL_q6VRSJQts0I0upVsR3xMqyFbyNkWzkERc_7L_mRG31KC4R_RoJiBiD5MFtcdpK_UgwmNP6SU59oEkaLHH6hjo0vMioRrDZIeKZs1PwXmpYs.mCdA2QfNSjZAybZNYZG8whMBnOErHeDDttMjv22fsdY1vbpls7vq6Nr3i_Aed8VtZacp3uu7F1BAprn2Y4PG8vI4XlIONtc_4lp58_3y_JTRZpK8GHdsH1nw806F.JuWOxhsB8aE0uQBYdsaQu0lf_Tg7d0rvhBeHpYxNgjIvoKhyYnDZAmxRxDZh3XGaDZrrYuDHIKM1CpjXev2pReyIO3gC8OFmTxLUsOHkL8qfI6csmWwL42G3ojyiPWXWLomTMzGMQ3FrUa9PqkChzOwRAnCYQHahSXb4lto.66S4pJqY60eS5yR0LsGoW3FFSj0.w2ld.3Ye7A5u_VsqyenqzLFmg70f_6kTkpacQQomdGHm91sZszELL1RdYjyGGAIeBt7SDOQ_G4W7rAJYcxIZRebtGGZZSYx4mUeH69Ji.hEpNqlDB_TtOOxQVjVBXItNo_mrgkTlqj52FOPHMrkqvAgybclhrTY8CSH_Z8KizQRbm6v2GnbZV.oRyYquZ9GwzEtF8nNH0Ercw3uOdn4_DI2tHgl1aTNimS8X2YACMYTAM9bsPyyuxNKYnHo3_VKjmo8wut.HqUPZa4rqXh.1BoXyGPkQAqvFqQs4rA8WjUti71Nh7y7p9RdU9IQqr44KehdwhVIptrha1WYqRiEsKMpXcE4csHHC_ASiaEeNF_hcvg\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9ac006ed5a782a0a\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/breachbase?__cf_chl_rt_tk=1oGpM71wUB3ER2qlWTWFlF5vv_.zaAjdYhVRc3qjXto-1765404151-1.0.1.1-nUZxnJ6gFf68wZKhxsRj0OBH7NQ0AyuFiKZLinCWJ1w\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "inf0sec_leaks": {
+    "success": true,
+    "data": {
+      "success": true,
+      "credit": "Lookup made by https://osintdog.com",
+      "service": "INF0SEC Leaks",
+      "results": {
+        "success": true,
+        "time_taken": "0.33s",
+        "count": 0,
+        "results": []
+      }
+    },
+    "results_count": 0,
+    "timestamp": "2025-12-10T22:02:32.248Z"
+  },
+  "crowsint": {
+    "success": true,
+    "data": {
+      "query": "gabriafton",
+      "searchType": "username",
+      "username": "gabriafton",
+      "ipAddress": "N/A",
+      "country": "N/A",
+      "city": "N/A",
+      "isp": "N/A",
+      "emails": [],
+      "passwords": [],
+      "sources": [],
+      "allIPs": [],
+      "totalBreaches": 0,
+      "ipCount": 0
+    },
+    "timestamp": "2025-12-10T22:02:31.856Z"
+  },
+  "inf0sec": {
+    "success": true,
+    "data": {
+      "success": true,
+      "credit": "Lookup made by https://osintdog.com",
+      "service": "INF0SEC Username",
+      "results": {
+        "success": true,
+        "time_taken": "0.35s",
+        "count": 1,
+        "results": {
+          "github": [
+            {
+              "usernames": [
+                "gabriafton"
+              ],
+              "emails": []
+            }
+          ]
+        }
+      }
+    },
+    "results_count": 0,
+    "timestamp": "2025-12-10T22:02:32.302Z"
+  }
+}

@@ -1,0 +1,2770 @@
+{
+  "leakosint": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {},
+      "size": 0,
+      "took": 186
+    }
+  },
+  "xkeyscore_old": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022elasticsearch error: map[error:map[index:leaks index_uuid:_na_ reason:no such index [leaks] resource.id:leaks resource.type:index_or_alias root_cause:[map[index:leaks index_uuid:_na_ reason:no such index [leaks] resource.id:leaks resource.type:index_or_alias type:index_not_found_exception]] type:index_not_found_exception] status:404]. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "breachvip": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "ghosint.breachvip": [
+          {
+            "categories": [
+              "minecraft"
+            ],
+            "ip": [
+              "79.41.120.179"
+            ],
+            "source": "ColdNetwork",
+            "username": "iEdo8443",
+            "uuid": "5627f629-11f4-382a-9b40-ecdbaa35e9d2"
+          },
+          {
+            "categories": [
+              "minecraft"
+            ],
+            "date": "2018-05-27",
+            "ip": "79.41.120.179",
+            "name": "iEdo8443",
+            "source": "ColdNetwork.net (Joins) 2018",
+            "uuid": "5627f629-11f4-382a-9b40-ecdbaa35e9d2"
+          }
+        ]
+      },
+      "size": 2,
+      "took": 50
+    }
+  },
+  "akula": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279a9cfd938a0c8e59\u0027,cH: \u0027vc7nuO0ZMbmlnOxBb5dfvC1CZZMlQW9SGRCiS6BeWAQ-1765036767-1.2.1.1-QObLrRSMq_ffTtHIBJvtJQ_P8zRmNy5X1fCPLytqJcPZZeGa9sWGVORgLbbas0Sq\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/akula?__cf_chl_tk=63DdeFDDL9m1ubFVIDNacT5jrCsQkckDg1ISm.yz.Js-1765036767-1.0.1.1-D73FreIDh3vOHEL_EP.hKO89w6W_L_rEefde3bI8Hv0\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765036767\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/akula?__cf_chl_f_tk=63DdeFDDL9m1ubFVIDNacT5jrCsQkckDg1ISm.yz.Js-1765036767-1.0.1.1-D73FreIDh3vOHEL_EP.hKO89w6W_L_rEefde3bI8Hv0\\\u0022,md: \u0027_ip4W738inGRepk1gGmtZ89HEhX79qQXBlEy26ljta4-1765036767-1.2.1.1-0FB5r1Ymg9aMSJ1qxfB0ElDhj_nI_ykMxYqBRQXxjO7yCkntEzx9f_mYkE_k6TdwsefiGfKaxBsNy70zsrwkG8YxwLUOveOT0yYAnTEfplpiwFn_5j4wdBQcF5UTFGBvqLX3h9vI3UJZaGWrnAg0NnapV.VCir6M0mkwn5Wwk.kmBeJUgp4qaDRz_i2xPMMV3FQYPBPw6salWOmLQMpbgRMS_ww1ZYBBQ71QHCOrXuXjrTp3xAZHO7oYqn5K3B2riqa4m9kUB26Vz1AxNnMaMDLaeXxPzEt1zUcyLINlUWf7XENTrB_sliOMV5cWl_g1n7U83pe5V2amWILDoTTxlu4KwcAkfmFVxPpSbAcFha93t.2lAK3Np1a70RyeUmMz9bPc.dyp.oQ_4RfnMzXxm4GA2OB0H23j_1.WQq5u2yn7Ph5uxTLogFhw.rA.0ayoiXtRhFjfnnswLuTxEfMe2qf55B_fPfdiBkyJxy5WP0Zvy0yKC6Tufr1za_BAXBqsA9Ls9mWREC2k5wvb02ymvE_Ii0PKrPSW5Co9qG4QwAQoGCVc4240FzusPRpohj2z448wE1kp421OW_GCdl02UVWksJzg8xiWVBUG674EDunUVxcGjqhu6QVkWFIxPQLHXAeekJjIabqhObVUNCMXyEsuLw8W1JJdKmav0anhMcpEvQ1.rbmU7LzLSDyIbVRkDFC8IgUiADxV9swGqPJ3jhOBigMIbjhWnCnll_wQMqSPK7SPcAOhl9TKLqxz.izkxieWKftzYY.gIHx8FO3TZSUeJGB6u7uBNcRJsEMqCwc22SgigbQ0Cunb9Fw9Mn_D6hHhG3zMyXKyrIohtAdnoA\u0027,mdrd: \u0027dlWxv2B43x8fe3PY8UGaw0r1SEoFjfwJ3bfnQb9B28o-1765036767-1.2.1.1-Zul1v0ZNA1QQRfwABh765MMkxWi2IlHj8_T6cUgOlDgr1wiwjaWtO7eIZBoucSF8pFbXuAHWVDsEH.h7QL4BSx30DyqWAoH.fC18OW5SbCORk6md0o8WR70hxlyS19RTzU0D_7sNisaQIb8SGcrnH08DnRxCxxB0khObsbcPac7xMPiC5XXQ6kwWYsKgAkU2l.EBPv2ieysV1naoALew_DwRuB04FzCEtuBFGdZ9U0P6NyHkH5qFMcbejN_1KBzBas57kNii2QCKCGxkXQ5Q5ZGCncTQZksrHASSJ04DcHmKTDVoI9ecqKS0Kq5Z2O9vgOkaakPj8qPvHaMlcXLw5ZgZ5ao.Fm_OhkoNlWF3U1ZeB30hO6m12VIBrKJjC8Qt5U0oMgpxkQkGhaFXNbkSVRE7PHelMASr86ChDgeFETs5Nrv01f6Wyxsr4YFcKE1R601kvbQRq9SSwcscIcDUkPgocPmc1Z57MNO4y1EQhRnhcMPg4VYARxz55ADHDRuAyTgrStZXBO4VFZv.drsJ_kd.WGcWfgCtEXx_t7KhsfMWdEW1O0Q92RJDuP5Hr8PYnkTVcrPaw1ihhmeSJihlq9RXODdnZr6Gfvs_OYyXeDbdidRKICrnoouPbpuxtiZ98eS.TD_kFYt91qoMmqFAXlCUmH7r3bsOSgwN1IBnF6qwo3A17oYl9X7Va3lBs2XxJe.MGMcfZM6ONvfekmXM_XxH_i8JFX7BXL8pYFAG0DPRp3zVlDIHwGrC.2yr_zzKXYQHABJvTJd0c1oR3qRkmn87sjKVszUzRn6J1c6u4omU0ljTA59UlDvmslUpqfJpOSYiHRLsNco0jMVYYdTEQuoSglv5dG2MFvFNjTIl7Uv9DAw1_KJmhlgzLbbJFTfa2LWefg6mOYbOAeawoAo7ll3Fv3tDYWW11mEU9WV2XemLFGZxbaK55I4zgr5JjOb9vsTu41TYTYCbPQRmxiXkvm39uMn1Mf5QNnaMZvRTi5jGZr0s4PPb6kY.KktDmG_Fs5tbDVxUjpn9exlu9LvG.HHwnf1XRTqtUuXAtrrF1Qg81qg.9QfhfSsb_AxihBJkgOT2yqDvPJU3tyVmau7cpeARujvZSnkE1cWznRGRGHFVp6LSoI.VkZIlLOIAT83aiPOL3bT0deL.Mz5GKXKYOqTvkecjJMse0sxm5nanqsGZS7x_CiuNfbmIHa5m3f02ruYmOo4XbJU04pW8vv.bcFufJI1MFz4va0u_qsmrEOmM27BvTuTyjK.jA.XmuLyugWAttGyk8zJl7GHEf2gzLkfG2.8S8KOJ4rMJIwIjDt7.dtSW8O3GNuEr5Y13PSlOieDJKv9rS.p5x1hyy0n1qKSWUZ8CzBneClNZD9ZJKRIcmUkTypStoTy1aH5fvmygZXQHw.BwScbqgfph_VzvwdN6W74HknxVxCS8c6fd4Zdl2uCy.OjBkIHtaC.a_Nv5ROp6WUSgLWkA.s_sDKKCJTqW1HrvRNNPCl6.C45s9SzgicCBsyNBvkoAALyCDQRjzBNzvb8k_8HR9s0B77zZDZRnwjIb7koDLEh8IZsuwkfsuw_VcU5rL7wCBbe1M1GwUxw5V.CzV1imMIqfUw2hXNuf7kAMAacoOlpCfjWj6r3MlbQXdI49zIubPJ2BdaSAv81D.Md52.ITcnnymL_HI26Q91dK9T3bsJyT2.FWdaU180zqz4_1CAQofMNkRbJY3eD8UfokO9J01PEXPL8ZvVRGICv4ZOGTg8tSbiZ9xU5p1fP43pPEA.IE4qNOErIWCnazNddYQiNPJW_yXjhuZRUvLYoM1ZvOeFRO7nKOmR.L2dWLRhI0lNgL2qGaqBzgJBSZEMPVWnMafaRPLsQbkrxMLSHSaq_cUDBrnLp2gUbhTjvZwiFK9GUsQMh1r8TNYtGYNdAlVzKJ89TxE8u63oajNwfOKEHVpgCZrixPTQFS9wpTyd7570322iMpiKK5ThyUX07rkY9QsoV7GYsX..jzdWj2_jkNG35J2qplhRH3F1KgVddLC5Ii3vGNLxxv9a1HDWSCrKwuqokTaoLrcWYZAWKlIk9H3AFRC3czgIIEnUoMCoNjE5v.9Ohpj5ATRz22z5oenVgkMTwBkzJbfA\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9a9cfd938a0c8e59\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/akula?__cf_chl_rt_tk=63DdeFDDL9m1ubFVIDNacT5jrCsQkckDg1ISm.yz.Js-1765036767-1.0.1.1-D73FreIDh3vOHEL_EP.hKO89w6W_L_rEefde3bI8Hv0\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "leakcheck": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "Stealer Logs": [
+          {
+            "available_fields": [
+              "password",
+              "username",
+              "origin"
+            ],
+            "compilation": 1,
+            "password": "Matteo90!",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0,
+            "username": "iedo8443"
+          },
+          {
+            "available_fields": [
+              "username",
+              "password",
+              "origin"
+            ],
+            "compilation": 1,
+            "password": "xMatteo90!",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0,
+            "username": "iEdo8443"
+          },
+          {
+            "available_fields": [
+              "password",
+              "username",
+              "origin"
+            ],
+            "compilation": 1,
+            "password": "N3FdrNY3!WQVyMk",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0,
+            "username": "iEdo8443"
+          },
+          {
+            "available_fields": [
+              "password",
+              "username",
+              "origin"
+            ],
+            "compilation": 1,
+            "password": "k#fbeKagM3",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0,
+            "username": "iedo8443"
+          },
+          {
+            "available_fields": [
+              "password",
+              "username",
+              "origin"
+            ],
+            "compilation": 1,
+            "password": "xmatteo90",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0,
+            "username": "iEdo8443"
+          },
+          {
+            "available_fields": [
+              "password",
+              "username",
+              "origin"
+            ],
+            "compilation": 1,
+            "password": "2U6ijxMQn_AH_Ak",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0,
+            "username": "iedo8443"
+          },
+          {
+            "available_fields": [
+              "password",
+              "username",
+              "origin"
+            ],
+            "compilation": 1,
+            "password": "Alessio#2009",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0,
+            "username": "iedo8443"
+          }
+        ]
+      },
+      "size": 7,
+      "took": 81
+    }
+  },
+  "hackcheck": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {},
+      "size": 0,
+      "took": 306
+    }
+  },
+  "oathnet_stealerlogs": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "stealer_logs": [
+          {
+            "LOG": "https://www.zephiral.net/forum/|iEdo8443|Matteo90!",
+            "_version_": 1845708358990954500,
+            "domain": [
+              "zephiral.net"
+            ],
+            "id": "02d39ca969296932",
+            "path": [
+              "/forum"
+            ],
+            "subdomain": [
+              "www.zephiral.net"
+            ]
+          },
+          {
+            "LOG": "http://web.pixelroad.net/forum.html|iEdo8443|Matteo90!",
+            "_version_": 1845661433358975000,
+            "domain": [
+              "pixelroad.net"
+            ],
+            "id": "1c6f72fcd313ff08",
+            "path": [
+              "/forum.html"
+            ],
+            "subdomain": [
+              "web.pixelroad.net"
+            ]
+          },
+          {
+            "LOG": "https://www.veltpvp.com/login|iEdo8443|xmatteo90",
+            "_version_": 1845670559201886200,
+            "domain": [
+              "veltpvp.com"
+            ],
+            "id": "218d266728d537ed",
+            "path": [
+              "/login"
+            ],
+            "subdomain": [
+              "www.veltpvp.com"
+            ]
+          },
+          {
+            "LOG": "https://mail1.servicesnetwork.eu:2222/CMD_LOGIN|iedo8443|nb12Iz6TDn",
+            "_version_": 1845645299312230400,
+            "domain": [
+              "servicesnetwork.eu"
+            ],
+            "id": "26fb05bf560bb836",
+            "path": [
+              "/cmd_login"
+            ],
+            "subdomain": [
+              "mail1.servicesnetwork.eu"
+            ]
+          },
+          {
+            "LOG": "https://www.mc-market.org/login/login|iedo8443|k#fbeKagM3",
+            "_version_": 1845718205413195800,
+            "domain": [
+              "mc-market.org"
+            ],
+            "id": "2c15d4477797fc48",
+            "path": [
+              "/login/login"
+            ],
+            "subdomain": [
+              "www.mc-market.org"
+            ]
+          },
+          {
+            "LOG": "https://warriorplus.com/login|iEdo8443|xMatteo90!",
+            "_version_": 1845651951646146600,
+            "domain": [
+              "warriorplus.com"
+            ],
+            "id": "2ca59afd42eea161",
+            "path": [
+              "/login"
+            ]
+          },
+          {
+            "LOG": "forum.easydeveloper.net/index.php:iEdo8443:xMatteo90!",
+            "_version_": 1845721508386701300,
+            "domain": [
+              "easydeveloper.net"
+            ],
+            "id": "38d6915e811a39da",
+            "path": [
+              "/index.php"
+            ],
+            "subdomain": [
+              "forum.easydeveloper.net"
+            ]
+          },
+          {
+            "LOG": "http://forum.hytron.eu/member.php|iEdo8443|xMatteo90!",
+            "_version_": 1845641347235577900,
+            "domain": [
+              "hytron.eu"
+            ],
+            "id": "51763bf914b084b6",
+            "path": [
+              "/member.php"
+            ],
+            "subdomain": [
+              "forum.hytron.eu"
+            ]
+          },
+          {
+            "LOG": "https://www.mailersend.com/signup|iEdo8443|N3FdrNY3!WQVyMk",
+            "_version_": 1845672464921657300,
+            "domain": [
+              "mailersend.com"
+            ],
+            "id": "675df16f054b18d8",
+            "path": [
+              "/signup"
+            ],
+            "subdomain": [
+              "www.mailersend.com"
+            ]
+          },
+          {
+            "LOG": "https://www.magmo.xyz/index.php|iEdo8443|xMatteo90!",
+            "_version_": 1845637110152822800,
+            "domain": [
+              "magmo.xyz"
+            ],
+            "id": "678605a95dc8c140",
+            "path": [
+              "/index.php"
+            ],
+            "subdomain": [
+              "www.magmo.xyz"
+            ]
+          },
+          {
+            "LOG": "http://pixelroad.net/help/admin/|iEdo8443|Matteo90!",
+            "_version_": 1845715494016909300,
+            "domain": [
+              "pixelroad.net"
+            ],
+            "id": "9255af2df9478e16",
+            "path": [
+              "/help/admin"
+            ]
+          },
+          {
+            "LOG": "https://forum.hytron.eu/member.php|iEdo8443|xMatteo90!",
+            "_version_": 1845662295836852200,
+            "domain": [
+              "hytron.eu"
+            ],
+            "id": "93ac798495d6d724",
+            "path": [
+              "/member.php"
+            ],
+            "subdomain": [
+              "forum.hytron.eu"
+            ]
+          },
+          {
+            "LOG": "mailersend.com/signup:iEdo8443:N3FdrNY3!WQVyMk",
+            "_version_": 1845658189468532700,
+            "domain": [
+              "mailersend.com"
+            ],
+            "id": "94d1191f087cf91a",
+            "path": [
+              "/signup"
+            ]
+          },
+          {
+            "LOG": "https://accounts.google.com/signin/v2/sl/pwd|iedo8443|Matteo90!",
+            "_version_": 1845649965993427000,
+            "domain": [
+              "google.com"
+            ],
+            "id": "a59508a1f3ee6e2f",
+            "path": [
+              "/signin/v2/sl/pwd"
+            ],
+            "subdomain": [
+              "accounts.google.com"
+            ]
+          },
+          {
+            "LOG": "mail1.servicesnetwork.eu:2222/CMD_LOGIN:iedo8443:nb12Iz6TDn",
+            "_version_": 1845664107068391400,
+            "domain": [
+              "servicesnetwork.eu"
+            ],
+            "id": "a5a9350287dee5c2",
+            "path": [
+              "/cmd_login"
+            ],
+            "subdomain": [
+              "mail1.servicesnetwork.eu"
+            ]
+          },
+          {
+            "LOG": "https://pixelroad.net/help/admin/|iEdo8443|Matteo90!",
+            "_version_": 1845641255796605000,
+            "domain": [
+              "pixelroad.net"
+            ],
+            "id": "c3eb7382dd018f92",
+            "path": [
+              "/help/admin"
+            ]
+          },
+          {
+            "LOG": "https://forums.mybb-plugins.com/member.php|iedo8443|Matteo90!",
+            "_version_": 1845663789610958800,
+            "domain": [
+              "mybb-plugins.com"
+            ],
+            "id": "c8c6a4c2a3e8f805",
+            "path": [
+              "/member.php"
+            ],
+            "subdomain": [
+              "forums.mybb-plugins.com"
+            ]
+          },
+          {
+            "LOG": "http://forum.easydeveloper.net/index.php|iEdo8443|xMatteo90!",
+            "_version_": 1845668554763927600,
+            "domain": [
+              "easydeveloper.net"
+            ],
+            "id": "d30450ac50e3aedf",
+            "path": [
+              "/index.php"
+            ],
+            "subdomain": [
+              "forum.easydeveloper.net"
+            ]
+          },
+          {
+            "LOG": "https://forum.easydeveloper.net/index.php|iEdo8443|xMatteo90!",
+            "_version_": 1845673879814537200,
+            "domain": [
+              "easydeveloper.net"
+            ],
+            "id": "e8474a8d5167faf7",
+            "path": [
+              "/index.php"
+            ],
+            "subdomain": [
+              "forum.easydeveloper.net"
+            ]
+          },
+          {
+            "LOG": "warriorplus.com/login:iEdo8443:xMatteo90!",
+            "_version_": 1845657721062293500,
+            "domain": [
+              "warriorplus.com"
+            ],
+            "id": "eb556af3ca45e491",
+            "path": [
+              "/login"
+            ]
+          },
+          {
+            "LOG": "http://mail1.servicesnetwork.eu:2222/HTM_EMAIL_POP_CREATE|iedo8443|demo123",
+            "_version_": 1845646387633455000,
+            "domain": [
+              "servicesnetwork.eu"
+            ],
+            "id": "ef4dec1cd7d4488a",
+            "path": [
+              "/htm_email_pop_create"
+            ],
+            "subdomain": [
+              "mail1.servicesnetwork.eu"
+            ]
+          },
+          {
+            "LOG": "mc-market.org/login/login:iedo8443:k#fbeKagM3",
+            "_version_": 1845670361789628400,
+            "domain": [
+              "mc-market.org"
+            ],
+            "id": "fd2b12cdedc8b675",
+            "path": [
+              "/login/login"
+            ]
+          }
+        ]
+      },
+      "size": 22,
+      "took": 691
+    }
+  },
+  "osintsnow": {
+    "success": true,
+    "data": {
+      "query": {
+        "value": "iEdo8443",
+        "timestamp": "2025-12-06T15:59:36.966Z"
+      },
+      "services": {
+        "osintdog": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": true,
+            "data": {
+              "success": true,
+              "credit": "Lookup made by https://osintdog.com",
+              "search_term": "iEdo8443",
+              "search_type": "username",
+              "results": {
+                "keyscore": {
+                  "error": "Insufficient credits. Required: 1, Available: 0. Visit https://docs.keysco.re/ for more information.",
+                  "status": "failed",
+                  "http_status": 402
+                },
+                "leakcheck": {
+                  "success": true,
+                  "quota": 999999,
+                  "found": 7,
+                  "result": [
+                    {
+                      "password": "Matteo90!",
+                      "username": "iedo8443",
+                      "source": {
+                        "name": "Stealer Logs",
+                        "breach_date": null,
+                        "unverified": 0,
+                        "passwordless": 0,
+                        "compilation": 1
+                      },
+                      "origin": [
+                        "accounts.google.com",
+                        "forums.mybb-plugins.com",
+                        "pixelroad.net",
+                        "web.pixelroad.net",
+                        "www.zephiral.net",
+                        "www.technetwork.ga",
+                        "zephiral.net"
+                      ],
+                      "fields": [
+                        "password",
+                        "username",
+                        "origin"
+                      ]
+                    },
+                    {
+                      "source": {
+                        "name": "Stealer Logs",
+                        "breach_date": null,
+                        "unverified": 0,
+                        "passwordless": 0,
+                        "compilation": 1
+                      },
+                      "username": "iEdo8443",
+                      "password": "xMatteo90!",
+                      "origin": [
+                        "forum.easydeveloper.net",
+                        "forum.hytron.eu",
+                        "warriorplus.com",
+                        "www.magmo.xyz",
+                        "magmo.xyz"
+                      ],
+                      "fields": [
+                        "username",
+                        "password",
+                        "origin"
+                      ]
+                    },
+                    {
+                      "source": {
+                        "name": "Stealer Logs",
+                        "breach_date": null,
+                        "unverified": 0,
+                        "passwordless": 0,
+                        "compilation": 1
+                      },
+                      "password": "N3FdrNY3!WQVyMk",
+                      "username": "iEdo8443",
+                      "origin": [
+                        "www.mailersend.com",
+                        "mailersend.com"
+                      ],
+                      "fields": [
+                        "password",
+                        "username",
+                        "origin"
+                      ]
+                    },
+                    {
+                      "password": "k#fbeKagM3",
+                      "username": "iedo8443",
+                      "source": {
+                        "name": "Stealer Logs",
+                        "breach_date": null,
+                        "unverified": 0,
+                        "passwordless": 0,
+                        "compilation": 1
+                      },
+                      "origin": [
+                        "www.mc-market.org",
+                        "mc-market.org"
+                      ],
+                      "fields": [
+                        "password",
+                        "username",
+                        "origin"
+                      ]
+                    },
+                    {
+                      "password": "xmatteo90",
+                      "username": "iEdo8443",
+                      "source": {
+                        "name": "Stealer Logs",
+                        "breach_date": null,
+                        "unverified": 0,
+                        "passwordless": 0,
+                        "compilation": 1
+                      },
+                      "origin": [
+                        "www.veltpvp.com"
+                      ],
+                      "fields": [
+                        "password",
+                        "username",
+                        "origin"
+                      ]
+                    },
+                    {
+                      "password": "2U6ijxMQn_AH_Ak",
+                      "username": "iedo8443",
+                      "source": {
+                        "name": "Stealer Logs",
+                        "breach_date": null,
+                        "unverified": 0,
+                        "passwordless": 0,
+                        "compilation": 1
+                      },
+                      "origin": [
+                        "warriorplus.com"
+                      ],
+                      "fields": [
+                        "password",
+                        "username",
+                        "origin"
+                      ]
+                    },
+                    {
+                      "password": "Alessio#2009",
+                      "username": "iedo8443",
+                      "source": {
+                        "name": "Stealer Logs",
+                        "breach_date": null,
+                        "unverified": 0,
+                        "passwordless": 0,
+                        "compilation": 1
+                      },
+                      "origin": [
+                        "www.mc-market.org"
+                      ],
+                      "fields": [
+                        "password",
+                        "username",
+                        "origin"
+                      ]
+                    }
+                  ]
+                },
+                "hackcheck": {
+                  "found": 0,
+                  "databases": 0,
+                  "first_seen": "",
+                  "last_seen": "",
+                  "elapsed": "51ms",
+                  "results": []
+                },
+                "snusbase": {
+                  "took": 75,
+                  "size": 0,
+                  "results": {}
+                }
+              }
+            },
+            "results_count": 0,
+            "timestamp": "2025-12-06T15:59:27.550Z"
+          },
+          "error": null
+        },
+        "osintcat": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": true,
+            "data": {
+              "akula": {
+                "response_time": 3.3584368228912354,
+                "results": {
+                  "domains": [
+                    {
+                      "domain": "warriorplus.com/login",
+                      "password": "xMatteo90!",
+                      "username": "iedo8443"
+                    },
+                    {
+                      "domain": "warriorplus.com/login",
+                      "password": "xMatteo90!",
+                      "username": "iEdo8443"
+                    },
+                    {
+                      "domain": "da2.servicesnetwork.eu/",
+                      "password": "OtpVFLpLL7",
+                      "username": "iedo8443_sdd"
+                    },
+                    {
+                      "domain": "mailersend.com/signup",
+                      "password": "N3FdrNY3!WQVyMk",
+                      "username": "iEdo8443"
+                    },
+                    {
+                      "domain": "iedo8443.pw/wp-login.php",
+                      "password": "1AzGnoDrJzSd225k",
+                      "username": "xteo007"
+                    },
+                    {
+                      "domain": "www.magmo.xyz/index.php",
+                      "password": "xMatteo90!",
+                      "username": "iEdo8443"
+                    },
+                    {
+                      "domain": "web.pixelroad.net/forum.html",
+                      "password": "Matteo90!",
+                      "username": "iEdo8443"
+                    },
+                    {
+                      "domain": "www.mailersend.com/signup",
+                      "password": "N3FdrNY3!WQVyMk",
+                      "username": "iEdo8443"
+                    },
+                    {
+                      "domain": "secure.iedo8443.pw/admin-auth/index",
+                      "password": "Matteo90!",
+                      "username": "admin"
+                    },
+                    {
+                      "domain": "iedo8443.pw/delivery/user/userlogonform.php",
+                      "password": "demos123",
+                      "username": "admin"
+                    },
+                    {
+                      "domain": "mc-market.org/login/login",
+                      "password": "k#fbeKagM3",
+                      "username": "iedo8443"
+                    },
+                    {
+                      "domain": "pixelroad.net/",
+                      "password": "Matteo90!",
+                      "username": "iEdo8443"
+                    },
+                    {
+                      "domain": "iedo8443.pw/",
+                      "password": "mhQ7y24qUe8f7WFc",
+                      "username": "admin"
+                    },
+                    {
+                      "domain": "warriorplus.com/",
+                      "password": "xMatteo90!",
+                      "username": "iEdo8443"
+                    },
+                    {
+                      "domain": "www.technetwork.ga/",
+                      "password": "Matteo90!",
+                      "username": "iEdo8443"
+                    },
+                    {
+                      "domain": "www.veltpvp.com/",
+                      "password": "xmatteo90",
+                      "username": "iEdo8443"
+                    },
+                    {
+                      "domain": "app.iedo8443.pw/",
+                      "password": "1AzGnoDrJzSd225k",
+                      "username": "xteo007"
+                    },
+                    {
+                      "domain": "warriorplus.com/",
+                      "password": "2U6ijxMQn_AH_Ak",
+                      "username": "iedo8443"
+                    },
+                    {
+                      "domain": "magmo.xyz/index.php",
+                      "password": "xMatteo90!",
+                      "username": "iEdo8443"
+                    },
+                    {
+                      "domain": "http",
+                      "password": "2222/HTM_EMAIL_POP_CREATE|iedo8443|demo123",
+                      "username": "//mail1.servicesnetwork.eu"
+                    },
+                    {
+                      "domain": "iedo8443.pw/dlg/admin/index.php",
+                      "password": "mhQ7y24qUe8f7WFc",
+                      "username": "admin"
+                    },
+                    {
+                      "domain": "app.iedo8443.pw/admin/login.php",
+                      "password": "1AzGnoDrJzSd225k",
+                      "username": "xteo007"
+                    },
+                    {
+                      "domain": "accounts.google.com/signin/v2/sl/pwd",
+                      "password": "Matteo90!",
+                      "username": "iedo8443"
+                    },
+                    {
+                      "domain": "https",
+                      "password": "2222/CMD_LOGIN|iedo8443|nb12Iz6TDn",
+                      "username": "//mail1.servicesnetwork.eu"
+                    },
+                    {
+                      "domain": "veltpvp.com/login",
+                      "password": "xmatteo90",
+                      "username": "iEdo8443"
+                    },
+                    {
+                      "domain": "www.veltpvp.com/login",
+                      "password": "xmatteo90",
+                      "username": "iEdo8443"
+                    },
+                    {
+                      "domain": "pixelroad.net/help/admin/",
+                      "password": "Matteo90!",
+                      "username": "iEdo8443"
+                    },
+                    {
+                      "domain": "www.zephiral.net/forum/",
+                      "password": "Matteo90!",
+                      "username": "iEdo8443"
+                    },
+                    {
+                      "domain": "www.iedo8443.pw/wp-login.php",
+                      "password": "1AzGnoDrJzSd225k",
+                      "username": "xteo007"
+                    },
+                    {
+                      "domain": "www.magmo.xyz/",
+                      "password": "xMatteo90!",
+                      "username": "iEdo8443"
+                    },
+                    {
+                      "domain": "www.iedo8443.pw/",
+                      "password": "demos123",
+                      "username": "admin"
+                    },
+                    {
+                      "domain": "www.zephiral.net/",
+                      "password": "Matteo90!",
+                      "username": "iEdo8443"
+                    },
+                    {
+                      "domain": "secure.iedo8443.pw/",
+                      "password": "Matteo90!",
+                      "username": "admin"
+                    },
+                    {
+                      "domain": "www.iedo8443.pw/",
+                      "password": "1AzGnoDrJzSd225k",
+                      "username": "xteo007"
+                    },
+                    {
+                      "domain": "accounts.google.com/",
+                      "password": "Matteo90!",
+                      "username": "iedo8443"
+                    },
+                    {
+                      "domain": "forum.hytron.eu/",
+                      "password": "xMatteo90!",
+                      "username": "iEdo8443"
+                    },
+                    {
+                      "domain": "forums.mybb-plugins.com/",
+                      "password": "Matteo90!",
+                      "username": "iedo8443"
+                    },
+                    {
+                      "domain": "www.mailersend.com/",
+                      "password": "N3FdrNY3!WQVyMk",
+                      "username": "iEdo8443"
+                    }
+                  ],
+                  "emails": [
+                    {
+                      "email": "app.videoflow.ai/",
+                      "password": "info@iedo8443.pw:spichumibr"
+                    },
+                    {
+                      "email": "sr1.pixelroad.net/roundcube/",
+                      "password": "iedo8443@pixelroad.net:Matteo90!"
+                    },
+                    {
+                      "email": "craftingstore.net/login",
+                      "password": "store@iedo8443.pw:66shY7gd!B"
+                    },
+                    {
+                      "email": "https",
+                      "password": "//craftingstore.net/login|store@iedo8443.pw|66shY7gd!B"
+                    },
+                    {
+                      "email": "https",
+                      "password": "//mail1.servicesnetwork.eu/roundcube/|info@iedo8443.pw|WTWAGAzP"
+                    },
+                    {
+                      "email": "http",
+                      "password": "//mail1.servicesnetwork.eu/roundcube/|info@iedo8443.pw|EUmHgvSvQ4"
+                    },
+                    {
+                      "email": "https",
+                      "password": "//www.netflix.com/it/login|netflix@iedo8443.pw|9ctWG4jzwUahKrF2"
+                    },
+                    {
+                      "email": "aweber.com/reset_cust_password.htm",
+                      "password": "info@iedo8443.pw:WTWAGAzP9"
+                    },
+                    {
+                      "email": "login.live.com/ppsecure/post.srf",
+                      "password": "mc02@iedo8443.pw:xAlessio#2009!"
+                    },
+                    {
+                      "email": "https",
+                      "password": "//www.paypal.com/it/signin|info@iedo8443.pw|\u0026beG8X$.hJ"
+                    },
+                    {
+                      "email": "https",
+                      "password": "//auth.aweber.com/1.0/oauth/authorize|info@iedo8443.pw|WTWAGAzP9"
+                    },
+                    {
+                      "email": "netflix@iedo8443.pw",
+                      "password": "bdq0VRJ4G"
+                    },
+                    {
+                      "email": "mail1.servicesnetwork.eu/",
+                      "password": "info@iedo8443.pw:WTWAGAzP"
+                    },
+                    {
+                      "email": "https",
+                      "password": "//mail1.servicesnetwork.eu/roundcube/|store@iedo8443.pw|c8tv9Jm2ff"
+                    },
+                    {
+                      "email": "http",
+                      "password": "//sr1.pixelroad.net/roundcube/|iedo8443@pixelroad.net|Matteo90!"
+                    },
+                    {
+                      "email": "https",
+                      "password": "//www.netflix.com/it/login|netflix@iedo8443.pw|Dqt89YQjhhQUxGd2"
+                    },
+                    {
+                      "email": "https",
+                      "password": "//login.live.com/ppsecure/post.srf|mc02@iedo8443.pw|xAlessio#2009!"
+                    },
+                    {
+                      "email": "mail1.servicesnetwork.eu/roundcube/",
+                      "password": "info@iedo8443.pw:WTWAGAzP"
+                    },
+                    {
+                      "email": "mail1.servicesnetwork.eu/roundcube/",
+                      "password": "store@iedo8443.pw:c8tv9Jm2ff"
+                    },
+                    {
+                      "email": "https",
+                      "password": "//app.videoflow.ai/|info@iedo8443.pw|spichumibr"
+                    },
+                    {
+                      "email": "https",
+                      "password": "//discord.com/login|discord@iedo8443.pw|xNodix1990!"
+                    },
+                    {
+                      "email": "www.netflix.com/it/login",
+                      "password": "netflix@iedo8443.pw:Dqt89YQjhhQUxGd2"
+                    },
+                    {
+                      "email": "dash.craftingstore.net/login",
+                      "password": "store@iedo8443.pw:66shY7gd!B"
+                    },
+                    {
+                      "email": "https",
+                      "password": "//dash.craftingstore.net/login|store@iedo8443.pw|66shY7gd!B"
+                    },
+                    {
+                      "email": "auth.aweber.com/1.0/oauth/authorize",
+                      "password": "info@iedo8443.pw:WTWAGAzP9"
+                    },
+                    {
+                      "email": "www.aweber.com/reset_cust_password.htm",
+                      "password": "info@iedo8443.pw:WTWAGAzP9"
+                    },
+                    {
+                      "email": "https",
+                      "password": "//mail1.servicesnetwork.eu/roundcube/:store@iedo8443.pw:c8tv9Jm2ff"
+                    },
+                    {
+                      "email": "https",
+                      "password": "//www.aweber.com/reset_cust_password.htm|info@iedo8443.pw|WTWAGAzP9"
+                    },
+                    {
+                      "email": "discord.com/",
+                      "password": "discord@iedo8443.pw:xNodix1990!"
+                    },
+                    {
+                      "email": "mail1.servicesnetwork.eu/",
+                      "password": "info@iedo8443.pw:EUmHgvSvQ4"
+                    },
+                    {
+                      "email": "mail1.servicesnetwork.eu/",
+                      "password": "store@iedo8443.pw:c8tv9Jm2ff"
+                    },
+                    {
+                      "email": "craftingstore.net/",
+                      "password": "store@iedo8443.pw:66shY7gd!B"
+                    },
+                    {
+                      "email": "www.aweber.com/",
+                      "password": "info@iedo8443.pw:WTWAGAzP9"
+                    },
+                    {
+                      "email": "discord.com/login",
+                      "password": "discord@iedo8443.pw:xNodix1990!"
+                    }
+                  ],
+                  "subdomains": [],
+                  "urls": [
+                    {
+                      "url": "https://warriorplus.com/login|iEdo8443|xMatteo90!"
+                    },
+                    {
+                      "url": "https://www.veltpvp.com/login|iEdo8443|xmatteo90"
+                    },
+                    {
+                      "url": "https://www.zephiral.net/forum/|iEdo8443|Matteo90!"
+                    },
+                    {
+                      "url": "http://pixelroad.net/help/admin/|iEdo8443|Matteo90!"
+                    },
+                    {
+                      "url": "http://forum.easydeveloper.net/index.php|iEdo8443|xMatteo90!"
+                    },
+                    {
+                      "url": "https://forum.hytron.eu/member.php|iEdo8443|xMatteo90!"
+                    },
+                    {
+                      "url": "http://forum.hytron.eu/member.php|iEdo8443|xMatteo90!"
+                    },
+                    {
+                      "url": "http://web.pixelroad.net/forum.html|iEdo8443|Matteo90!"
+                    },
+                    {
+                      "url": "https://www.magmo.xyz/index.php|iEdo8443|xMatteo90!"
+                    },
+                    {
+                      "url": "http://forum.easydeveloper.net/index.php:iEdo8443:xMatteo90!"
+                    },
+                    {
+                      "url": "http://web.pixelroad.net/forum.html:iEdo8443:Matteo90!"
+                    },
+                    {
+                      "url": "https://secure.iedo8443.pw/admin-auth/index|admin|Matteo90!"
+                    },
+                    {
+                      "url": "https://www.mc-market.org/login/login|iedo8443|k#fbeKagM3"
+                    },
+                    {
+                      "url": "https://forum.easydeveloper.net/index.php|iEdo8443|xMatteo90!"
+                    },
+                    {
+                      "url": "https://www.iedo8443.pw/delivery/user/userlogonform.php|admin|demos123"
+                    },
+                    {
+                      "url": "http://da2.servicesnetwork.eu/|iedo8443_sdd|OtpVFLpLL7"
+                    },
+                    {
+                      "url": "https://pixelroad.net/help/admin/|iEdo8443|Matteo90!"
+                    },
+                    {
+                      "url": "https://iedo8443.pw/dlg/admin/index.php|admin|mhQ7y24qUe8f7WFc"
+                    },
+                    {
+                      "url": "https://app.iedo8443.pw/admin/login.php|xteo007|1AzGnoDrJzSd225k"
+                    },
+                    {
+                      "url": "https://accounts.google.com/signin/v2/sl/pwd|iedo8443|Matteo90!"
+                    },
+                    {
+                      "url": "https://warriorplus.com/login|iedo8443|xMatteo90!"
+                    },
+                    {
+                      "url": "https://www.mailersend.com/signup|iEdo8443|N3FdrNY3!WQVyMk"
+                    },
+                    {
+                      "url": "https://forum.hytron.eu/member.php:iEdo8443:xMatteo90!"
+                    },
+                    {
+                      "url": "https://forums.mybb-plugins.com/member.php|iedo8443|Matteo90!"
+                    },
+                    {
+                      "url": "https://forums.mybb-plugins.com/member.php:iedo8443:Matteo90!"
+                    }
+                  ]
+                },
+                "search_term": "iedo8443",
+                "source": "akula",
+                "success": true
+              },
+              "instagram": {
+                "message": "",
+                "spam": true,
+                "status": "fail"
+              },
+              "leakcheck": {
+                "found": 7,
+                "quota": 999999,
+                "result": [
+                  {
+                    "fields": [
+                      "password",
+                      "username",
+                      "origin"
+                    ],
+                    "origin": [
+                      "accounts.google.com",
+                      "forums.mybb-plugins.com",
+                      "pixelroad.net",
+                      "web.pixelroad.net",
+                      "www.zephiral.net",
+                      "www.technetwork.ga",
+                      "zephiral.net"
+                    ],
+                    "password": "Matteo90!",
+                    "source": {
+                      "breach_date": null,
+                      "compilation": 1,
+                      "name": "Stealer Logs",
+                      "passwordless": 0,
+                      "unverified": 0
+                    },
+                    "username": "iedo8443"
+                  },
+                  {
+                    "fields": [
+                      "username",
+                      "password",
+                      "origin"
+                    ],
+                    "origin": [
+                      "forum.easydeveloper.net",
+                      "forum.hytron.eu",
+                      "warriorplus.com",
+                      "www.magmo.xyz",
+                      "magmo.xyz"
+                    ],
+                    "password": "xMatteo90!",
+                    "source": {
+                      "breach_date": null,
+                      "compilation": 1,
+                      "name": "Stealer Logs",
+                      "passwordless": 0,
+                      "unverified": 0
+                    },
+                    "username": "iEdo8443"
+                  },
+                  {
+                    "fields": [
+                      "password",
+                      "username",
+                      "origin"
+                    ],
+                    "origin": [
+                      "www.mailersend.com",
+                      "mailersend.com"
+                    ],
+                    "password": "N3FdrNY3!WQVyMk",
+                    "source": {
+                      "breach_date": null,
+                      "compilation": 1,
+                      "name": "Stealer Logs",
+                      "passwordless": 0,
+                      "unverified": 0
+                    },
+                    "username": "iEdo8443"
+                  },
+                  {
+                    "fields": [
+                      "password",
+                      "username",
+                      "origin"
+                    ],
+                    "origin": [
+                      "www.mc-market.org",
+                      "mc-market.org"
+                    ],
+                    "password": "k#fbeKagM3",
+                    "source": {
+                      "breach_date": null,
+                      "compilation": 1,
+                      "name": "Stealer Logs",
+                      "passwordless": 0,
+                      "unverified": 0
+                    },
+                    "username": "iedo8443"
+                  },
+                  {
+                    "fields": [
+                      "password",
+                      "username",
+                      "origin"
+                    ],
+                    "origin": [
+                      "www.veltpvp.com"
+                    ],
+                    "password": "xmatteo90",
+                    "source": {
+                      "breach_date": null,
+                      "compilation": 1,
+                      "name": "Stealer Logs",
+                      "passwordless": 0,
+                      "unverified": 0
+                    },
+                    "username": "iEdo8443"
+                  },
+                  {
+                    "fields": [
+                      "password",
+                      "username",
+                      "origin"
+                    ],
+                    "origin": [
+                      "warriorplus.com"
+                    ],
+                    "password": "2U6ijxMQn_AH_Ak",
+                    "source": {
+                      "breach_date": null,
+                      "compilation": 1,
+                      "name": "Stealer Logs",
+                      "passwordless": 0,
+                      "unverified": 0
+                    },
+                    "username": "iedo8443"
+                  },
+                  {
+                    "fields": [
+                      "password",
+                      "username",
+                      "origin"
+                    ],
+                    "origin": [
+                      "www.mc-market.org"
+                    ],
+                    "password": "Alessio#2009",
+                    "source": {
+                      "breach_date": null,
+                      "compilation": 1,
+                      "name": "Stealer Logs",
+                      "passwordless": 0,
+                      "unverified": 0
+                    },
+                    "username": "iedo8443"
+                  }
+                ],
+                "success": true
+              },
+              "leaksight": {
+                "DatabaseOsintLeaks": [],
+                "bigcomboCombolist": [],
+                "database_url": [
+                  {
+                    "host": "forums.mybb-plugins.com",
+                    "pass": "Matteo90!",
+                    "path": "member.php",
+                    "user": "iedo8443"
+                  },
+                  {
+                    "host": "mail1.servicesnetwork.eu",
+                    "pass": "demo123",
+                    "path": "HTM_EMAIL_POP_CREATE",
+                    "user": "iedo8443"
+                  },
+                  {
+                    "host": "mail1.servicesnetwork.eu",
+                    "pass": "nb12Iz6TDn",
+                    "path": "CMD_LOGIN",
+                    "user": "iedo8443"
+                  },
+                  {
+                    "host": "mail1.servicesnetwork.eu",
+                    "pass": "demo123",
+                    "path": "",
+                    "user": "iedo8443"
+                  },
+                  {
+                    "host": "mail1.servicesnetwork.eu",
+                    "pass": "nb12Iz6TDn",
+                    "path": "",
+                    "user": "iedo8443"
+                  }
+                ],
+                "stealer_json": [],
+                "time": "2025-12-06T15:59:35.022693747Z"
+              },
+              "processing_time": "9.34s",
+              "tiktok": {
+                "error": "Missing username param"
+              },
+              "twitter": null,
+              "username_query": "iedo8443",
+              "xbox": null
+            },
+            "timestamp": "2025-12-06T15:59:36.952Z"
+          },
+          "error": null
+        },
+        "snusbase": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": true,
+            "data": {
+              "took": 73,
+              "size": 0,
+              "results": {}
+            },
+            "timestamp": "2025-12-06T15:59:27.371Z"
+          },
+          "error": null
+        },
+        "seon": {
+          "success": false,
+          "rate_limited": false,
+          "data": null,
+          "error": "SEON does not support query type: username. Supported types are: email, phone, ip"
+        },
+        "keyscore": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": true,
+            "data": {
+              "Stealer Logs": [
+                {
+                  "available_fields": [
+                    "password",
+                    "username",
+                    "origin"
+                  ],
+                  "compilation": 1,
+                  "password": "Matteo90!",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0,
+                  "username": "iedo8443"
+                },
+                {
+                  "available_fields": [
+                    "username",
+                    "password",
+                    "origin"
+                  ],
+                  "compilation": 1,
+                  "password": "xMatteo90!",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0,
+                  "username": "iEdo8443"
+                },
+                {
+                  "available_fields": [
+                    "password",
+                    "username",
+                    "origin"
+                  ],
+                  "compilation": 1,
+                  "password": "N3FdrNY3!WQVyMk",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0,
+                  "username": "iEdo8443"
+                },
+                {
+                  "available_fields": [
+                    "password",
+                    "username",
+                    "origin"
+                  ],
+                  "compilation": 1,
+                  "password": "k#fbeKagM3",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0,
+                  "username": "iedo8443"
+                },
+                {
+                  "available_fields": [
+                    "password",
+                    "username",
+                    "origin"
+                  ],
+                  "compilation": 1,
+                  "password": "xmatteo90",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0,
+                  "username": "iEdo8443"
+                },
+                {
+                  "available_fields": [
+                    "password",
+                    "username",
+                    "origin"
+                  ],
+                  "compilation": 1,
+                  "password": "2U6ijxMQn_AH_Ak",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0,
+                  "username": "iedo8443"
+                },
+                {
+                  "available_fields": [
+                    "password",
+                    "username",
+                    "origin"
+                  ],
+                  "compilation": 1,
+                  "password": "Alessio#2009",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0,
+                  "username": "iedo8443"
+                }
+              ],
+              "ghosint.breachvip": [
+                {
+                  "categories": [
+                    "minecraft"
+                  ],
+                  "ip": [
+                    "79.41.120.179"
+                  ],
+                  "source": "ColdNetwork",
+                  "username": "iEdo8443",
+                  "uuid": "5627f629-11f4-382a-9b40-ecdbaa35e9d2"
+                },
+                {
+                  "categories": [
+                    "minecraft"
+                  ],
+                  "date": "2018-05-27",
+                  "ip": "79.41.120.179",
+                  "name": "iEdo8443",
+                  "source": "ColdNetwork.net (Joins) 2018",
+                  "uuid": "5627f629-11f4-382a-9b40-ecdbaa35e9d2"
+                }
+              ],
+              "stealer_logs_02_07_2025": [
+                {
+                  "login": "iEdo8443",
+                  "password": "N3FdrNY3!WQVyMk",
+                  "source_db": "stealer_logs_02_07_2025",
+                  "url": "https://mailersend.com/signup",
+                  "url_domain": "mailersend.com",
+                  "url_full_domain": "mailersend.com",
+                  "url_path": "/signup"
+                }
+              ],
+              "stealer_logs_26_06_2025": [
+                {
+                  "login": "iedo8443",
+                  "password": "xMatteo90!",
+                  "source_db": "stealer_logs_26_06_2025",
+                  "url": "warriorplus.com/login",
+                  "url_domain": "warriorplus.com",
+                  "url_full_domain": "warriorplus.com",
+                  "url_path": "/login"
+                },
+                {
+                  "login": "iEdo8443",
+                  "password": "xMatteo90!",
+                  "source_db": "stealer_logs_26_06_2025",
+                  "url": "forum.easydeveloper.net/index.php",
+                  "url_domain": "easydeveloper.net",
+                  "url_full_domain": "forum.easydeveloper.net",
+                  "url_path": "/index.php",
+                  "url_subdomain": "forum"
+                },
+                {
+                  "login": "iEdo8443",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_26_06_2025",
+                  "url": "www.technetwork.ga/administrator/index.php",
+                  "url_domain": "technetwork.ga",
+                  "url_full_domain": "www.technetwork.ga",
+                  "url_path": "/administrator/index.php",
+                  "url_subdomain": "www"
+                }
+              ],
+              "stealer_logs_27_06_2025": [
+                {
+                  "login": "iedo8443",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "forums.mybb-plugins.com/member.php",
+                  "url_domain": "mybb-plugins.com",
+                  "url_full_domain": "forums.mybb-plugins.com",
+                  "url_path": "/member.php",
+                  "url_subdomain": "forums"
+                },
+                {
+                  "login": "iEdo8443",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "pixelroad.net/",
+                  "url_domain": "pixelroad.net",
+                  "url_full_domain": "pixelroad.net",
+                  "url_path": "/"
+                },
+                {
+                  "login": "iEdo8443",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "www.technetwork.ga/",
+                  "url_domain": "technetwork.ga",
+                  "url_full_domain": "www.technetwork.ga",
+                  "url_path": "/",
+                  "url_subdomain": "www"
+                },
+                {
+                  "login": "iedo8443",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "forums.mybb-plugins.com/",
+                  "url_domain": "mybb-plugins.com",
+                  "url_full_domain": "forums.mybb-plugins.com",
+                  "url_path": "/",
+                  "url_subdomain": "forums"
+                },
+                {
+                  "login": "iedo8443",
+                  "password": "2U6ijxMQn_AH_Ak",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "warriorplus.com/",
+                  "url_domain": "warriorplus.com",
+                  "url_full_domain": "warriorplus.com",
+                  "url_path": "/"
+                },
+                {
+                  "login": "iEdo8443",
+                  "password": "xmatteo90",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "www.veltpvp.com/login",
+                  "url_domain": "veltpvp.com",
+                  "url_full_domain": "www.veltpvp.com",
+                  "url_path": "/login",
+                  "url_subdomain": "www"
+                },
+                {
+                  "login": "iEdo8443",
+                  "password": "xMatteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "warriorplus.com/",
+                  "url_domain": "warriorplus.com",
+                  "url_full_domain": "warriorplus.com",
+                  "url_path": "/"
+                },
+                {
+                  "login": "iedo8443",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "accounts.google.com/",
+                  "url_domain": "google.com",
+                  "url_full_domain": "accounts.google.com",
+                  "url_path": "/",
+                  "url_subdomain": "accounts"
+                },
+                {
+                  "login": "iedo8443",
+                  "password": "Alessio#2009",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "www.mc-market.org/",
+                  "url_domain": "mc-market.org",
+                  "url_full_domain": "www.mc-market.org",
+                  "url_path": "/",
+                  "url_subdomain": "www"
+                },
+                {
+                  "login": "iEdo8443",
+                  "password": "xMatteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "forum.easydeveloper.net/",
+                  "url_domain": "easydeveloper.net",
+                  "url_full_domain": "forum.easydeveloper.net",
+                  "url_path": "/",
+                  "url_subdomain": "forum"
+                },
+                {
+                  "login": "iedo8443",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "accounts.google.com/signin/v2/sl/pwd",
+                  "url_domain": "google.com",
+                  "url_full_domain": "accounts.google.com",
+                  "url_path": "/signin/v2/sl/pwd",
+                  "url_subdomain": "accounts"
+                },
+                {
+                  "login": "iEdo8443",
+                  "password": "xMatteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "www.magmo.xyz/",
+                  "url_domain": "magmo.xyz",
+                  "url_full_domain": "www.magmo.xyz",
+                  "url_path": "/",
+                  "url_subdomain": "www"
+                },
+                {
+                  "login": "iEdo8443",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "www.zephiral.net/",
+                  "url_domain": "zephiral.net",
+                  "url_full_domain": "www.zephiral.net",
+                  "url_path": "/",
+                  "url_subdomain": "www"
+                },
+                {
+                  "login": "iEdo8443",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "web.pixelroad.net/",
+                  "url_domain": "pixelroad.net",
+                  "url_full_domain": "web.pixelroad.net",
+                  "url_path": "/",
+                  "url_subdomain": "web"
+                },
+                {
+                  "login": "iEdo8443",
+                  "password": "N3FdrNY3!WQVyMk",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "www.mailersend.com/",
+                  "url_domain": "mailersend.com",
+                  "url_full_domain": "www.mailersend.com",
+                  "url_path": "/",
+                  "url_subdomain": "www"
+                },
+                {
+                  "login": "iEdo8443",
+                  "password": "xMatteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "forum.hytron.eu/",
+                  "url_domain": "hytron.eu",
+                  "url_full_domain": "forum.hytron.eu",
+                  "url_path": "/",
+                  "url_subdomain": "forum"
+                },
+                {
+                  "login": "iEdo8443",
+                  "password": "xmatteo90",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "www.veltpvp.com/",
+                  "url_domain": "veltpvp.com",
+                  "url_full_domain": "www.veltpvp.com",
+                  "url_path": "/",
+                  "url_subdomain": "www"
+                },
+                {
+                  "login": "iEdo8443",
+                  "password": "xMatteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "forum.hytron.eu/member.php",
+                  "url_domain": "hytron.eu",
+                  "url_full_domain": "forum.hytron.eu",
+                  "url_path": "/member.php",
+                  "url_subdomain": "forum"
+                }
+              ],
+              "stealer_logs_30_06_2025": [
+                {
+                  "login": "iEdo8443",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_30_06_2025",
+                  "url": "web.pixelroad.net/forum.html",
+                  "url_domain": "pixelroad.net",
+                  "url_full_domain": "web.pixelroad.net",
+                  "url_path": "/forum.html",
+                  "url_subdomain": "web"
+                },
+                {
+                  "login": "iedo8443",
+                  "password": "k#fbeKagM3",
+                  "source_db": "stealer_logs_30_06_2025",
+                  "url": "mc-market.org/login/login",
+                  "url_domain": "mc-market.org",
+                  "url_full_domain": "mc-market.org",
+                  "url_path": "/login/login"
+                },
+                {
+                  "login": "iEdo8443",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_30_06_2025",
+                  "url": "www.zephiral.net/forum/",
+                  "url_domain": "zephiral.net",
+                  "url_full_domain": "www.zephiral.net",
+                  "url_path": "/forum/",
+                  "url_subdomain": "www"
+                },
+                {
+                  "login": "iEdo8443",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_30_06_2025",
+                  "url": "pixelroad.net/help/admin/",
+                  "url_domain": "pixelroad.net",
+                  "url_full_domain": "pixelroad.net",
+                  "url_path": "/help/admin/"
+                }
+              ]
+            },
+            "count": 35,
+            "took": 283,
+            "source": "both",
+            "raw": {
+              "results": {
+                "Stealer Logs": [
+                  {
+                    "available_fields": [
+                      "password",
+                      "username",
+                      "origin"
+                    ],
+                    "compilation": 1,
+                    "password": "Matteo90!",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0,
+                    "username": "iedo8443"
+                  },
+                  {
+                    "available_fields": [
+                      "username",
+                      "password",
+                      "origin"
+                    ],
+                    "compilation": 1,
+                    "password": "xMatteo90!",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0,
+                    "username": "iEdo8443"
+                  },
+                  {
+                    "available_fields": [
+                      "password",
+                      "username",
+                      "origin"
+                    ],
+                    "compilation": 1,
+                    "password": "N3FdrNY3!WQVyMk",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0,
+                    "username": "iEdo8443"
+                  },
+                  {
+                    "available_fields": [
+                      "password",
+                      "username",
+                      "origin"
+                    ],
+                    "compilation": 1,
+                    "password": "k#fbeKagM3",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0,
+                    "username": "iedo8443"
+                  },
+                  {
+                    "available_fields": [
+                      "password",
+                      "username",
+                      "origin"
+                    ],
+                    "compilation": 1,
+                    "password": "xmatteo90",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0,
+                    "username": "iEdo8443"
+                  },
+                  {
+                    "available_fields": [
+                      "password",
+                      "username",
+                      "origin"
+                    ],
+                    "compilation": 1,
+                    "password": "2U6ijxMQn_AH_Ak",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0,
+                    "username": "iedo8443"
+                  },
+                  {
+                    "available_fields": [
+                      "password",
+                      "username",
+                      "origin"
+                    ],
+                    "compilation": 1,
+                    "password": "Alessio#2009",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0,
+                    "username": "iedo8443"
+                  }
+                ],
+                "ghosint.breachvip": [
+                  {
+                    "categories": [
+                      "minecraft"
+                    ],
+                    "ip": [
+                      "79.41.120.179"
+                    ],
+                    "source": "ColdNetwork",
+                    "username": "iEdo8443",
+                    "uuid": "5627f629-11f4-382a-9b40-ecdbaa35e9d2"
+                  },
+                  {
+                    "categories": [
+                      "minecraft"
+                    ],
+                    "date": "2018-05-27",
+                    "ip": "79.41.120.179",
+                    "name": "iEdo8443",
+                    "source": "ColdNetwork.net (Joins) 2018",
+                    "uuid": "5627f629-11f4-382a-9b40-ecdbaa35e9d2"
+                  }
+                ],
+                "stealer_logs_02_07_2025": [
+                  {
+                    "login": "iEdo8443",
+                    "password": "N3FdrNY3!WQVyMk",
+                    "source_db": "stealer_logs_02_07_2025",
+                    "url": "https://mailersend.com/signup",
+                    "url_domain": "mailersend.com",
+                    "url_full_domain": "mailersend.com",
+                    "url_path": "/signup"
+                  }
+                ],
+                "stealer_logs_26_06_2025": [
+                  {
+                    "login": "iedo8443",
+                    "password": "xMatteo90!",
+                    "source_db": "stealer_logs_26_06_2025",
+                    "url": "warriorplus.com/login",
+                    "url_domain": "warriorplus.com",
+                    "url_full_domain": "warriorplus.com",
+                    "url_path": "/login"
+                  },
+                  {
+                    "login": "iEdo8443",
+                    "password": "xMatteo90!",
+                    "source_db": "stealer_logs_26_06_2025",
+                    "url": "forum.easydeveloper.net/index.php",
+                    "url_domain": "easydeveloper.net",
+                    "url_full_domain": "forum.easydeveloper.net",
+                    "url_path": "/index.php",
+                    "url_subdomain": "forum"
+                  },
+                  {
+                    "login": "iEdo8443",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_26_06_2025",
+                    "url": "www.technetwork.ga/administrator/index.php",
+                    "url_domain": "technetwork.ga",
+                    "url_full_domain": "www.technetwork.ga",
+                    "url_path": "/administrator/index.php",
+                    "url_subdomain": "www"
+                  }
+                ],
+                "stealer_logs_27_06_2025": [
+                  {
+                    "login": "iedo8443",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "forums.mybb-plugins.com/member.php",
+                    "url_domain": "mybb-plugins.com",
+                    "url_full_domain": "forums.mybb-plugins.com",
+                    "url_path": "/member.php",
+                    "url_subdomain": "forums"
+                  },
+                  {
+                    "login": "iEdo8443",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "pixelroad.net/",
+                    "url_domain": "pixelroad.net",
+                    "url_full_domain": "pixelroad.net",
+                    "url_path": "/"
+                  },
+                  {
+                    "login": "iEdo8443",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "www.technetwork.ga/",
+                    "url_domain": "technetwork.ga",
+                    "url_full_domain": "www.technetwork.ga",
+                    "url_path": "/",
+                    "url_subdomain": "www"
+                  },
+                  {
+                    "login": "iedo8443",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "forums.mybb-plugins.com/",
+                    "url_domain": "mybb-plugins.com",
+                    "url_full_domain": "forums.mybb-plugins.com",
+                    "url_path": "/",
+                    "url_subdomain": "forums"
+                  },
+                  {
+                    "login": "iedo8443",
+                    "password": "2U6ijxMQn_AH_Ak",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "warriorplus.com/",
+                    "url_domain": "warriorplus.com",
+                    "url_full_domain": "warriorplus.com",
+                    "url_path": "/"
+                  },
+                  {
+                    "login": "iEdo8443",
+                    "password": "xmatteo90",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "www.veltpvp.com/login",
+                    "url_domain": "veltpvp.com",
+                    "url_full_domain": "www.veltpvp.com",
+                    "url_path": "/login",
+                    "url_subdomain": "www"
+                  },
+                  {
+                    "login": "iEdo8443",
+                    "password": "xMatteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "warriorplus.com/",
+                    "url_domain": "warriorplus.com",
+                    "url_full_domain": "warriorplus.com",
+                    "url_path": "/"
+                  },
+                  {
+                    "login": "iedo8443",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "accounts.google.com/",
+                    "url_domain": "google.com",
+                    "url_full_domain": "accounts.google.com",
+                    "url_path": "/",
+                    "url_subdomain": "accounts"
+                  },
+                  {
+                    "login": "iedo8443",
+                    "password": "Alessio#2009",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "www.mc-market.org/",
+                    "url_domain": "mc-market.org",
+                    "url_full_domain": "www.mc-market.org",
+                    "url_path": "/",
+                    "url_subdomain": "www"
+                  },
+                  {
+                    "login": "iEdo8443",
+                    "password": "xMatteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "forum.easydeveloper.net/",
+                    "url_domain": "easydeveloper.net",
+                    "url_full_domain": "forum.easydeveloper.net",
+                    "url_path": "/",
+                    "url_subdomain": "forum"
+                  },
+                  {
+                    "login": "iedo8443",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "accounts.google.com/signin/v2/sl/pwd",
+                    "url_domain": "google.com",
+                    "url_full_domain": "accounts.google.com",
+                    "url_path": "/signin/v2/sl/pwd",
+                    "url_subdomain": "accounts"
+                  },
+                  {
+                    "login": "iEdo8443",
+                    "password": "xMatteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "www.magmo.xyz/",
+                    "url_domain": "magmo.xyz",
+                    "url_full_domain": "www.magmo.xyz",
+                    "url_path": "/",
+                    "url_subdomain": "www"
+                  },
+                  {
+                    "login": "iEdo8443",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "www.zephiral.net/",
+                    "url_domain": "zephiral.net",
+                    "url_full_domain": "www.zephiral.net",
+                    "url_path": "/",
+                    "url_subdomain": "www"
+                  },
+                  {
+                    "login": "iEdo8443",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "web.pixelroad.net/",
+                    "url_domain": "pixelroad.net",
+                    "url_full_domain": "web.pixelroad.net",
+                    "url_path": "/",
+                    "url_subdomain": "web"
+                  },
+                  {
+                    "login": "iEdo8443",
+                    "password": "N3FdrNY3!WQVyMk",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "www.mailersend.com/",
+                    "url_domain": "mailersend.com",
+                    "url_full_domain": "www.mailersend.com",
+                    "url_path": "/",
+                    "url_subdomain": "www"
+                  },
+                  {
+                    "login": "iEdo8443",
+                    "password": "xMatteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "forum.hytron.eu/",
+                    "url_domain": "hytron.eu",
+                    "url_full_domain": "forum.hytron.eu",
+                    "url_path": "/",
+                    "url_subdomain": "forum"
+                  },
+                  {
+                    "login": "iEdo8443",
+                    "password": "xmatteo90",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "www.veltpvp.com/",
+                    "url_domain": "veltpvp.com",
+                    "url_full_domain": "www.veltpvp.com",
+                    "url_path": "/",
+                    "url_subdomain": "www"
+                  },
+                  {
+                    "login": "iEdo8443",
+                    "password": "xMatteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "forum.hytron.eu/member.php",
+                    "url_domain": "hytron.eu",
+                    "url_full_domain": "forum.hytron.eu",
+                    "url_path": "/member.php",
+                    "url_subdomain": "forum"
+                  }
+                ],
+                "stealer_logs_30_06_2025": [
+                  {
+                    "login": "iEdo8443",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_30_06_2025",
+                    "url": "web.pixelroad.net/forum.html",
+                    "url_domain": "pixelroad.net",
+                    "url_full_domain": "web.pixelroad.net",
+                    "url_path": "/forum.html",
+                    "url_subdomain": "web"
+                  },
+                  {
+                    "login": "iedo8443",
+                    "password": "k#fbeKagM3",
+                    "source_db": "stealer_logs_30_06_2025",
+                    "url": "mc-market.org/login/login",
+                    "url_domain": "mc-market.org",
+                    "url_full_domain": "mc-market.org",
+                    "url_path": "/login/login"
+                  },
+                  {
+                    "login": "iEdo8443",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_30_06_2025",
+                    "url": "www.zephiral.net/forum/",
+                    "url_domain": "zephiral.net",
+                    "url_full_domain": "www.zephiral.net",
+                    "url_path": "/forum/",
+                    "url_subdomain": "www"
+                  },
+                  {
+                    "login": "iEdo8443",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_30_06_2025",
+                    "url": "pixelroad.net/help/admin/",
+                    "url_domain": "pixelroad.net",
+                    "url_full_domain": "pixelroad.net",
+                    "url_path": "/help/admin/"
+                  }
+                ]
+              },
+              "size": 35,
+              "took": 283
+            }
+          },
+          "error": null
+        }
+      },
+      "summary": {
+        "totalServices": 5,
+        "successfulServices": 4,
+        "rateLimitedServices": 0,
+        "failedServices": 1,
+        "hasResults": true
+      },
+      "mode": "individual",
+      "timestamp": "2025-12-06T15:59:36.966Z"
+    }
+  },
+  "room101": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279a9cfd939a2b8e59\u0027,cH: \u0027Zbd229Ufn_DrFh4CusC3hi5IOgYzxPZsiPaLBWtGhlY-1765036767-1.2.1.1-c0QVUnTMY7rGiA.cCnTU6m9OECqqGRFAREA3u4numJxKRR8uMy3wbov6GTDHp.TY\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/room101\\\\/analyze\\\\/iEdo8443?model=gpt-4\\u0026sources=true\\u0026use_case=investigation\\u0026__cf_chl_tk=0vyrFesF2G5AlaIL07IOYi1ndI9v6GkYyC8BKT1Q7Ws-1765036767-1.0.1.1-0GI66.jmZmsnD1lLaSedVMbVsxFcuvzFoZjhmQzfRfg\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765036767\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/room101\\\\/analyze\\\\/iEdo8443?model=gpt-4\\u0026sources=true\\u0026use_case=investigation\\u0026__cf_chl_f_tk=0vyrFesF2G5AlaIL07IOYi1ndI9v6GkYyC8BKT1Q7Ws-1765036767-1.0.1.1-0GI66.jmZmsnD1lLaSedVMbVsxFcuvzFoZjhmQzfRfg\\\u0022,md: \u0027pj3jrJqg8XdpzTqCsZH_aWNeBsD5nNYZVWMLAjdDEjQ-1765036767-1.2.1.1-XtGmym14jt8lD7Fx0XdaefMmpBGDi1rGlY8WDutTT5Q8bidMAkt6i5DA8NtT_zz4kPhKzqtFjO0M.ahrSHjTOKipDOERoEwEhcd.JFwzmF0eHOzJqyvjbUexIPZQwiVFPtfNOV7ADZYJ9qBZnqpVSwspO1rbKPmHMNutDAJsCXMorK0xZBnZSmgYNGU6OGKZ1Dej_Zxq5vNBKOK4TljzcBPCTykFnpdoR6juo7QblaV.hxxPIYpTpLLw7b7SEVS.BGhtGgtg0dEGxy_ViI4mOmzu0ppeRNhXMiN_ldVVXmPPfphqLJk7ELyFbAw0r5.QPqLV3.wlYNg8lgpQW8Mg5UMUqBCU2.r5ozUpBZnLe0XeUM4bFBlpirZW3Kpy5Ml.ForLKA.Yb9eSoGNSnypVvTVm71wtzjG0vlmk76zKxkYHM8o1sLVjjdSuLPx1tC_Y8t4ZA8bJJbl1938WxgOiX4yNAwZT.Azw1ayugLZiBPU6.uZwulXVpjDoU3HivLpzTpikeID.HQElFiRdMeN4aAOvegOJ8CU6KemqoFcUTMDtN.d24ilDgeMmQJMFQBpASgNU3DCgt9OQKp_p0P6JRm_57j2KcVpazaIEGW1AxIM6R_zz0tIaI.uIpFEbHmyhyyMsMOdlDSnjznmzchOdFGJt809xMoVzWiJbAN04LKoLcAaqPbZ1AudNU97nTWDlbaDf6X6NNBedYk4JjOUtTOcLf4EWx.6uZ3as.ojArrXUkqhqglO_OvcXc0ualpYM08QJYCl4WvPD_q3Tk_jfkTGypVBc0M9ci6EJBUVh1VohdhTla_ZYrg.b2AB.PXNtyHLWBEG3CRGnyxK18m1iIrW.PKpzWohHfM5x2NywStMe8Hne2ctadn5zi81eU9E_NIB8XfWjnvs0PozbdctjYquHRvsmOkTL99nXnf3YZ20\u0027,mdrd: \u0027j.bgjGe..YghveikMVRHPc3TbS82YYH.j45pzCYQOKE-1765036767-1.2.1.1-kqpLVg7uszM2w3xAUw5VblAS2FW9.Ojv4r.39XRsVZxqDwlZy0QkrhhJYqU0Cb1oX87hHIsb7ukwd16lOcWj6udPlhRzk6dLvoijleIdO1tnB9.UcNPUkWsuUiJei_DchqpPZBwvqkb9n20ygnfbHKegNJd.9iTECsPICH1XrnK7YVGZYqJ4SAREBSwOMRglpnq9N0RmCYn0wUjvhxQrlFaU3GkTuB1PBBpmbEgSJrq.Ylpz17m6CLGRfz1bGJhv7LRFiuYpzdkd0XeglblD1K7EeBsEs737b1jhnJ8OiVv_c_2dP6gwXGPZpIo8vcK.aKBBoz.ASYEg9ouyWaSByajcDa..w5EqVpaOFIzkzPbacLG.UoqqwpfNX4Vn9wZHeWv3Ji74caKsgG9Ffma7sdtTte7F_DvDnEmSXfvoOLMUxPmtsQOABCzD3KN2N8dLwQxdRc0mbLkljjZh91I2m6.UHtkcsRAdP31ssrPsorR0W3ApEQeA9El5w9eHAGct0.kMLMVp4J6O665Gb9lt4TcZ6nzheBvwGezDxXNnZZV01BAulXusPQRVlqi_Zr_Zuqz.uW8wu9Tne9uK2VCvMMeXjfhcS57Z4tNynnUeN0kzdLmemu4LIg6tdvkc_VqXhcMADC0vbXW3yrzD8vD7SB7PMEBkqnULkoxAw7DAtCKTctsR40PEoQIOFLzbQDfGlTbCAjctO0Mih9v2hAVEtbhNEaf91fS.4i32g8fnHXbfgS2V5WIwoMMCfxBQ778kkT8zH1VfKipfbPxItG1mcdOC4G6R1R.INzth3xXebYUinoWHljGUDvTpHzznFXQ8ZYt6NMXTXc3A7LyLoTdMJ1SDicaX5dgxiLO8eBTtOgFSBzOoYLCQiDtFfwT1ar4C6exUs.yroYfBlwTglVFoH9NrQy5y762Z3g_X129mivxZ50NzyZYYUUjs_KHuVnRHY9ZZFkMDqNg1t6NK9WpaPq2CLHs70Q1Zo6YX70T5l0ZxXFQTxogMwOiiZr_.gFAGhvJBuhoI96zIjS_Pc64q3kN5V7PcIkjbALs93tTNzMveBafqzM0mDm9kqUG5UrrbCkMEhu7HNTRvUnTdkn8vIjESkHUQ2FpCASGsGB6e3TbRBAd1MYdwzspxdf01hpbubxlkiMFHYMHotsy4I2NV8AU1EA1LdipnNMjLKDzZ6FBwZt2wLGU2wkDTTNKKMK1.T3WcRMUAEKz4InJP3cGlxKJDdN16fquzkJb88W_Ab7iHGpjYQaTuzQxeQ.2Yex08Z99Ab57.qD5wqGv0ysLkrj8Cp8RlPmszCdQX8cM4j_FpxC9zzI3CxPK9u5jhhi_rz6xSuI3AOh_q7_OAOaXIpa5KcTei02x._jyjR3WuTQpp_1S6Qg6Dio2DCgrC9xp33T8JwL2gASPyR37vIyvVPSWxaoMWlo.rszQidCQEolICXt76vbTO4KvNz7hyubcbgdPtmeQyV4RJzip0xBO5ST9osKVsBykeM__kn2pcxQRltbBT9ZH01enlmiav4DxrFUQZhVcHp_QiqRGJD0yXEFgdXW482te6izwX0CX1r_G_h2G7_IrwbSdKIPJNWi5GW4YMDNFpiiQnITB4b0g4NSzDNOSSWfsC88VD0WGsWYQenlC7MMxCucC40N5_NJS.BC6sE1kBMGL2VQS7Qh67o78QNmiQ9R_U5TfkZiySXFQYgKRKqZNS2nHjz9gpYMWUVoBWO60E4Q.xf9sKJsfC3QSWpbXtcIe4owO4r9IAA9hzadinur7h5PSdvjJiCyEEiBhmcH8MWR5m5Rs8bwXLUP7iJzTnsX9G98tKxRd6xNB0jXWJnXUXMToyoQxE9V7tu6AMKXUoyPmQY8SQomnaNKxD1uWXVWg1Mys5P9dpmvZaz8aLbbmpOu_rP9a3dfpYSE0EaxykFXIFB_1MG83Xd.ZPcJNkdWWBKWkVOVlow.hMokwizNoP_pkdC3.nD5eytM1IguGVDIGuuAaHSoY1xKX8J2EBlXDt_Tp8LLdTM1Q\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9a9cfd939a2b8e59\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/room101\\\\/analyze\\\\/iEdo8443?model=gpt-4\\u0026sources=true\\u0026use_case=investigation\\u0026__cf_chl_rt_tk=0vyrFesF2G5AlaIL07IOYi1ndI9v6GkYyC8BKT1Q7Ws-1765036767-1.0.1.1-0GI66.jmZmsnD1lLaSedVMbVsxFcuvzFoZjhmQzfRfg\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "leaksight": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279a9cfd939a318e59\u0027,cH: \u0027CWjDMksaomtH4aL3YmaKfi9.GpcztfErUA69GxSbiyc-1765036767-1.2.1.1-4Lr2I9IjrKoiyLAnBPA2uXBAcEZwBeB3cF3HPgWNTIBU7_gYaJPIeImRjMKEA._F\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/leaksight?__cf_chl_tk=e9NdOocJpRbVVBt88NG8uD1Da0hxQVy05GMWP2XF5Ek-1765036767-1.0.1.1-V2UCSWjrkeK4ER0ySP.eyWvJaN5ffAgaJsoqZyW.0rs\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765036767\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/leaksight?__cf_chl_f_tk=e9NdOocJpRbVVBt88NG8uD1Da0hxQVy05GMWP2XF5Ek-1765036767-1.0.1.1-V2UCSWjrkeK4ER0ySP.eyWvJaN5ffAgaJsoqZyW.0rs\\\u0022,md: \u0027JD.wTUSs4Vtyq8E0mgE8CacWxvgQOyZF10UICwdLDls-1765036767-1.2.1.1-LeZByb06.aapmH9I5BdlVSfq_Nx4kqmpdxNHVvyvk9tS95QkmEmTPTM9szVr_d_AKyJJWFUJEjLIYTMSRpywOCQk0han41Q7bD92JNuK9vOFgFHb6w31BQqSj_3kI4Smk9PR4mrNPYWzPlTKYazVCfeJ42RrPQToA1J9.Ufe8rzg.dG8epRVNEA03PwfZL3LMdhK3TVRA1orvJdM3ajx1V8yD_R6sdU5v.39l4TGHL2.Iu.MTEc8gZ5xyUpMtqoMQCVnEAKWVrJ_HzTSfiXlQ4RsW9XRJWeyvHJ1QFTtUf7r9ELM0TZ52nCma4M4qGTvv7VS_wq5Npd0ehiZo2qz5k6y2dKH7Ij_KEYhAHcwsbKt.ClKBSKrFGMlb17K1xAbYN.eqvxJ2SkbThxBfWIo.D6azWKtUUQmq6Kyxwf8vjIkuM.df6RSST5oz.bU9bOqeI3WC0h9.SJA._PudzDw5W.Vv4GJkJVO6y_MU1QnbDN5lanDikrpjoqco56EVvMS2V1cqrStjQD3AKe.LwgFnFwbzjyKJCE1SEnRI_Lm3V7LuppaXhn_vIbcPtRzq6SHhSB7W9qK3Nebh22gwALEBytbugBOvgsSAYJSa3m4xwiVkQDCU5RvjuGsRlEvGhQ0nggKdB2oKLK.rbDmqQvSa_UBPn0GEfffZnkWNz43GVn1Efioh3MsrPbD06mTrQeiOVSCloRM4cYRSIjj2GPwZCGdyxMRIeg9TkxB7CsNpD9Jr1Y_hRM_YdtpO2oJ1tGKBRfMgD6oROCSIL6n7ruS6nga7v3ukxP510qj2VwaWdFlMmn9vyKsNbOKJrzbKn5Xp6FSGqHv57pi0Fy6z2CIHg\u0027,mdrd: \u0027PPtekeq6X5P8bVbdnbMe6Dapke968o9cl70hzRnoWxs-1765036767-1.2.1.1-F9NiFiTO9UoG2GtCAHX33crwDVQ8wDKEZNav2jWjFDj.fillIWbznmsC8Lz8uVIf3OQ_DmEZh5f2_a05IbDnh8VBiSsjrldXfycXY8fv7TEaqoO8D5pVfTB_cIN9buwEcFa8z0NvsQziLP24xErAAUcixyvLnsCQST.dkMw_AuQ8fXxfj4PaIE14QeXygiKnRSodRc_4w0MV3lckj14VrwrxMjrHK_.GKaYRxqVK2Is2t4fmIC70L0ZFzZvsNnR5qt.q4F_W880tbGMhBn0Y5Gaqtur9.FsIQTWa2cufuQqpN6lQ8YxkqK9PhhtocLAkG_XOlUB12tGCuwOxgCk6NZztWAVPhbMsZ5s4M9D3Ia9Jwii.Bhbo44ufdApdbwQMLyDkYJpogwFO9vZMd9E19_q16PchdxlJpsF8.bQ6mjovnozVgfUdy9P9s_pZGdyyQUsR0p2r.Lrt7ALKroCWoM3fZsvqhF.Nh0O08AeYQ9pQ9fjrW.84PDxMqSNeQ8pZJwOFmotM2jmGJmJdgosCMUK0Bgu65uWzjNKmZKqMVj.0rGIsE2Z7NEboHpvD0bJkeCjHYYBLMdTXeTBz5W9p5sLnnWwo7hBDqhFLe5SfdFzQib.9wnOjUrWpnbg8gCN34_9VFAFdthrzfldr27kUfSyLlcuE6vHGkZuM5u7Vgv3i_zkkAlC5uj0oxGNjklwLU2CQ2HLM6qR2zvVMdkuBakmH9V5Zt7JUoYKLrrKrGfJbQ9Tzx63uGiZeQZkMxOzqXl5s0w19.itMWZhIoh.kUEz.XFGkPhLV3n5c4P5IjdAOlRPinG7IdGXmLUtDRu.0QLr3jYWBMqpgc8Gioz_pKsjzmxadEMDyi_BHeO0ExViiqm2PC2JEZ_n3lGiYwxpsuag2pDLRXzhpv_Ha5Z1IYRRQaOi0.0SbYS2Jk.TLPzj36s9dghFjY21PGhc_Lcndiw.YFiaGUSXuk_S5miiILqHs9TD6tCkvM3VLwolQjSkSl227Ysa99poQIbmsJEG8iJrBtdwi3m_JrX2gWDTraboo4ULJaWylUrzkLIM6JjIEa.1.RCCe11h0xrlb1klKj25RJJgARR7hgkRgNVRzcq133gjcM9NUwQCqmhZtWVqePLu.z__x6zJ6vLd1fZGgFKS.y1eOe_PlCCCyWKkCFjEPc_PJI8l3.4qTyHBUNeQ_M.EGBxVWBPw8heCJ6jc.0E3afwOljIqyOKimxErKaC_1iudWyKF_8NrPMNpjySgJLGwqC5ZZdWL6Skxbqhmg0xvN2ieb7dbv_CycB9UyU71PZho7zVd2U64aLWVVLH7ior.qTxwuqHJ667DFCr.NtkrimJLuMh3SqGNiUdhpztJGfEFhJFY6ula8KqIxV_KnaCWrjH5gr69LiwwtvaAWspr6rbW.B2ssDAqyQDrhIHxGZv06x0wJ21nwI7aukp_E0TPbz6hwr0aXo7Chsi6lfDczS5mcP.9enn4tdRfTijDD0JW3M5h8eMJ0cmMaPVjrEWS7H0khbLdKByo7Hc4kXnSe.xohx3M4yyfrq_lXOo8Dwvhd_AbQvChyFdazZWiza6AiM3i1S1uU_gM1CcDbJS810LYP5cUBofLaUee4_X5_A9Kb4adAYJXfVe1b0.5Kn..G4W5VJRlyp2wjTCGfh134ZknsVGimdeblYYXhhJUWuL_rX98UCnNb6bmgIBSCQCoc_6ZLt2bAKjNc6S1X8U4yx4mHmzzZQ8zYNcn3l4Y3bzqSyQ6aQGLXrosWiWCJF3mrhfHu8p07VGg9tAEpQmAqC1hBP_l9mbQpWt4rdMhQJw5pU7fc7zvEgCcHVE0vKuNwVQHeEQ_PWN40XoM.Rw2XmB9RkdJE8H.7uztY65D8PtdaCsW1diWdHccN7Nnt3XcbQAd.1iuu97tsqhEGAwZBZ8GA9CMNz8JRn2m90hdq3f77k8bp8wCFIz8oNFaxyOn0Q2n6IOsoiYcrRp6TM7Ga4LU8KFfnWE2L_mTLltETxz4BQ9gT4M6A0eGDXawg1y71h9gkwCkR4SHMzIOENxHNog.ajkPi1t51Vjy6oIeotECnIhYX.GCuCASkkvbi1DpRa_BuWLoGdjGEZYcP.Maa81EOly1MWP0sZeYNRg\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9a9cfd939a318e59\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/leaksight?__cf_chl_rt_tk=e9NdOocJpRbVVBt88NG8uD1Da0hxQVy05GMWP2XF5Ek-1765036767-1.0.1.1-V2UCSWjrkeK4ER0ySP.eyWvJaN5ffAgaJsoqZyW.0rs\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "intelvault": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279a9cfd939a308e59\u0027,cH: \u0027cOfEo.8MdFriG8JjYOjD.rHePT2dchlmRMr0szyb9KM-1765036767-1.2.1.1-c.LgYOujqHukKPlFYwg29Jy93tGvOgrlA3ZZwaabtQD5_DdlBHwzShDdl16lnGJ.\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/intelvault?__cf_chl_tk=p.d7IKyKfHJAd6HH.ZjuS8MTNpXSAwKU_Ux67QWvNJs-1765036767-1.0.1.1-5uyCEO1_ZIvGYGeXWRWGR85aSF7nxirN1M8CyO49jX4\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765036767\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/intelvault?__cf_chl_f_tk=p.d7IKyKfHJAd6HH.ZjuS8MTNpXSAwKU_Ux67QWvNJs-1765036767-1.0.1.1-5uyCEO1_ZIvGYGeXWRWGR85aSF7nxirN1M8CyO49jX4\\\u0022,md: \u0027PkqaWySIoLGG9XYaFx_FTCoap2HU4MlYF05u0KnFNgM-1765036767-1.2.1.1-9BrNsWX9xB0QDsrDr0Yjh2XUboC0H6OiPrmOpjH5C6bscTui.K6OqHZFZgmaJdcrmL1LD.BtzAhevSKIkr8ZjRbnXC83f4T7WQFzl.bRG20u.MbivPD03nL.hNJ2QwYcKPzq4hpAg0422Rq00QG3BjDsKzoBnoLC.rafpBenSVpGFN5gdI4I19LVllFb2Y0FOU5Hji6XhOOETOzF5tUObxnSVij_L5SIAYINRzebC8lJJU4z55uTo58y_05LBtmeK.jh4Sql81pvia2eYqEWnOjtrKTjj64VEOMTkQyg6pU.svblPMHyGlYAIzNSKuvbyc.atB6pmkM5Fv6.B1llLE.kGHtPJJcTZ1hOLpLsQxMyJGpcorHQwkDwtwsjwFByjYleqdvPfKYjljvevlyGY5XDcwh9p7bGovN2uuMDft4z9LvZrvUn2KjHHMxDrkLAEId.iMJFXvxPP1eJv0JZCn9kXmpDBGO7ivAvfQvAU_QGUUNPzFyctqba8pQ.N.IPhNZrndqKhrBx6RnnrxtCQJo..4vDdofT6Q5vJ6Ej86GvOoSO.osd8YNIHR16H5c1m3sY_Do.htG7ZTpWeArFTQNozGJbEwNhoKUywKquJCA_hxh0We4o2U9gtci1ZptFTM0ECR0y0wy1dFpwENiihidcduvQTV1MRAjnf7ABhqHTfupjZL1HkOn5utXURrKgRR3cM7sFRdEpP5.cGnl0C6nhYsG.x4Y4wnFPF3tlmK6WzIJKsr8.Ab1kkBiM_OyxAQ9mpDqgfY1vxRe.lRK5VQgcpROpzt3KJnCFCcnEjNcm.mNKdxq3AflF0.Q_TjaL7I3dze4B3qYpG8Zu_m3HGg\u0027,mdrd: \u0027Y5L.qPWXmvB_3HDp3WOg2DZSH9OnCLNVWJKFRmfhDdk-1765036767-1.2.1.1-9bV6QJp9pPm_L5GAP0V6yhq288y0P4tSu8qIt8_vongVvRQtwy.XNXmk3Vmjhj28uFI_wKhmtQt4pTU4ML8Tveq8NRRWlD.G6OxWSce15n564uRqFdbgnga9LOXuFrhisnSne5FVicTOutIMH0K9GRAKL5aXWlov4sWbrUCjZdc.NX13.REii9DxiznzU6g8DFWP4vJyzNsVE_jM.UFyanvZJtdC.foyaOM0kXq.9vfuwpMjum68cQVxWnM3YI_QRhAYZ11.d_uno_dFa7GyPC2G8TCwlRs2PDUJmledyUzZcAfqAytA2Zwgf.P5xLwHkqQauttjSjXY.Ipe_JoRGh5q3fF1e_CITL.oKtClCx.2lauuY.4irvIPGs4oTufMgbnsPfOrvaPLA1FHNKT6dVXJBW_9dpfD.ZNHb42h8C7r9HAh30ssaGWvz_0h5ZK0ShYWTjiK9.oYwQ0BXzjcV00TDDSoEJPmNNdiGa0E_LyLswpdYkVj0niR.UGQDQN4gT2QtH6OnnGmo667PkZGuL0XF9upcH3YoNueVrCSzQC7.FIpB_AJOSZW71DT.2VOFSpmouKDjd7lproxu9ZScI_U1WfQ85ZHiKHmWkKD1slWCY3Cx_gF4yjle.yxCGovmnzDktGHVvYAjQambc_EqMH6AuAM5DZ.5Ut1wtiknRsepowgCzXoiuuj2UtggDyekwNor9elUkClMA9fojJitoVcG6rAZ6YymaEB7J0jR3VnDp7SdtPo6OGKvWmLyh172ljCue7XOmWtJzcUacVeGxdij4qJKSQ8hLIKwleobVzU7uEoLOu8zBdxkPtZ92SH8Wi__lsrMmbubbwDcxJPLqL7WssCXlNGzYOsdzF6tAfNi.SmuaWmB0Rv4vk7xxiIQgwK1fPOEnvl4VHU1dA7ldJDXQJwmlvsKQH2_FFZ2FvABX7uw8HY28LmB3Tist2SL1QmKLCdhJh1_TrFT.pbBumF.x3i8lzCM0f1XxhouvAGrTa7EdN3K0g48SHs2DHlCN2FVfZE9Jtp4UVj06ILCVFeio1.YGVqfXNG.fNmGSqJv_mC91cpgq8jN84BwXQkI2q93i4Fvzh7uEVWjXLAqh0C9JoDlgTGpb4Vtez6JDNpQaIFJw7VnPWZ5If9TyN4BAZmuPdsyOmc5JX89b25KWbVP5RfPJ2LAuP6ToBoKg6dI.gOIY1ic_CmaFja4tU1ZfNLeFua7ThHAgnmCt6tcivN8vKgZGJqwV1wKbf.XNlFNZDOuHQRi1LDrTurD6Ac1eD8edn0f65U9bxJMrn7N_.BmedntoqsJkiqaEowY1pwAeH2PyJz5tjc4YnZOFY9EKx4ENC19QxxEE_cb_o7f.ttjoXVCsOu3P1ObF.2TLAOwoNLw2Lopx2Qr9T6T1S6eXGjETbd480K4M0sNjZkeoWEyxnRGpsT1RcVCP2f__dkcjmDOPVu.yQL7MeAXj7Ncmuh5fNWMAKDpca47T5j6PMVUhR595lAtWMJiPazzpYicqifxghweFGCNWoYZpicEsSE8nwg6oSmH5yGmpNQfBLmwj6pwgIebCrfu7Kk6ccE1Rujys06IZRQfrcHNT1HAEIE0cVlqfty9kEJn.Hl5jONO74Sv7LXbM0ERG246ZWNtw4S5wlyo0.PADDSzX4W1uxGcpOPB4Iz_GbfBBGwCWXj4RhM1pRnqEIWgJSAZCmXKq_98feQlPc3Ez8jkn7CBML6SHn4QWRG1EYCLCszCBfeQ06l9sOwymHE2Ll3MrlUWLvP5voCSAztJuZ2SoCNhr8WuCGysOgO3Ae9nhwa4rYbMNYfMjalOKn5IeAIW5yROc9.HQYj38VLbMfXlH6XZiLpwmizuVGWVNZqbxn7awdP_izTUojO475XBZx7uis3TqqMlZgeLpsbk7oXS0aKk.BrYanwOwnWEjYEsCmxM_9wK5hfodlCCXRJivg_HCUXCKnA8njMli5PSe_lQWp97rr9M4Kh9p486Q5AIR7ib_kghZ7b.yGOsF1nqNG7azol_867yq.15ZYSA5jkXerLmQwy9Ovna2mIHrd.G9g6RyC751AXhygN37pQWDHAN7lM9qIzIzVeKNzFw7hch1vX\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9a9cfd939a308e59\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/intelvault?__cf_chl_rt_tk=p.d7IKyKfHJAd6HH.ZjuS8MTNpXSAwKU_Ux67QWvNJs-1765036767-1.0.1.1-5uyCEO1_ZIvGYGeXWRWGR85aSF7nxirN1M8CyO49jX4\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "xkeyscore": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "stealer_logs_02_07_2025": [
+          {
+            "login": "iEdo8443",
+            "password": "N3FdrNY3!WQVyMk",
+            "source_db": "stealer_logs_02_07_2025",
+            "url": "https://mailersend.com/signup",
+            "url_domain": "mailersend.com",
+            "url_full_domain": "mailersend.com",
+            "url_path": "/signup"
+          }
+        ],
+        "stealer_logs_26_06_2025": [
+          {
+            "login": "iedo8443",
+            "password": "xMatteo90!",
+            "source_db": "stealer_logs_26_06_2025",
+            "url": "warriorplus.com/login",
+            "url_domain": "warriorplus.com",
+            "url_full_domain": "warriorplus.com",
+            "url_path": "/login"
+          },
+          {
+            "login": "iEdo8443",
+            "password": "xMatteo90!",
+            "source_db": "stealer_logs_26_06_2025",
+            "url": "forum.easydeveloper.net/index.php",
+            "url_domain": "easydeveloper.net",
+            "url_full_domain": "forum.easydeveloper.net",
+            "url_path": "/index.php",
+            "url_subdomain": "forum"
+          },
+          {
+            "login": "iEdo8443",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_26_06_2025",
+            "url": "www.technetwork.ga/administrator/index.php",
+            "url_domain": "technetwork.ga",
+            "url_full_domain": "www.technetwork.ga",
+            "url_path": "/administrator/index.php",
+            "url_subdomain": "www"
+          }
+        ],
+        "stealer_logs_27_06_2025": [
+          {
+            "login": "iedo8443",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "forums.mybb-plugins.com/member.php",
+            "url_domain": "mybb-plugins.com",
+            "url_full_domain": "forums.mybb-plugins.com",
+            "url_path": "/member.php",
+            "url_subdomain": "forums"
+          },
+          {
+            "login": "iEdo8443",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "pixelroad.net/",
+            "url_domain": "pixelroad.net",
+            "url_full_domain": "pixelroad.net",
+            "url_path": "/"
+          },
+          {
+            "login": "iEdo8443",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "www.technetwork.ga/",
+            "url_domain": "technetwork.ga",
+            "url_full_domain": "www.technetwork.ga",
+            "url_path": "/",
+            "url_subdomain": "www"
+          },
+          {
+            "login": "iedo8443",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "forums.mybb-plugins.com/",
+            "url_domain": "mybb-plugins.com",
+            "url_full_domain": "forums.mybb-plugins.com",
+            "url_path": "/",
+            "url_subdomain": "forums"
+          },
+          {
+            "login": "iedo8443",
+            "password": "2U6ijxMQn_AH_Ak",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "warriorplus.com/",
+            "url_domain": "warriorplus.com",
+            "url_full_domain": "warriorplus.com",
+            "url_path": "/"
+          },
+          {
+            "login": "iEdo8443",
+            "password": "xmatteo90",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "www.veltpvp.com/login",
+            "url_domain": "veltpvp.com",
+            "url_full_domain": "www.veltpvp.com",
+            "url_path": "/login",
+            "url_subdomain": "www"
+          },
+          {
+            "login": "iEdo8443",
+            "password": "xMatteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "warriorplus.com/",
+            "url_domain": "warriorplus.com",
+            "url_full_domain": "warriorplus.com",
+            "url_path": "/"
+          },
+          {
+            "login": "iedo8443",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "accounts.google.com/",
+            "url_domain": "google.com",
+            "url_full_domain": "accounts.google.com",
+            "url_path": "/",
+            "url_subdomain": "accounts"
+          },
+          {
+            "login": "iedo8443",
+            "password": "Alessio#2009",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "www.mc-market.org/",
+            "url_domain": "mc-market.org",
+            "url_full_domain": "www.mc-market.org",
+            "url_path": "/",
+            "url_subdomain": "www"
+          },
+          {
+            "login": "iEdo8443",
+            "password": "xMatteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "forum.easydeveloper.net/",
+            "url_domain": "easydeveloper.net",
+            "url_full_domain": "forum.easydeveloper.net",
+            "url_path": "/",
+            "url_subdomain": "forum"
+          },
+          {
+            "login": "iedo8443",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "accounts.google.com/signin/v2/sl/pwd",
+            "url_domain": "google.com",
+            "url_full_domain": "accounts.google.com",
+            "url_path": "/signin/v2/sl/pwd",
+            "url_subdomain": "accounts"
+          },
+          {
+            "login": "iEdo8443",
+            "password": "xMatteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "www.magmo.xyz/",
+            "url_domain": "magmo.xyz",
+            "url_full_domain": "www.magmo.xyz",
+            "url_path": "/",
+            "url_subdomain": "www"
+          },
+          {
+            "login": "iEdo8443",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "www.zephiral.net/",
+            "url_domain": "zephiral.net",
+            "url_full_domain": "www.zephiral.net",
+            "url_path": "/",
+            "url_subdomain": "www"
+          },
+          {
+            "login": "iEdo8443",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "web.pixelroad.net/",
+            "url_domain": "pixelroad.net",
+            "url_full_domain": "web.pixelroad.net",
+            "url_path": "/",
+            "url_subdomain": "web"
+          },
+          {
+            "login": "iEdo8443",
+            "password": "N3FdrNY3!WQVyMk",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "www.mailersend.com/",
+            "url_domain": "mailersend.com",
+            "url_full_domain": "www.mailersend.com",
+            "url_path": "/",
+            "url_subdomain": "www"
+          },
+          {
+            "login": "iEdo8443",
+            "password": "xMatteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "forum.hytron.eu/",
+            "url_domain": "hytron.eu",
+            "url_full_domain": "forum.hytron.eu",
+            "url_path": "/",
+            "url_subdomain": "forum"
+          },
+          {
+            "login": "iEdo8443",
+            "password": "xmatteo90",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "www.veltpvp.com/",
+            "url_domain": "veltpvp.com",
+            "url_full_domain": "www.veltpvp.com",
+            "url_path": "/",
+            "url_subdomain": "www"
+          },
+          {
+            "login": "iEdo8443",
+            "password": "xMatteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "forum.hytron.eu/member.php",
+            "url_domain": "hytron.eu",
+            "url_full_domain": "forum.hytron.eu",
+            "url_path": "/member.php",
+            "url_subdomain": "forum"
+          },
+          {
+            "login": "2222/",
+            "password": "iedo8443",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "mail1.servicesnetwork.eu",
+            "url_domain": "servicesnetwork.eu",
+            "url_full_domain": "mail1.servicesnetwork.eu",
+            "url_path": "/",
+            "url_subdomain": "mail1"
+          }
+        ],
+        "stealer_logs_28_06_2025": [
+          {
+            "login": "2222/HTM_EMAIL_POP_CREATE",
+            "password": "iedo8443",
+            "source_db": "stealer_logs_28_06_2025",
+            "url": "mail1.servicesnetwork.eu",
+            "url_domain": "servicesnetwork.eu",
+            "url_full_domain": "mail1.servicesnetwork.eu",
+            "url_path": "/",
+            "url_subdomain": "mail1"
+          },
+          {
+            "login": "2222/CMD_LOGIN",
+            "password": "iedo8443",
+            "source_db": "stealer_logs_28_06_2025",
+            "url": "mail1.servicesnetwork.eu",
+            "url_domain": "servicesnetwork.eu",
+            "url_full_domain": "mail1.servicesnetwork.eu",
+            "url_path": "/",
+            "url_subdomain": "mail1"
+          }
+        ],
+        "stealer_logs_30_06_2025": [
+          {
+            "login": "iEdo8443",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_30_06_2025",
+            "url": "web.pixelroad.net/forum.html",
+            "url_domain": "pixelroad.net",
+            "url_full_domain": "web.pixelroad.net",
+            "url_path": "/forum.html",
+            "url_subdomain": "web"
+          },
+          {
+            "login": "iedo8443",
+            "password": "k#fbeKagM3",
+            "source_db": "stealer_logs_30_06_2025",
+            "url": "mc-market.org/login/login",
+            "url_domain": "mc-market.org",
+            "url_full_domain": "mc-market.org",
+            "url_path": "/login/login"
+          },
+          {
+            "login": "iEdo8443",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_30_06_2025",
+            "url": "www.zephiral.net/forum/",
+            "url_domain": "zephiral.net",
+            "url_full_domain": "www.zephiral.net",
+            "url_path": "/forum/",
+            "url_subdomain": "www"
+          },
+          {
+            "login": "iEdo8443",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_30_06_2025",
+            "url": "pixelroad.net/help/admin/",
+            "url_domain": "pixelroad.net",
+            "url_full_domain": "pixelroad.net",
+            "url_path": "/help/admin/"
+          }
+        ]
+      },
+      "size": 29,
+      "took": 355
+    }
+  },
+  "oathnet_breaches": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "stealer_logs": [
+          {
+            "LOG": "https://www.zephiral.net/forum/|iEdo8443|Matteo90!",
+            "_version_": 1845708358990954500,
+            "domain": [
+              "zephiral.net"
+            ],
+            "id": "02d39ca969296932",
+            "path": [
+              "/forum"
+            ],
+            "subdomain": [
+              "www.zephiral.net"
+            ]
+          },
+          {
+            "LOG": "http://web.pixelroad.net/forum.html|iEdo8443|Matteo90!",
+            "_version_": 1845661433358975000,
+            "domain": [
+              "pixelroad.net"
+            ],
+            "id": "1c6f72fcd313ff08",
+            "path": [
+              "/forum.html"
+            ],
+            "subdomain": [
+              "web.pixelroad.net"
+            ]
+          },
+          {
+            "LOG": "https://www.veltpvp.com/login|iEdo8443|xmatteo90",
+            "_version_": 1845670559201886200,
+            "domain": [
+              "veltpvp.com"
+            ],
+            "id": "218d266728d537ed",
+            "path": [
+              "/login"
+            ],
+            "subdomain": [
+              "www.veltpvp.com"
+            ]
+          },
+          {
+            "LOG": "https://mail1.servicesnetwork.eu:2222/CMD_LOGIN|iedo8443|nb12Iz6TDn",
+            "_version_": 1845645299312230400,
+            "domain": [
+              "servicesnetwork.eu"
+            ],
+            "id": "26fb05bf560bb836",
+            "path": [
+              "/cmd_login"
+            ],
+            "subdomain": [
+              "mail1.servicesnetwork.eu"
+            ]
+          },
+          {
+            "LOG": "https://www.mc-market.org/login/login|iedo8443|k#fbeKagM3",
+            "_version_": 1845718205413195800,
+            "domain": [
+              "mc-market.org"
+            ],
+            "id": "2c15d4477797fc48",
+            "path": [
+              "/login/login"
+            ],
+            "subdomain": [
+              "www.mc-market.org"
+            ]
+          },
+          {
+            "LOG": "https://warriorplus.com/login|iEdo8443|xMatteo90!",
+            "_version_": 1845651951646146600,
+            "domain": [
+              "warriorplus.com"
+            ],
+            "id": "2ca59afd42eea161",
+            "path": [
+              "/login"
+            ]
+          },
+          {
+            "LOG": "forum.easydeveloper.net/index.php:iEdo8443:xMatteo90!",
+            "_version_": 1845721508386701300,
+            "domain": [
+              "easydeveloper.net"
+            ],
+            "id": "38d6915e811a39da",
+            "path": [
+              "/index.php"
+            ],
+            "subdomain": [
+              "forum.easydeveloper.net"
+            ]
+          },
+          {
+            "LOG": "http://forum.hytron.eu/member.php|iEdo8443|xMatteo90!",
+            "_version_": 1845641347235577900,
+            "domain": [
+              "hytron.eu"
+            ],
+            "id": "51763bf914b084b6",
+            "path": [
+              "/member.php"
+            ],
+            "subdomain": [
+              "forum.hytron.eu"
+            ]
+          },
+          {
+            "LOG": "https://www.mailersend.com/signup|iEdo8443|N3FdrNY3!WQVyMk",
+            "_version_": 1845672464921657300,
+            "domain": [
+              "mailersend.com"
+            ],
+            "id": "675df16f054b18d8",
+            "path": [
+              "/signup"
+            ],
+            "subdomain": [
+              "www.mailersend.com"
+            ]
+          },
+          {
+            "LOG": "https://www.magmo.xyz/index.php|iEdo8443|xMatteo90!",
+            "_version_": 1845637110152822800,
+            "domain": [
+              "magmo.xyz"
+            ],
+            "id": "678605a95dc8c140",
+            "path": [
+              "/index.php"
+            ],
+            "subdomain": [
+              "www.magmo.xyz"
+            ]
+          },
+          {
+            "LOG": "http://pixelroad.net/help/admin/|iEdo8443|Matteo90!",
+            "_version_": 1845715494016909300,
+            "domain": [
+              "pixelroad.net"
+            ],
+            "id": "9255af2df9478e16",
+            "path": [
+              "/help/admin"
+            ]
+          },
+          {
+            "LOG": "https://forum.hytron.eu/member.php|iEdo8443|xMatteo90!",
+            "_version_": 1845662295836852200,
+            "domain": [
+              "hytron.eu"
+            ],
+            "id": "93ac798495d6d724",
+            "path": [
+              "/member.php"
+            ],
+            "subdomain": [
+              "forum.hytron.eu"
+            ]
+          },
+          {
+            "LOG": "mailersend.com/signup:iEdo8443:N3FdrNY3!WQVyMk",
+            "_version_": 1845658189468532700,
+            "domain": [
+              "mailersend.com"
+            ],
+            "id": "94d1191f087cf91a",
+            "path": [
+              "/signup"
+            ]
+          },
+          {
+            "LOG": "https://accounts.google.com/signin/v2/sl/pwd|iedo8443|Matteo90!",
+            "_version_": 1845649965993427000,
+            "domain": [
+              "google.com"
+            ],
+            "id": "a59508a1f3ee6e2f",
+            "path": [
+              "/signin/v2/sl/pwd"
+            ],
+            "subdomain": [
+              "accounts.google.com"
+            ]
+          },
+          {
+            "LOG": "mail1.servicesnetwork.eu:2222/CMD_LOGIN:iedo8443:nb12Iz6TDn",
+            "_version_": 1845664107068391400,
+            "domain": [
+              "servicesnetwork.eu"
+            ],
+            "id": "a5a9350287dee5c2",
+            "path": [
+              "/cmd_login"
+            ],
+            "subdomain": [
+              "mail1.servicesnetwork.eu"
+            ]
+          },
+          {
+            "LOG": "https://pixelroad.net/help/admin/|iEdo8443|Matteo90!",
+            "_version_": 1845641255796605000,
+            "domain": [
+              "pixelroad.net"
+            ],
+            "id": "c3eb7382dd018f92",
+            "path": [
+              "/help/admin"
+            ]
+          },
+          {
+            "LOG": "https://forums.mybb-plugins.com/member.php|iedo8443|Matteo90!",
+            "_version_": 1845663789610958800,
+            "domain": [
+              "mybb-plugins.com"
+            ],
+            "id": "c8c6a4c2a3e8f805",
+            "path": [
+              "/member.php"
+            ],
+            "subdomain": [
+              "forums.mybb-plugins.com"
+            ]
+          },
+          {
+            "LOG": "http://forum.easydeveloper.net/index.php|iEdo8443|xMatteo90!",
+            "_version_": 1845668554763927600,
+            "domain": [
+              "easydeveloper.net"
+            ],
+            "id": "d30450ac50e3aedf",
+            "path": [
+              "/index.php"
+            ],
+            "subdomain": [
+              "forum.easydeveloper.net"
+            ]
+          },
+          {
+            "LOG": "https://forum.easydeveloper.net/index.php|iEdo8443|xMatteo90!",
+            "_version_": 1845673879814537200,
+            "domain": [
+              "easydeveloper.net"
+            ],
+            "id": "e8474a8d5167faf7",
+            "path": [
+              "/index.php"
+            ],
+            "subdomain": [
+              "forum.easydeveloper.net"
+            ]
+          },
+          {
+            "LOG": "warriorplus.com/login:iEdo8443:xMatteo90!",
+            "_version_": 1845657721062293500,
+            "domain": [
+              "warriorplus.com"
+            ],
+            "id": "eb556af3ca45e491",
+            "path": [
+              "/login"
+            ]
+          },
+          {
+            "LOG": "http://mail1.servicesnetwork.eu:2222/HTM_EMAIL_POP_CREATE|iedo8443|demo123",
+            "_version_": 1845646387633455000,
+            "domain": [
+              "servicesnetwork.eu"
+            ],
+            "id": "ef4dec1cd7d4488a",
+            "path": [
+              "/htm_email_pop_create"
+            ],
+            "subdomain": [
+              "mail1.servicesnetwork.eu"
+            ]
+          },
+          {
+            "LOG": "mc-market.org/login/login:iedo8443:k#fbeKagM3",
+            "_version_": 1845670361789628400,
+            "domain": [
+              "mc-market.org"
+            ],
+            "id": "fd2b12cdedc8b675",
+            "path": [
+              "/login/login"
+            ]
+          }
+        ]
+      },
+      "size": 22,
+      "took": 821
+    }
+  },
+  "breachbase": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279a9cfd939a2e8e59\u0027,cH: \u0027s9tkQz.CPddXnFni7Ol2aSATaE.266fGOwip1YNfsY8-1765036767-1.2.1.1-RcvZy5n.ivVgQnj_c_Ypopi9XbaxWVJwAZz8AuC8C.dP6BTlz1AwI4jyogHpehO4\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/breachbase?__cf_chl_tk=gsDWfcq8CTPgwrlJI2OKoKpAH0NBqkSu0wFZfcBMMUc-1765036767-1.0.1.1-C8UYDZp0qjYmYihSHvxeJRCprsP.6IYhx9fvZtYXw.I\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765036767\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/breachbase?__cf_chl_f_tk=gsDWfcq8CTPgwrlJI2OKoKpAH0NBqkSu0wFZfcBMMUc-1765036767-1.0.1.1-C8UYDZp0qjYmYihSHvxeJRCprsP.6IYhx9fvZtYXw.I\\\u0022,md: \u0027AjQcF6vBh3tVlmVlouulHX0QteciwVSOoTV9NMCZhF0-1765036767-1.2.1.1-qiBSBEDd2icxpfyjNPttuNA1QAEz7gdrkWvLiAKM3_R9TXuh.fVkGDGq5woTb0kJWrvmS0wMwzLuywI0ghXqZJZtYjfcBsqoKr9CRVmDQJuuErzPzP.NRlCF_kYmQRrqIZfTDAjNaZPCFAHhWWSGZQQ0KDOEzIauzppfC7Q65Uv8leziI09OkqrC1iD8MdI4VzEKNCk5YbpNQI22nFq_X7.ZjKMW97NSc_ZjwIc2hcSxAbSBu0k_yyQLUeIe6iUZxd0gPMilAxy_5iJjJvIbtnA9cSkH16gcbIs16Hqp9FnmnrmXtGNJrzFZBm0UJYzrGt_P7ScgdAB8Zr4c62FRiuE37oZwGRGzEf4zshVhnhdipr_Y9gLjvwyjAbb.OMMG46Uaj6sWJvC.qKIVloleyhhpwRQSy_IqDQ2sWD26.V2OUmESO1Iw6P0cGYJ75QL01AO.x_hae9oJ_Wt2pNNugdfJZJZIHJln7lN4.EgAKH4lCVGl8n0H92tHv_4R_vOqd6dM60yEI8YVqAHLMMwSxaXAbLQ8zyLI6x.qTSw3SNn8_66XQHQK24eShvy2Z2BenaSGPVEnJcrgreHmbqfkiXA3aQ.WbsoapdW_dSB1kNFvhHfJaBRT8He_WB.vf3jig5CnigJ_vAAaz8syii9rCxRjPq.UfbeVGSIf3oe7Ykq.AB1N.blqYPSDq8.EAOSzLy9rVL6lbxodLGjzuFkW11nHqb.de4lXASPYa1WGQsDyBdT75cF7I8hIVX6mVBQ2bbkJR6tEgrZSBGCdXa6EuWEZWaRtnd2GKN8Lw6.mWs1IRd_5_M5sGGbn6ElljLliCkG0HzSgYyyYA2T1HFHO1w\u0027,mdrd: \u00276A.FiGkf9cYlUtnr7lnGAxXxvSj3SJqH.Ve14d4zv.4-1765036767-1.2.1.1-CWC_teA46SqAwgjx0V7Uhgs5zwyvAjja2.P.P0vK3Hs64XOyM5MvE.hibxW0EspVREE95Whnf3E2kTUiJfL7vBMOq7.e5HW4.i3LpDY51bBG6Gb0FoPtCDRd_ThdIOA1FLeWzGMqGcbsrDAzp_LpKjGwAI9TbU809sx9ndqWz1m47.0vTa7.7DMq8Z.hKRoEraVuwOAT4ntgvhZ2WZwSb2kaeHOeK.IvIPKEoQuXZzdxWR0R1vBX91.zIk6GQ1gIcelpen3.kZW9OwL9ulk1pZal85Wg_U_hY9aiw91U1MpcBvKNcWCfWdwex7QBKPIzlRCPn94CYycHV.Tpj8MoRs3MZy8QU1dKFmPOPHtPjw255Bs.UIZS1GSiwjoDA5Y4fV22uP8f1ohazX3CuMUNaiZSnWF5cJKmRZVijXremv8PJI2TMq1GU5oRJMCWIrT6gs_0usneUq2vZLX8xCHmQno39KBwIb3FrC7vB7SaDw6boCklJ3lDYeoO_m54I2N4.o156wQ337vY3fxDkJ.w8sXn70y30ZGSvNvFvhQEpcAagaXvdHJYZ6baPFbi.0GscTQY.FyrgX6b9nYXwRQM61yIglqiXyeEb_kNUjBIcfpgI4ZDNVmG5qYJYnnknkI8BX2Yq_yR_E3LPfroy37gZacMYmAAGESc3daf7h8v2miMQE_AOt4L43CvYRKm9i4yJr0jujA7iPpOpOCGG7o2kaWEwv0R6CRvyRSUgL90qoegFgUMwKg4CF0PYMEZgdjyANDQOfcEUUwozDl3WOBEZ9Ky2kyU9ogTXOLyMcVJY3PIV56RWhgg4y.yb_.BXYkjIshyTiuny.1HWH2wmOjyTxL7QfolEswKvZAdJTydIlJRBJzOB3hcrQMId3QkpsKwtI458jLJq.mvNeayNgyP3gK_2RxOe7u1LlmE75V8FBi7diWI8GRKILjExp1xYUhtQ4AA_siJlMN5NeTf2tp8V.qpwir.xRP5cJTa8LYj4.b5WzMfUYds5z4xEfMQSuwc1rhjKCIXUGIUVPyp2TdwvgZTTs3TMfJHju._JamfGsKejF4YabmF2_sMR2W2ERXB7yZO7n6Bk0dxaPF2.BXOhfcYrESmdEXC6SlSeNhhIO_tWh2VSJOn4uEpUswOi7toxfKe_avNR1h1sGM0LtWxEkZ9qED6qTjj41IMLN0yUWiuMy6jopASf9mELydkgJxX4l3HJuIU8LbwopPw4w6EltYf6t4DG96r_59N0WCRhfGvOM111CDSSw6mQ2UJ.Rbrceuro3xEkHFeKMIW..8P3PLQpAtJgrR_xgOOckONGAnplSPOKowQVu_23KLigNeSZFkX8MFgYWGcWyOTocZistoa8RIpxOlG1V3x0OzafSrtsX.5WPAMgFthmTXji3auF4h8ZrtNPpY_HTGVA7vvSqQsAFeWvjp1enfj9fKB2CDwkNSmi3FnCAdkeLWVzUB6Iv0dyjI9dNivLkLcRWTuT777lQD3UDz_1ioKdav55VXCyrtcABs48jZsF9D75FSM3nDxJQ.oMq9ZNVGIWEBn6so905Doegx20gE9YriOGRzi.Gc0o4K4Skjdj7ZO3DcVmnr1h0dN5kzaYY0bd.dz33Ml1_YXPFEc3AOkUEOuBOWGEutzNJLOjLUWKiBWKWhiRXYb1dAPhdHCaZ3C6JMv86jw24RlPYHV15kAruFvIRJKJWHFxgJ9MUfEOB3d3o4JbxKrFpVzEL0nf2vNhjAfXPswQJuTqwPhW3UJTRzCrO93wVzJVl5GxM_9zd6p51qeS8HlYL.A8a8pv8ppZ.sQ_fdfDQfKD4DuassxHYbkhqtqEUzOMOcTVJAFWo7yxifgOY.lVZcnzikowHRWpb9YttoWTSSzaPRC_VGcHrySf2TOcnB8wS12WZixat6losZ24GhU8JzdVkKhUMcOtjxD9gYnGknX9okHfDvoQcUP6vNI9AReuInzR5yCow.BfoCUO3CpU2Njce20pEbB_Bo.ejVVgIQilOL.1s5f73.Ew1XtXVNfJy6i66lvfMQ4tWC3wEcAl9.zuEE04UfnfyrQyveLKz58r4_vjh01_F55AdZcajJM_jxFUJ0rDCQPpPjzPvqGK3rATBwLeC6a0DfHog\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9a9cfd939a2e8e59\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/breachbase?__cf_chl_rt_tk=gsDWfcq8CTPgwrlJI2OKoKpAH0NBqkSu0wFZfcBMMUc-1765036767-1.0.1.1-C8UYDZp0qjYmYihSHvxeJRCprsP.6IYhx9fvZtYXw.I\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "inf0sec_leaks": {
+    "success": true,
+    "data": {
+      "success": true,
+      "credit": "Lookup made by https://osintdog.com",
+      "service": "INF0SEC Leaks",
+      "results": {
+        "success": true,
+        "time_taken": "0.30s",
+        "count": 0,
+        "results": []
+      }
+    },
+    "results_count": 0,
+    "timestamp": "2025-12-06T15:59:27.500Z"
+  },
+  "crowsint": {
+    "success": true,
+    "data": {
+      "query": "iEdo8443",
+      "searchType": "username",
+      "username": "iEdo8443",
+      "ipAddress": "N/A",
+      "country": "N/A",
+      "city": "N/A",
+      "isp": "N/A",
+      "emails": [],
+      "passwords": [],
+      "sources": [],
+      "allIPs": [],
+      "totalBreaches": 0,
+      "ipCount": 0
+    },
+    "timestamp": "2025-12-06T15:59:27.482Z"
+  },
+  "inf0sec": {
+    "success": true,
+    "data": {
+      "success": true,
+      "credit": "Lookup made by https://osintdog.com",
+      "service": "INF0SEC Username",
+      "results": {
+        "success": true,
+        "time_taken": "0.13s",
+        "count": 0,
+        "results": {
+          "github": []
+        }
+      }
+    },
+    "results_count": 0,
+    "timestamp": "2025-12-06T15:59:27.351Z"
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "leakosint": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {},
+      "size": 0,
+      "took": 622
+    }
+  },
+  "breachvip": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "ghosint.breachvip": []
+      },
+      "size": 0,
+      "took": 510
+    }
+  },
+  "xkeyscore_old": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {},
+      "size": 0,
+      "took": 236
+    }
+  },
+  "akula": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): error code: 1000. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "osintcat_minecraft": {
+    "name-history": [],
+    "query": "ymircode",
+    "results": [],
+    "username": null,
+    "uuid": "7f93315e66414f1a9ad34e3013904e80"
+  },
+  "leakcheck": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {},
+      "size": 0,
+      "took": 165
+    }
+  },
+  "hackcheck": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {},
+      "size": 0,
+      "took": 392
+    }
+  },
+  "oathnet_stealerlogs": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {},
+      "size": 0,
+      "took": 30751
+    }
+  },
+  "osintsnow_xbox_lookup": {
+    "success": false,
+    "error": "Invalid or expired token"
+  },
+  "osintsnow": {
+    "success": true,
+    "data": {
+      "query": {
+        "value": "YmirCode",
+        "timestamp": "2025-11-29T07:18:11.449Z"
+      },
+      "services": {
+        "osintdog": {
+          "success": false,
+          "rate_limited": false,
+          "data": null,
+          "error": "Service temporarily unavailable due to Cloudflare protection. Please try again later."
+        },
+        "osintcat": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": false,
+            "error": "Body is unusable",
+            "data": {},
+            "timestamp": "2025-11-29T07:18:11.080Z"
+          },
+          "error": null
+        },
+        "snusbase": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": true,
+            "data": {
+              "took": 71,
+              "size": 0,
+              "results": {}
+            },
+            "timestamp": "2025-11-29T07:18:10.833Z"
+          },
+          "error": null
+        },
+        "seon": {
+          "success": false,
+          "rate_limited": false,
+          "data": null,
+          "error": "SEON does not support query type: username. Supported types are: email, phone, ip"
+        },
+        "keyscore": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": true,
+            "data": {},
+            "count": 0,
+            "took": 251,
+            "source": "xkeyscore"
+          },
+          "error": null
+        },
+        "dropbase": {
+          "success": false,
+          "rate_limited": false,
+          "data": null,
+          "error": "HTTP 404: Not Found"
+        }
+      },
+      "summary": {
+        "totalServices": 6,
+        "successfulServices": 3,
+        "rateLimitedServices": 0,
+        "failedServices": 3,
+        "hasResults": true
+      },
+      "mode": "individual",
+      "timestamp": "2025-11-29T07:18:11.449Z"
+    }
+  },
+  "room101": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): error code: 1000. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "intelvault": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "osintdog_status": [
+          {
+            "message": "OSINTdog service is currently unreachable"
+          }
+        ]
+      },
+      "size": 0,
+      "took": 168
+    }
+  },
+  "leaksight": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): error code: 1000. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "xkeyscore": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {},
+      "size": 0,
+      "took": 199
+    }
+  },
+  "oathnet_breaches": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {},
+      "size": 0,
+      "took": 30746
+    }
+  },
+  "osintcat_username": {
+    "akula": {},
+    "instagram": {
+      "message": "",
+      "spam": true,
+      "status": "fail"
+    },
+    "leakcheck": {},
+    "leaksight": {},
+    "tiktok": {
+      "error": "Missing username param"
+    },
+    "twitter": null,
+    "xbox": null
+  },
+  "breachbase": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): error code: 1000. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "inf0sec_leaks": {
+    "success": false,
+    "error": "INF0SEC Leaks lookup failed: Service temporarily unavailable due to Cloudflare protection. Please try again later."
+  },
+  "crowsint": {
+    "success": false,
+    "error": "Invalid or expired token"
+  },
+  "inf0sec": {
+    "success": false,
+    "error": "INF0SEC Username lookup failed: Service temporarily unavailable due to Cloudflare protection. Please try again later."
+  }
+}

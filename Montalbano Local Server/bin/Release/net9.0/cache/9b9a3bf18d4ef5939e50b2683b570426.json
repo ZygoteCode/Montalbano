@@ -1,0 +1,1570 @@
+{
+  "leakosint": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {},
+      "size": 0,
+      "took": 104
+    }
+  },
+  "breachvip": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "ghosint.breachvip": []
+      },
+      "size": 0,
+      "took": 643
+    }
+  },
+  "xkeyscore_old": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022elasticsearch error: map[error:map[index:leaks index_uuid:_na_ reason:no such index [leaks] resource.id:leaks resource.type:index_or_alias root_cause:[map[index:leaks index_uuid:_na_ reason:no such index [leaks] resource.id:leaks resource.type:index_or_alias type:index_not_found_exception]] type:index_not_found_exception] status:404]. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "akula": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279a9c8445bbe845f1\u0027,cH: \u0027mXKfeFxnaRa7jRFfSNjyZgpXr01qCeOVQHV.gMbo7RQ-1765031798-1.2.1.1-pS0TGvIfCuKYHdStUfroKgRbCa0nR2zWVzGeZb3awmoB7qHLGZRjNsIlpDlI0d7K\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/akula?__cf_chl_tk=l8RtEQzbkCsQ6fqrR1uLXgDf126swdN7M.3mQpdC1rQ-1765031798-1.0.1.1-PkpH3EVAeM40aJ4EW9ppachfrhEh_UXbR3mv_KQ2ntg\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765031798\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/akula?__cf_chl_f_tk=l8RtEQzbkCsQ6fqrR1uLXgDf126swdN7M.3mQpdC1rQ-1765031798-1.0.1.1-PkpH3EVAeM40aJ4EW9ppachfrhEh_UXbR3mv_KQ2ntg\\\u0022,md: \u0027zWo87J5nuWn1cVp61n4ZX5lAJEi2GYabbDG0qmkcqh8-1765031798-1.2.1.1-.EYRTL4wvuisAH8NjgXR6ZAzlhjDTf9mb4Z2xbQdeh4zs7DVtGThROjfLuvI1uolYQdlgC1UlQONIFNRgKj3hKE0OLDpRyca8xMCIoIy299P0elf1Zx2zczI_N.GWh1sVvkmNK06p0K0dR3nSiFDOlRRFV_LpqrQ4Tc1l40wTr.UnZ9gqpK4Rpo12BGHa36FFJmt_M9XhvtukldEoJ_zf7jkDmmtpupVtFUPRuy4Irej0dpCEqbbFbksWtZWMxmJ4ZsowNsphHa4Q5OabLHvpzXEaiF0BsUcQGmdo1pvP3ntrHb7YbB3BV6xmTCdOACQiHnuWfGgbNHxmbxTwFBJx4Th3xl39POP4W0_bOWt0NAm0XKtsxCVw2vP1k9Th6uoi9LEnybXKy9qECGFn6jQyn6DdpkF4EfULvTI8LxtP8LmC9BhEnjeggEXxAltjLG9KxIrKP0YCKQg7W4SMkM7T1GJULcrEtlkYx_eicL8I1x8Mnjw6o_Z8OMIIyVeIxIj0QpjmYXn8N9E1aNjOuART13JBRto4K4pSL8HwHky19LTQjzuIrcSaievnuwOWH7QCvY0h02Hh3dqSUNsYsVzGcAj4FIt_uEn13SJ4YzS1dU4Fwr6IOU.NiuP6mN6XFkQl5DDTexjjN80uWVtA1_aPm4XrSQIfgQlsh2mvyvFsaepxzWOC_zQaSoCvOS6sEP5pEgfFBJ84.17KVkitoWA99iUpKNFOUyUjIgZSxAcT1_xaHL8SAPANwUUFdUV1sjRDsD7xZnndm0kuu4DVjemQIwBRzSp7MtrrGDBFP.fkGTzo0BrEOB1vmM.Gm.5_jdysSz9iIt0iOuovbw8nIC.ZQ\u0027,mdrd: \u0027AYm8FX1ofxWbVZJLrx5.HpId8zLRPX_Ks5amHoF6CFM-1765031798-1.2.1.1-qGEjgYO3oTucuQA9B_EGOIIHbjSpoGG8PutQxU9rtN3pDBkmSAPY6n_YkwavLab3RpjPfj54y.SDl5Hy44IJgbbOwXXE0O1SVOzZTRGd_0FtqikDNC_g.CRZ11xIf8EpQ.ySGTKJvcaqiv8piwFsFuKLJdq.YgS0S2pn65YoV_z9AED9yjOhl2WmmfmfT8RJpZxwiOItPSOSYaX4rOeh.Nao9IxjyMeX8pMGQ7qq4YJ.RxUPZnRHtgFHFVu.vVgHHzHIRJeqz7XoTQwi2ZHVrulmOEH6Hw40vWroy3VIGvuyqJ5YSeiZ0AGmUzGlhmZdOhq6PBzkvDCFvQh20jIJHCnW_4_UlDHHtPzVLI6CGDVrl7CnN584H7.q4I0u7GSKh0y5rJxqZK0eu1eWDa7WW7qMuyLsHZp5wb2U397FQ_um_mZPqALCdbughYOcT6udxmcAJFfZZ9Ysgz4Retr70NgnnZ90pUJnwdiywixhWESr9JERTEOybwWzQrQzmHc5EljH2Ls1FhEuUDXsW8ashvaEJpQvitHSdqsIuNh9S1_cBUkB.yn9NdsZSli1oDbnx8MgqQKq9k4phJRMb.lPGQg6D7GDY9Lv7RrJ_4zI.oedhTR5XRQpOCK.sNgTYw.qgyrnerkwv9H.ltFlrAX64Inlx3ooucQf0RkhueIiWCtBjE_Cd3nPF3ZzaDmR1oWHGGp5422eTi_wg78UIVQE1uOYnZrVGAi4MHFSVLTXqUJWUMciT_JINmkZ1XODJ1fhjeIPkUouEVSbe.6V45ILzVbXBwIXdOAVXEcrjxm9PeiCY4BqQ__9y8U5kP5f20UaDaJ..q8QVa9MgxiCXjVRV_wVIzIFLLevZUDYbg1rT0Yp2t0wQ2L9kEodHjRpgAgJA2yuYGe211Hf2fmQeeSisYUB6dTfPfiE7SDpeE3euXFyhHu9KEzbC.plDSWPWHpVuy4m9vg7nexZUBaU6aZoZ5PD7NrQLfvk.I9PX7zzyyD2fsIcHylE53iM0UuY07OkeU1fq.nONmUBShzbtQEJjiVAmBvU5EIZIF3w7SV.WeylLlX3hji3NnwB8vLU3RNg0Z8gkW.pqtqeaBnyNjpH_EaWkuJIqERRaiFZ7po.ni8_GZ6iaZcYUONbXaz8BUL3TC3NRm7HrLzFoTb_1CCsg0tRznNKHQuHmHN3PpdPNBNdTyuXsvM7uSbTj95heMQ5bOY9R5mPtcElUaswhNzkRgZqeNlbJKvHAR61_HdFv.yWKI9Ibpn30bGEowCDRZli75q_FNoc4bZ0X7minyXxEzXsiH1fHfO8MefGUzeI1oVGp0ccNKUtqpquyvSPuzcXPRycWqHjDt1wS375njcwTChvXYk44EW84eU7wn4GWFSduGAByrr9jLc5mdunPIpe4tqaREATp2tEBYAmYV2Pp87w8o2vHn9jZjDl38.Et08vVJC_yKdxAHeg2X.xp6bHW80mdKqV17RZGNbCzsqd1mkPrWbZGjTzNSi2jEMV_zCl4Q4QG1rfef_Iad6TcW8l7PgsRX.Gx0XcWmEiBveleIkzvwuK2UC50OGD.mfARm3oCbEUS6FdyK73VXPg7BV_kApWeEMkkHyuLJrv0ik.xfO0bG6o9N22.sonP7ag9il8Sv2IqGNZFn1azlLYuAMuTdSGcjM7VIg4rwAEFOG70Cg2Zhr2qOkTeW4hGd8kxlWyecEnWFNJbflMwcyGyx19Fezt3.QuHsblIA1fBaIjFoUYQklg57ZfIFbDnUtDf2oTftYgbfHE2XxUQy5_b_TUut046fIHMMn0vv4ZzBo.0CqfKm5jCec9GpM8GJ4qZ4cS2VkQaHTbu7BD4IM06QAtRCi32lxp1BdoHkr04eJSsXw_aqaSRAIHu.152RVnJ51jKrKPDKKMBE9r2ax8K0Cc9yA7zXUvB4mckRddMu11MhB5QyuWdUD9EG0R85k_KF_q5SsvAvQizLFZwuk3flAd9DCeH8ASda3haVt48WLs.irdl1bMentYXYMsom6UcbMgeVCDisUD7.2UBAJZqWn2WAqC1qNrJ0i5DBBDojMOXJ9kvAjt0rRTNzQ2KwcX.w98OFA2hQUhenlVhkWgSTu58uc86dEjKRAtpReM8VYSPg\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9a9c8445bbe845f1\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/akula?__cf_chl_rt_tk=l8RtEQzbkCsQ6fqrR1uLXgDf126swdN7M.3mQpdC1rQ-1765031798-1.0.1.1-PkpH3EVAeM40aJ4EW9ppachfrhEh_UXbR3mv_KQ2ntg\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "leakcheck": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "Reincubate.com": [
+          {
+            "available_fields": [
+              "first_name",
+              "last_name",
+              "email"
+            ],
+            "breach_date": "2017-05",
+            "compilation": 0,
+            "email": "paypal@multimedialservices.it",
+            "passwordless": 1,
+            "source_db": "Reincubate.com",
+            "unverified": 0
+          }
+        ],
+        "Stealer Logs": [
+          {
+            "available_fields": [
+              "password",
+              "origin",
+              "email"
+            ],
+            "compilation": 1,
+            "email": "paypal@multimedialservices.it",
+            "password": "matteo90",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0
+          },
+          {
+            "available_fields": [
+              "password",
+              "origin",
+              "email"
+            ],
+            "compilation": 1,
+            "email": "paypal@multimedialservices.it",
+            "password": "Matteo90",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0
+          },
+          {
+            "available_fields": [
+              "password",
+              "origin",
+              "email"
+            ],
+            "compilation": 1,
+            "email": "paypal@multimedialservices.it",
+            "password": "xMatteo90!",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0
+          }
+        ]
+      },
+      "size": 4,
+      "took": 349
+    }
+  },
+  "hackcheck": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {},
+      "size": 0,
+      "took": 348
+    }
+  },
+  "oathnet_stealerlogs": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "reincubate.com": [
+          {
+            "_domain": "multimedialservices.it",
+            "email": "paypal@multimedialservices.it",
+            "hash": "pbkdf2_sha256$12000$SrwCbrAQT5sk$IlEkPDXBNCc8cwp/qDeLGUWvGmSASlKnQn0217xFi/c=",
+            "id": "120525",
+            "name": "Matteo Andres Eduardo Pasquali",
+            "username": "paypal@multimedialservices.it"
+          }
+        ],
+        "stealer_logs": [
+          {
+            "LOG": "https://mail.maxfocus.com/login/index.jsp|paypal@multimedialservices.it|matteo90",
+            "_version_": 1845672656655876000,
+            "domain": [
+              "maxfocus.com",
+              "multimedialservices.it"
+            ],
+            "email": [
+              "paypal@multimedialservices.it"
+            ],
+            "id": "34017c105a0e24e2",
+            "path": [
+              "/login/index.jsp"
+            ],
+            "subdomain": [
+              "mail.maxfocus.com"
+            ]
+          },
+          {
+            "LOG": "http://www.multimedialservices.it/roundcube/|paypal@multimedialservices.it|matteo90",
+            "_version_": 1845647913712091100,
+            "domain": [
+              "multimedialservices.it"
+            ],
+            "email": [
+              "paypal@multimedialservices.it"
+            ],
+            "id": "5ad7010ea2e4d696",
+            "path": [
+              "/roundcube"
+            ],
+            "subdomain": [
+              "www.multimedialservices.it"
+            ]
+          },
+          {
+            "LOG": "https://my.hidemyass.com/|paypal@multimedialservices.it|Matteo90",
+            "_version_": 1845713266040373200,
+            "domain": [
+              "hidemyass.com",
+              "multimedialservices.it"
+            ],
+            "email": [
+              "paypal@multimedialservices.it"
+            ],
+            "id": "8e2dd89ef5593113",
+            "subdomain": [
+              "my.hidemyass.com"
+            ]
+          },
+          {
+            "LOG": "https://www.paypal.com/it/cgi-bin/webscr|paypal@multimedialservices.it|xMatteo90!",
+            "_version_": 1845674489667387400,
+            "domain": [
+              "paypal.com",
+              "multimedialservices.it"
+            ],
+            "email": [
+              "paypal@multimedialservices.it"
+            ],
+            "id": "9ca2dcb3a5d3528c",
+            "path": [
+              "/it/cgi-bin/webscr"
+            ],
+            "subdomain": [
+              "www.paypal.com"
+            ]
+          },
+          {
+            "LOG": "enjoyhosting.net/roundcube/:paypal@multimedialservices.it:matteo90",
+            "_version_": 1834878604458066000,
+            "domain": [
+              "enjoyhosting.net",
+              "multimedialservices.it"
+            ],
+            "id": "a71857698e166c37",
+            "path": [
+              "/roundcube"
+            ]
+          },
+          {
+            "LOG": "http://mail.multimedialservices.it/roundcube/|paypal@multimedialservices.it|matteo90",
+            "_version_": 1845633617341972500,
+            "domain": [
+              "multimedialservices.it"
+            ],
+            "email": [
+              "paypal@multimedialservices.it"
+            ],
+            "id": "c3082731dc19c0d3",
+            "path": [
+              "/roundcube"
+            ],
+            "subdomain": [
+              "mail.multimedialservices.it"
+            ]
+          },
+          {
+            "LOG": "http://www.enjoyhosting.net/roundcube/|paypal@multimedialservices.it|matteo90",
+            "_version_": 1845646993657954300,
+            "domain": [
+              "enjoyhosting.net",
+              "multimedialservices.it"
+            ],
+            "email": [
+              "paypal@multimedialservices.it"
+            ],
+            "id": "c6e7190e82435cee",
+            "path": [
+              "/roundcube"
+            ],
+            "subdomain": [
+              "www.enjoyhosting.net"
+            ]
+          }
+        ]
+      },
+      "size": 8,
+      "took": 2176
+    }
+  },
+  "osintsnow": {
+    "success": true,
+    "data": {
+      "query": {
+        "value": "paypal@multimedialservices.it",
+        "timestamp": "2025-12-06T14:36:43.554Z"
+      },
+      "services": {
+        "osintdog": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": true,
+            "data": {
+              "success": true,
+              "credit": "Lookup made by https://osintdog.com",
+              "search_term": "paypal@multimedialservices.it",
+              "search_type": "email",
+              "results": {
+                "keyscore": {
+                  "error": "Insufficient credits. Required: 1, Available: 0. Visit https://docs.keysco.re/ for more information.",
+                  "status": "failed",
+                  "http_status": 402
+                },
+                "snusbase": {
+                  "took": 98,
+                  "size": 1,
+                  "results": {
+                    "0868_REINCUBATE_COM_218K_FINANCE_112017": [
+                      {
+                        "username": "paypal@multimedialservices.it",
+                        "email": "paypal@multimedialservices.it",
+                        "hash": "pbkdf2_sha256$12000$SrwCbrAQT5sk$IlEkPDXBNCc8cwp/qDeLGUWvGmSASlKnQn0217xFi/c=",
+                        "name": "Matteo Andres Eduardo Pasquali",
+                        "_domain": "multimedialservices.it",
+                        "id": "120525"
+                      }
+                    ]
+                  }
+                },
+                "hackcheck": {
+                  "found": 0,
+                  "databases": 0,
+                  "first_seen": "",
+                  "last_seen": "",
+                  "elapsed": "7ms",
+                  "results": []
+                },
+                "leakcheck": {
+                  "success": true,
+                  "quota": 999999,
+                  "found": 4,
+                  "result": [
+                    {
+                      "password": "matteo90",
+                      "source": {
+                        "name": "Stealer Logs",
+                        "breach_date": null,
+                        "unverified": 0,
+                        "passwordless": 0,
+                        "compilation": 1
+                      },
+                      "origin": [
+                        "mail.maxfocus.com",
+                        "mail.multimedialservices.it",
+                        "www.enjoyhosting.net",
+                        "www.multimedialservices.it",
+                        "enjoyhosting.net",
+                        "multimedialservices.it"
+                      ],
+                      "email": "paypal@multimedialservices.it",
+                      "fields": [
+                        "password",
+                        "origin",
+                        "email"
+                      ]
+                    },
+                    {
+                      "password": "Matteo90",
+                      "source": {
+                        "name": "Stealer Logs",
+                        "breach_date": null,
+                        "unverified": 0,
+                        "passwordless": 0,
+                        "compilation": 1
+                      },
+                      "origin": [
+                        "my.hidemyass.com"
+                      ],
+                      "email": "paypal@multimedialservices.it",
+                      "fields": [
+                        "password",
+                        "origin",
+                        "email"
+                      ]
+                    },
+                    {
+                      "password": "xMatteo90!",
+                      "source": {
+                        "name": "Stealer Logs",
+                        "breach_date": null,
+                        "unverified": 0,
+                        "passwordless": 0,
+                        "compilation": 1
+                      },
+                      "origin": [
+                        "www.paypal.com"
+                      ],
+                      "email": "paypal@multimedialservices.it",
+                      "fields": [
+                        "password",
+                        "origin",
+                        "email"
+                      ]
+                    },
+                    {
+                      "source": {
+                        "name": "Reincubate.com",
+                        "breach_date": "2017-05",
+                        "unverified": 0,
+                        "passwordless": 1,
+                        "compilation": 0
+                      },
+                      "first_name": "Matteo Andres Eduardo",
+                      "last_name": "Pasquali",
+                      "email": "paypal@multimedialservices.it",
+                      "fields": [
+                        "first_name",
+                        "last_name",
+                        "email"
+                      ]
+                    }
+                  ]
+                }
+              }
+            },
+            "results_count": 0,
+            "timestamp": "2025-12-06T14:36:39.257Z"
+          },
+          "error": null
+        },
+        "osintcat": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": false,
+            "error": "{\u0022details\u0022:\u0022403 Client Error: Forbidden for url: https://api.minervaosint.com/search/email_osint\u0022,\u0022error\u0022:\u0022API Error\u0022,\u0022response\u0022:\u0022{\\\u0022error\\\u0022:\\\u0022USER_BANNED\\\u0022,\\\u0022message\\\u0022:\\\u0022This user has been banned due to suspicious query patterns that violate Minerva\u0027s Terms of Service or the purpose of your search was deemed unacceptable.\\\u0022}\u0022,\u0022status_code\u0022:403}\n",
+            "data": {},
+            "timestamp": "2025-12-06T14:36:40.069Z"
+          },
+          "error": null
+        },
+        "snusbase": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": true,
+            "data": {
+              "took": 104,
+              "size": 1,
+              "results": {
+                "0868_REINCUBATE_COM_218K_FINANCE_112017": [
+                  {
+                    "username": "paypal@multimedialservices.it",
+                    "email": "paypal@multimedialservices.it",
+                    "hash": "pbkdf2_sha256$12000$SrwCbrAQT5sk$IlEkPDXBNCc8cwp/qDeLGUWvGmSASlKnQn0217xFi/c=",
+                    "name": "Matteo Andres Eduardo Pasquali",
+                    "_domain": "multimedialservices.it",
+                    "id": "120525"
+                  }
+                ]
+              }
+            },
+            "timestamp": "2025-12-06T14:36:39.038Z"
+          },
+          "error": null
+        },
+        "seon": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": true,
+            "data": {
+              "success": true,
+              "error": {},
+              "data": {
+                "id": "5f91fbaa-1ac2-4024-b1e9-3896af6ff3d9",
+                "email": "paypal@multimedialservices.it",
+                "risk_scores": {
+                  "global_network_score": 16.16
+                },
+                "email_details": {
+                  "deliverable": false,
+                  "full_inbox": null,
+                  "valid_format": true,
+                  "minimum_age_months": 104,
+                  "earliest_profile_date": "2017-05-11 00:00:00",
+                  "email_randomness_score": 2.8
+                },
+                "email_domain_details": {
+                  "accept_all": false,
+                  "created": null,
+                  "custom": true,
+                  "disposable": false,
+                  "dmarc_enforced": false,
+                  "domain": "multimedialservices.it",
+                  "expires": null,
+                  "free": false,
+                  "registered": false,
+                  "registered_to": null,
+                  "registrar_name": null,
+                  "spf_strict": false,
+                  "suspicious_tld": false,
+                  "tld": ".it",
+                  "updated": null,
+                  "valid_mx": false,
+                  "website_exists": false
+                },
+                "account_aggregates": {
+                  "total_registration": 1,
+                  "business": {
+                    "total_registration": 1,
+                    "technology": {
+                      "registered": 1,
+                      "checked": 31
+                    },
+                    "science_and_education": {
+                      "registered": 0,
+                      "checked": 6
+                    },
+                    "jobs_and_employment": {
+                      "registered": 0,
+                      "checked": 6
+                    },
+                    "money_transfer_remittance": {
+                      "registered": 0,
+                      "checked": 4
+                    }
+                  },
+                  "personal": {
+                    "total_registration": 0,
+                    "email_service": {
+                      "registered": 0,
+                      "checked": 6
+                    },
+                    "technology": {
+                      "registered": 0,
+                      "checked": 8
+                    },
+                    "adult_sites": {
+                      "registered": 0,
+                      "checked": 7
+                    },
+                    "delivery": {
+                      "registered": 0,
+                      "checked": 6
+                    },
+                    "ecommerce": {
+                      "registered": 0,
+                      "checked": 17
+                    },
+                    "entertainment": {
+                      "registered": 0,
+                      "checked": 33
+                    },
+                    "health_and_fitness": {
+                      "registered": 0,
+                      "checked": 5
+                    },
+                    "social_media": {
+                      "registered": 0,
+                      "checked": 21
+                    },
+                    "travel": {
+                      "registered": 0,
+                      "checked": 7
+                    },
+                    "betting_and_gaming": {
+                      "registered": 0,
+                      "checked": 9
+                    },
+                    "dating": {
+                      "registered": 0,
+                      "checked": 5
+                    },
+                    "real_estate": {
+                      "registered": 0,
+                      "checked": 3
+                    }
+                  }
+                },
+                "seon_fraud_history": {
+                  "fraudulent_decline_first_seen": null,
+                  "fraudulent_decline_last_seen": null,
+                  "fraudulent_decline_customer_hits": 0,
+                  "fraudulent_decline_hits": 0,
+                  "first_seen": null,
+                  "last_seen": null,
+                  "customer_hits": 0,
+                  "hits": 0,
+                  "flags": []
+                },
+                "breach_details": {
+                  "breaches": [
+                    {
+                      "date": "2017-05-11",
+                      "domain": "reincubate.com",
+                      "name": "Reincubate"
+                    },
+                    {
+                      "date": "2025-02-15",
+                      "domain": "",
+                      "name": "ALIEN TXTBASE Stealer Logs"
+                    },
+                    {
+                      "date": "2025-04-11",
+                      "domain": "",
+                      "name": "Synthient Stealer Log Threat Data"
+                    },
+                    {
+                      "date": "2025-04-11",
+                      "domain": "",
+                      "name": "Synthient Credential Stuffing Threat Data"
+                    }
+                  ],
+                  "first_breach": "2017-05-11",
+                  "haveibeenpwned_listed": true,
+                  "number_of_breaches": 4
+                },
+                "associated_domain_registrations": {
+                  "exists": false,
+                  "number_of_domains": 0,
+                  "domains": [],
+                  "first_registration_date": null
+                }
+              }
+            },
+            "timestamp": "2025-12-06T14:36:43.549Z"
+          },
+          "error": null
+        },
+        "keyscore": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": true,
+            "data": {
+              "Reincubate.com": [
+                {
+                  "available_fields": [
+                    "first_name",
+                    "last_name",
+                    "email"
+                  ],
+                  "breach_date": "2017-05",
+                  "compilation": 0,
+                  "email": "paypal@multimedialservices.it",
+                  "passwordless": 1,
+                  "source_db": "Reincubate.com",
+                  "unverified": 0
+                }
+              ],
+              "Stealer Logs": [
+                {
+                  "available_fields": [
+                    "password",
+                    "origin",
+                    "email"
+                  ],
+                  "compilation": 1,
+                  "email": "paypal@multimedialservices.it",
+                  "password": "matteo90",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0
+                },
+                {
+                  "available_fields": [
+                    "password",
+                    "origin",
+                    "email"
+                  ],
+                  "compilation": 1,
+                  "email": "paypal@multimedialservices.it",
+                  "password": "Matteo90",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0
+                },
+                {
+                  "available_fields": [
+                    "password",
+                    "origin",
+                    "email"
+                  ],
+                  "compilation": 1,
+                  "email": "paypal@multimedialservices.it",
+                  "password": "xMatteo90!",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0
+                }
+              ],
+              "ghosint.breachvip": [],
+              "stealer_logs_26_06_2025": [
+                {
+                  "login": "paypal@multimedialservices.it",
+                  "login_domain": "multimedialservices.it",
+                  "password": "matteo90",
+                  "source_db": "stealer_logs_26_06_2025",
+                  "url": "mail.maxfocus.com/login/index.jsp",
+                  "url_domain": "maxfocus.com",
+                  "url_full_domain": "mail.maxfocus.com",
+                  "url_path": "/login/index.jsp",
+                  "url_subdomain": "mail"
+                }
+              ],
+              "stealer_logs_27_06_2025": [
+                {
+                  "login": "paypal@multimedialservices.it",
+                  "login_domain": "multimedialservices.it",
+                  "password": "xMatteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "www.paypal.com/it/cgi-bin/webscr",
+                  "url_domain": "paypal.com",
+                  "url_full_domain": "www.paypal.com",
+                  "url_path": "/it/cgi-bin/webscr",
+                  "url_subdomain": "www"
+                },
+                {
+                  "login": "paypal@multimedialservices.it",
+                  "login_domain": "multimedialservices.it",
+                  "password": "matteo90",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "www.multimedialservices.it/",
+                  "url_domain": "multimedialservices.it",
+                  "url_full_domain": "www.multimedialservices.it",
+                  "url_path": "/",
+                  "url_subdomain": "www"
+                },
+                {
+                  "login": "paypal@multimedialservices.it",
+                  "login_domain": "multimedialservices.it",
+                  "password": "matteo90",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "www.multimedialservices.it/roundcube/",
+                  "url_domain": "multimedialservices.it",
+                  "url_full_domain": "www.multimedialservices.it",
+                  "url_path": "/roundcube/",
+                  "url_subdomain": "www"
+                },
+                {
+                  "login": "paypal@multimedialservices.it",
+                  "login_domain": "multimedialservices.it",
+                  "password": "Matteo90",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "my.hidemyass.com/",
+                  "url_domain": "hidemyass.com",
+                  "url_full_domain": "my.hidemyass.com",
+                  "url_path": "/",
+                  "url_subdomain": "my"
+                },
+                {
+                  "login": "paypal@multimedialservices.it",
+                  "login_domain": "multimedialservices.it",
+                  "password": "matteo90",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "www.enjoyhosting.net/",
+                  "url_domain": "enjoyhosting.net",
+                  "url_full_domain": "www.enjoyhosting.net",
+                  "url_path": "/",
+                  "url_subdomain": "www"
+                },
+                {
+                  "login": "paypal@multimedialservices.it",
+                  "login_domain": "multimedialservices.it",
+                  "password": "xMatteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "www.paypal.com/",
+                  "url_domain": "paypal.com",
+                  "url_full_domain": "www.paypal.com",
+                  "url_path": "/",
+                  "url_subdomain": "www"
+                },
+                {
+                  "login": "paypal@multimedialservices.it",
+                  "login_domain": "multimedialservices.it",
+                  "password": "matteo90",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "mail.maxfocus.com/",
+                  "url_domain": "maxfocus.com",
+                  "url_full_domain": "mail.maxfocus.com",
+                  "url_path": "/",
+                  "url_subdomain": "mail"
+                },
+                {
+                  "login": "paypal@multimedialservices.it",
+                  "login_domain": "multimedialservices.it",
+                  "password": "matteo90",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "mail.multimedialservices.it/",
+                  "url_domain": "multimedialservices.it",
+                  "url_full_domain": "mail.multimedialservices.it",
+                  "url_path": "/",
+                  "url_subdomain": "mail"
+                }
+              ],
+              "stealer_logs_30_06_2025": [
+                {
+                  "login": "paypal@multimedialservices.it",
+                  "login_domain": "multimedialservices.it",
+                  "password": "matteo90",
+                  "source_db": "stealer_logs_30_06_2025",
+                  "url": "enjoyhosting.net/roundcube/",
+                  "url_domain": "enjoyhosting.net",
+                  "url_full_domain": "enjoyhosting.net",
+                  "url_path": "/roundcube/"
+                },
+                {
+                  "login": "paypal@multimedialservices.it",
+                  "login_domain": "multimedialservices.it",
+                  "password": "matteo90",
+                  "source_db": "stealer_logs_30_06_2025",
+                  "url": "mail.multimedialservices.it/roundcube/",
+                  "url_domain": "multimedialservices.it",
+                  "url_full_domain": "mail.multimedialservices.it",
+                  "url_path": "/roundcube/",
+                  "url_subdomain": "mail"
+                }
+              ]
+            },
+            "count": 15,
+            "took": 701,
+            "source": "both",
+            "raw": {
+              "results": {
+                "Reincubate.com": [
+                  {
+                    "available_fields": [
+                      "first_name",
+                      "last_name",
+                      "email"
+                    ],
+                    "breach_date": "2017-05",
+                    "compilation": 0,
+                    "email": "paypal@multimedialservices.it",
+                    "passwordless": 1,
+                    "source_db": "Reincubate.com",
+                    "unverified": 0
+                  }
+                ],
+                "Stealer Logs": [
+                  {
+                    "available_fields": [
+                      "password",
+                      "origin",
+                      "email"
+                    ],
+                    "compilation": 1,
+                    "email": "paypal@multimedialservices.it",
+                    "password": "matteo90",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0
+                  },
+                  {
+                    "available_fields": [
+                      "password",
+                      "origin",
+                      "email"
+                    ],
+                    "compilation": 1,
+                    "email": "paypal@multimedialservices.it",
+                    "password": "Matteo90",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0
+                  },
+                  {
+                    "available_fields": [
+                      "password",
+                      "origin",
+                      "email"
+                    ],
+                    "compilation": 1,
+                    "email": "paypal@multimedialservices.it",
+                    "password": "xMatteo90!",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0
+                  }
+                ],
+                "ghosint.breachvip": [],
+                "stealer_logs_26_06_2025": [
+                  {
+                    "login": "paypal@multimedialservices.it",
+                    "login_domain": "multimedialservices.it",
+                    "password": "matteo90",
+                    "source_db": "stealer_logs_26_06_2025",
+                    "url": "mail.maxfocus.com/login/index.jsp",
+                    "url_domain": "maxfocus.com",
+                    "url_full_domain": "mail.maxfocus.com",
+                    "url_path": "/login/index.jsp",
+                    "url_subdomain": "mail"
+                  }
+                ],
+                "stealer_logs_27_06_2025": [
+                  {
+                    "login": "paypal@multimedialservices.it",
+                    "login_domain": "multimedialservices.it",
+                    "password": "xMatteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "www.paypal.com/it/cgi-bin/webscr",
+                    "url_domain": "paypal.com",
+                    "url_full_domain": "www.paypal.com",
+                    "url_path": "/it/cgi-bin/webscr",
+                    "url_subdomain": "www"
+                  },
+                  {
+                    "login": "paypal@multimedialservices.it",
+                    "login_domain": "multimedialservices.it",
+                    "password": "matteo90",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "www.multimedialservices.it/",
+                    "url_domain": "multimedialservices.it",
+                    "url_full_domain": "www.multimedialservices.it",
+                    "url_path": "/",
+                    "url_subdomain": "www"
+                  },
+                  {
+                    "login": "paypal@multimedialservices.it",
+                    "login_domain": "multimedialservices.it",
+                    "password": "matteo90",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "www.multimedialservices.it/roundcube/",
+                    "url_domain": "multimedialservices.it",
+                    "url_full_domain": "www.multimedialservices.it",
+                    "url_path": "/roundcube/",
+                    "url_subdomain": "www"
+                  },
+                  {
+                    "login": "paypal@multimedialservices.it",
+                    "login_domain": "multimedialservices.it",
+                    "password": "Matteo90",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "my.hidemyass.com/",
+                    "url_domain": "hidemyass.com",
+                    "url_full_domain": "my.hidemyass.com",
+                    "url_path": "/",
+                    "url_subdomain": "my"
+                  },
+                  {
+                    "login": "paypal@multimedialservices.it",
+                    "login_domain": "multimedialservices.it",
+                    "password": "matteo90",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "www.enjoyhosting.net/",
+                    "url_domain": "enjoyhosting.net",
+                    "url_full_domain": "www.enjoyhosting.net",
+                    "url_path": "/",
+                    "url_subdomain": "www"
+                  },
+                  {
+                    "login": "paypal@multimedialservices.it",
+                    "login_domain": "multimedialservices.it",
+                    "password": "xMatteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "www.paypal.com/",
+                    "url_domain": "paypal.com",
+                    "url_full_domain": "www.paypal.com",
+                    "url_path": "/",
+                    "url_subdomain": "www"
+                  },
+                  {
+                    "login": "paypal@multimedialservices.it",
+                    "login_domain": "multimedialservices.it",
+                    "password": "matteo90",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "mail.maxfocus.com/",
+                    "url_domain": "maxfocus.com",
+                    "url_full_domain": "mail.maxfocus.com",
+                    "url_path": "/",
+                    "url_subdomain": "mail"
+                  },
+                  {
+                    "login": "paypal@multimedialservices.it",
+                    "login_domain": "multimedialservices.it",
+                    "password": "matteo90",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "mail.multimedialservices.it/",
+                    "url_domain": "multimedialservices.it",
+                    "url_full_domain": "mail.multimedialservices.it",
+                    "url_path": "/",
+                    "url_subdomain": "mail"
+                  }
+                ],
+                "stealer_logs_30_06_2025": [
+                  {
+                    "login": "paypal@multimedialservices.it",
+                    "login_domain": "multimedialservices.it",
+                    "password": "matteo90",
+                    "source_db": "stealer_logs_30_06_2025",
+                    "url": "enjoyhosting.net/roundcube/",
+                    "url_domain": "enjoyhosting.net",
+                    "url_full_domain": "enjoyhosting.net",
+                    "url_path": "/roundcube/"
+                  },
+                  {
+                    "login": "paypal@multimedialservices.it",
+                    "login_domain": "multimedialservices.it",
+                    "password": "matteo90",
+                    "source_db": "stealer_logs_30_06_2025",
+                    "url": "mail.multimedialservices.it/roundcube/",
+                    "url_domain": "multimedialservices.it",
+                    "url_full_domain": "mail.multimedialservices.it",
+                    "url_path": "/roundcube/",
+                    "url_subdomain": "mail"
+                  }
+                ]
+              },
+              "size": 15,
+              "took": 701
+            }
+          },
+          "error": null
+        }
+      },
+      "summary": {
+        "totalServices": 5,
+        "successfulServices": 5,
+        "rateLimitedServices": 0,
+        "failedServices": 0,
+        "hasResults": true
+      },
+      "mode": "individual",
+      "timestamp": "2025-12-06T14:36:43.554Z"
+    }
+  },
+  "leaksight": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279a9c84470dbf45f1\u0027,cH: \u0027gR8v7tChcYE0l2U7kG1YiVfXIY2SnQ6BGiNg74BzURg-1765031798-1.2.1.1-0dbPv9QIA2WEnRobBArsQYY.JeXHIgm6HbQYQiKz4pxCiGsZ68dMM6Nrz_.R4nvl\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/leaksight?__cf_chl_tk=oWuPYBqISTmBjXjnV2d4a.d6umnoL495MVdewqJUQLE-1765031798-1.0.1.1-ioDHpGF7ok6ZcPqHOapzNlaPwxrGFulzSA1uNllK7qM\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765031798\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/leaksight?__cf_chl_f_tk=oWuPYBqISTmBjXjnV2d4a.d6umnoL495MVdewqJUQLE-1765031798-1.0.1.1-ioDHpGF7ok6ZcPqHOapzNlaPwxrGFulzSA1uNllK7qM\\\u0022,md: \u0027c2ZVquCP3FTxkpp0fDXTWgod4sUZRMwMtFwm.ZoL6W8-1765031798-1.2.1.1-eosGmoGC2kzUMuU4HdHBAtQZ7LD4DL2J1Z7YtiyRWbSKr2fvxoPsM6mpzUpqFmsdz9z5R8c1wRaQlUmTf6hSc.VraXqDLmtcFvyxfrH3zfXtqy751U727u9c3hfs53hAl.Gv8MPbSSZwat6oGmfLOG5_inMr8TfkNhY5CyeRNIJ4NZm8XaD1Q6zlDarIMY_K4KaFScwCP5iwRMR_cv1HlXUkMMp2M_0m1nxnD.pJ0LFWtO_WvjnWC63O8Bc7O.lMfcsIdDm3rGmmzqkPb3y0VLMiNmxBeBzyC5ZodPVJ_BKQ3CGW8HKqgMoLrQhWJ_zBFXlSKD_lz7Hfb0t8uhe_buG03NoxeBnDmZDEb2f6b9gXCPKKPbulmA9.TPTlEQyR1vWGhaniNVjRj_Cvx8AGeGe5IMXYckFoGOVfTMGu8D.O9grsPMDKTfZNJjAsBaecn0DPgk6tkYKvmIzvohWkrdBbKDSVd7pYawWxGzHpGrJ0PPG37Nd9BesnBZMKG3AF0bxorOW4xv4DuWEl_Y5h9SFwOpFl.8sbnmbaaOrZuZg198GmcGmqrj0koF75KgAqtcIao72PifZWIMqwDuaYWMZPDXfXV5Qpy5fo22nIvzL5mFj4UFwBKs1wCiDeMnf9AkpWTsIc8_njGPz18P6lc7r0aR1EDuJOwxy1XNdzlJW8kj5DRWK4jGc_WZyBRnyEMR_eBpkemNVLJ.am6Z8njDANLuQMVt6o8mcucE71gA66aVEd7kdKe2cGApG0kZC4jCnFZ1lGhdErBKNPd6dzPXgikzZF3ryRyx03.WcPJLJe3QlfFtpUXCXXyaNjHETa.Rgni9QFhJ1tNpeBi.zfmQ\u0027,mdrd: \u00274axdWXOnE0RDYkSLs9nvCl5I9hv3hXjp9DXj4_3UxXQ-1765031798-1.2.1.1-v.aKFVy3EJjsojRDmtz8MlU2BV6NzZHcskFkta6O4Ilb.fkDTYQyKfGbbsjKJBIfoFestEipIRhRaZ1XQ7Wyh6jYS_hZHFks29krr1_EliJOT0QhebDhl1QEdVuj1U0jKDFXnID0kSCrqOOWyqJsHHzI.VDM2seqSvlcbYV0qhuXt3vdNSWpypgIbOKHdYxVL2mcx5W8M_KI2YMJQhaKpSwipsRYl87vPa1y9gzPlfCE75tllADKVpZmiCe42CXtDG5N7jgG4bUn.7iBAd1YCWnZl6gSg871250gOvjbdD.aqpMPH39iHBmHKqYK5aL0tVFae8aYfIZfN9qEqvPisfo_3jCyVW0zp9HEF_Kk_0boqImbOJA.mA2g3hE1bdaZEqZciEBtcFq7CqbE5X_ddOSfXtvwt_S3O0FQzgzdJ.bZxuBh_suIoGuPjDuLWW2qkUk.RjnC9vfRSc31ZEa4qbc.H4LG0iygX._AQkgSHszulPsXTaxKMzWJBx8M849AA69lICNtUN8X24x_qsxcc57KO6k_qJNYdjS6Wum4n8Q2U.awmBiBUn9.0jILIR_NyHL7_G6hJVpBBMe9UdubSj4Gh0Zxm2YF789aQjzmMMAbxQVadL0nN9OkE4DGyIVIM3WiypUagGPEiIsxXA1LsUtMqj7tLwQlNyHeduAVzWQK1we5eaiHDgElIA8fvLafyvxgItoYkb.gd8dfSbJ4sJboKDw417H2Lo10F_oBozBILdJ1hN.foHxZn7RpbvkG0NntGW9LGpP.3_Ft8F.iM4Q5U0Rtsrh44UJXW8FpYn_XWbnne0zB5NN875n0tzBmTfRmeqk5cjjnJVmO89MjXnNg9v6Wtk.CnSCa9NqoQzQRMajWFiFZiz6lQZdHNwhl6_eh2XKoLBbRmc7J5lorugC1nO1r35nXNj7bj7g7G30xzIPbCEykN.iGPRnCaPYuvvSLc7DJVNYgR9fFYQoPEtySqRz9..ca6xm.E8EkJnhCy6Q.P5Vkh.R.UN2QZRfSqGMgq8lIDkiwAebY_fqOnJUvHSDcGHTrcdUTtt51OzyZHCjB6VXwlIxjKzyxbT5ItmimD_jTFWvzOqQBxqbidJvqQCAtgW7XH0jj8oWm_B1tUX31nHSqlAelHhTzdHM12NDZcGKdesTP4nx9MS7lIdjcBfU.6xgCMt1o3YtvggTHaDCm2JM6dDX35ex8mqUWo69BrCRnXZXeMwswx47ZZseMVG1I1f8gnJEq_txGTgnnLvYkH77IEzExGaQDCgFpSGV.ww9dAlTrtHUOmFpmU3XVRI7xsgGB2cDiFa1DGSvMp67PHGovg8LLajWeZ9n5H83GXfpPiJhmXSvpZ4L3phQYONgFUVoBBLF5w9M7YXaDD0E_dhLvb2c_kjEr4QQfy5opNVe9omr80QxCJXGqCd30Fso8Wfm3fEocvkp_QnZXzcLLkulP9kYSGpD2sy4_bEuXEXlrArNTZwsRqfwfIYt7Ud9uO4fjwH1nlxHkJ.4ysuxYB2hID.BufARZaTi8FLA31xbQFbJkPh7rhBmrTH0B9i_.9d0_VyQVqqBvgjsxSscE3_NKwubgis0NKq12UeZ_L.96mcEtRi1Y0Dbezfq3yRVlASjLIlmzMVcA3Mq824T.1AfTy_x6cHEJ7X1wFL31JqcKmfD.gFBMtPKjeNgeSyHjm_R5TnLOOgSsKSN_zBYTMrA.pfVzuHVKsbL1s92qR7.YF5waTbBrlB.ffW7htHRzXgawQYl0BBjHILxwAiTZwgJ09C0yA9tyvgdUbQO84sCAlnUkG4Ap8CcBbpQ25mp2Lud4yMQWKi9fVPTHIuzwwRmcxkgAx._DcVYjCm6z9Ae7P1VfZfF_4zq15ocsAoPbd6GJdCF8gsDYFvjNV4eX1IX74L2hYxZvtURB6A.sb0V2MOLMi0V2dOMocvZHisyqLYxHD8lG4PXbMk6hLvx7ZnzpRJpjefWmtUTcqmcDA9cZfMW5uYn5JPiJufq7IFMgF.UTHhetyeFHZHEGUk7QGKzOH3Djj3j5EsxhquuAq8Aj8sKuHxHfIP6bBsB.mpJWqlC857S5fdtcUaAMyzHkqhmZHR36rdkDEaW3aeNspAn80SjwPZk5AegaFA\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9a9c84470dbf45f1\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/leaksight?__cf_chl_rt_tk=oWuPYBqISTmBjXjnV2d4a.d6umnoL495MVdewqJUQLE-1765031798-1.0.1.1-ioDHpGF7ok6ZcPqHOapzNlaPwxrGFulzSA1uNllK7qM\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "intelvault": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279a9c8445fc5645f1\u0027,cH: \u0027_hl8GXiWgU80pMsIvUKuL4vl7qnoJHBTiIGozer2zmM-1765031798-1.2.1.1-EqWvXTa1CheX1bPg3ze_iY8gnvVdEoqigIPBRKGairDeu7TEv9fohjeM50fBf9an\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/intelvault?__cf_chl_tk=eKdrFzSchLWfKg_H7L28RtFhWgmEn5a_JXIjk1vOimU-1765031798-1.0.1.1-IAGHBLW1qXKqjFRFvK71n_q6aPP0O4nn.nwbm3VXvH8\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765031798\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/intelvault?__cf_chl_f_tk=eKdrFzSchLWfKg_H7L28RtFhWgmEn5a_JXIjk1vOimU-1765031798-1.0.1.1-IAGHBLW1qXKqjFRFvK71n_q6aPP0O4nn.nwbm3VXvH8\\\u0022,md: \u00271Xx4SP_iEEti87r0_TGdp1o18xit35GSGjV..sV.NUc-1765031798-1.2.1.1-euCRThaSzOffyzB.L19kOSCGlaAWguCF24TiZGvkhpEufBcYLh6K1OajHGKopH_CAMEhxhZ_nEuSq.N3KbOwKy5f96PQVyCJ8TnupdAEMUXsRTMHY0n1qwtyLMXsWlUWLfhZVfJFVzY.NH28KwJbNtWKUNSjUnjSLS6T5BAkVkPR_Owz2Bv.LOCoNPoiuMn868_cAn2GXAuRS3Q7.WkMvs9zET8_t0dZ0ndlvxrZtkIKbNefVGMLRPesv5DtMBH36kmqFVJKluLDFBo3hUZqE1L0c6rS42E9xG0cEgWYA1yyJ5dTsL5e_kI6XtLqy4SHcqfLi79cWckbgddRilBlpbbUZ8FDTdIgLz.Os5V1XNTxMpgrC.OtA8CZkgy2kyJ0gHLAZlXh6cl6Midc3UaufsTT43_0dW9xk7IWHHwYSTIzA5emVHp.IeR7foD.vpI4Zofmq3lvB0GmlyHtiGwRoNnKAO6_ti7dfy36yDRyJNCzURg9irYON16JlyHNhqK30yqCduyZlYtC_lPHWhvnQ6GgyV3FN9Zct5RptmcDUasXHdFfg5b8GgcK9dUJNKKdFTrJer5AVbFnRkzqQ5fw6ZlYhkTs3X8kYdmH0yxV9eLbM502_kP5zIXoPPsg8bu04pG7.RWY2vTdh.1ALMWDU_ISj3I97iY_BTMLwjokMn06arZYUTZUI2EdprlbhH4DZTzOVaRvzl4yjgsGuSUtwYKfvOzadHbEZORVD4_Vvd_Z.u8xFbxN6WYGSHGvYG_xumu4iAkXU5YN56lecdRnqVuu6hDTEzrWiZrKLfXoI_FK800Mfrj53u71w_bYtN9GvuOSHJiscwF85tdrNGCZ9Q\u0027,mdrd: \u0027N1_N67YDTxvcy4lFmk3g2zz12YAqkpya.zlsSpBzg1Q-1765031798-1.2.1.1-92S9mMZchefvYcsCyYElOcF1n7RwUTs7.jYvVIKwpKDTI9Uh_lbKWwzzraIOPr44ohuOQmIz.ncNRnIO9p0OzFdqWgiERBjpBn_VPvYv8z4nI1wz9cEq7lSyc2iKtJHJuZ_KqJtuJnwYLlkONSq0SvlU_CQpBe0ts4Xxm4Az34zJvS66EIE8VjLcNdGN3fP3G8cUHCUJDlXbwiKUZA6nPsWLrRJfg2Cj4b5kjhwzhCG8pjXO1Cm5UumWTbZ6MPnh6O5swPT0bdE5giHYrSCBAyK5zS_LGeln_8uPi8bCQrT3tUxZRGae7Pu4dtlirzH7EEhEuakfBXi_DAmiM3AKQ4yvQyVCdNUvyeAdv70Eicul4WMRIuFwoV0DCfzdUGGC3FkWO2EkGV9RV3izXEVMYWO2go17VPH25m6lCOldWYL26ZjA_NhBGQVaRm2aogSjXWKbwBpy4eKljAbKGAvau.5S_YymAublJE_BA.mRPqFx6Bt65T0U_preAVnMGCW05ilDVhQog3t65J2KRdYUPIHH01o.mWXTBAsouO0DMA9ErRvr9hHRfpG7U.TvVTNql05QIYHwCPoj5aol3urPsoCd.OOQ2RR6Gn.zLoXOzrjaCVeW64KfM85pxGYQI3o9cXFz6znKrSAhBEdlNDS2H_b3dciDQxRIrI7udoi.sXM8UkyeWLSxbljU.tzXzxghHejEuUqKPI6wNvYwoJmiV47mradIpK.q2AXgWx1dgiEWDig.n8zhLBzg2kPJFcqeY1GIGByjdFfGZZ.qarMu1IfmlTEwXSsCM2Kxlpw_CJYQ46N3bKqu85P9aOCyQ2uPgmnMQbfOI8Y9GfnQhWZkz4Ll8qtiY0F9wVAhzP4sJ.BQQIahIpOgOaWopEiDQMXxy6zVWGLhLchzgTjUA2hObhG_SkdO0VIxK6L5FaPwaJRZfQ9Y6m2tIZIhY56AP7zOkwbG1okpCNCQ5rFH6UexmIDqQq4F75vJMc.hUIdQNd7doV11SA_IgSbTe6NlAjXmakhk016VLpyoPknWfbOIr9WPMK7hejCBuONPk4B.mjxlkUgxeRlGlgem3dk5jdmnGNVP6dcNf68O.iY6Fz5lQ8rTJ2ozAt9wxhU3hg8rPY.PgYcN1w7.SReTln4yqnhi6KDRs.9aiHghFtW9N.S77OlJUmsCCBO.dO.4pRYHTyFI5hp01bfVj0DKK8RmyY8LriCb3ezbaPWfYnKjcG9eKc2NzhkfCw4MLfTI44bZmXboEtjmJgdLiGSMBSzLVZuSWexec6wTk0aQxOxtH.JIuyS38fHuFtNoDLR4CqRu292y6e6Bz98BIr8AvwK3qcD0GiRgJh12i_pO_QjfQ72LYhsCQjcelIYeJ3lcjQFYIs24LIUmzGNbyXwcFgdyVcnZW4sPpM2B6j2tWYxE3tauZVaA..RH7dBcar_MjSffciTRj7ppy8VfwiMNWsi295v9GapbgAkhu2sUTiHsgXUhMh5WTatwb8VmXUaEdLuWye8MGbCkdrroQLaP4lkxnJjecFFOHe.siW2BNcjZ0UKJWMq7kwLA5CSu_1Z2SeW2L3SL4o2sRmiWRVkTCJeuBfJmljIUf4U49lkO.y2GxUHDzAPjUB6woumMrPzwz8Z2bdxzmIU4aM8kx7z6DMT3dYdp7E522tqBt2TLReTzjITkiqpemkCmjARGFfS1SuRABooIJEGuxgL8heKwbkjt.97BWaAgUymDGvpjSuklf7xOBkfnO51Swlgn4ejquVuPtbrEGEp.SOiTolwha5E9TSSaFAKt.7Xhh7B2P7aYgjLsOVO5wu2q4itcIyb_07hk.6aD56z0tAzlvHQXCDIR.kWRqnSkW_lXsONJoUpQ0BUCmAOemTTWLwSTx0IuqgFlt09QLjO_DPCt1qy4gTPVkRuCo9pQWzTSNtttSVkNwji8OTI6iASns.fULbrXLADUZPmRlp2_jscLEXtuwoy7G8zam1YnH9Cz8H9moTnZI9lqJwDdcTQFKTfAM0vSFj7RatHOE.8G.6O7HWhRzPHhI1ElfG0C8fvHt5p80l3nBKz8lNDxvMLeEI0qYfGitKccwNz65vHbv47HRpzYmMN54K7D6RKWb8p9zJQQsSJrKYObWA\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9a9c8445fc5645f1\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/intelvault?__cf_chl_rt_tk=eKdrFzSchLWfKg_H7L28RtFhWgmEn5a_JXIjk1vOimU-1765031798-1.0.1.1-IAGHBLW1qXKqjFRFvK71n_q6aPP0O4nn.nwbm3VXvH8\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "xkeyscore": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "stealer_logs_26_06_2025": [
+          {
+            "login": "paypal@multimedialservices.it",
+            "login_domain": "multimedialservices.it",
+            "password": "matteo90",
+            "source_db": "stealer_logs_26_06_2025",
+            "url": "mail.maxfocus.com/login/index.jsp",
+            "url_domain": "maxfocus.com",
+            "url_full_domain": "mail.maxfocus.com",
+            "url_path": "/login/index.jsp",
+            "url_subdomain": "mail"
+          }
+        ],
+        "stealer_logs_27_06_2025": [
+          {
+            "login": "paypal@multimedialservices.it",
+            "login_domain": "multimedialservices.it",
+            "password": "xMatteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "www.paypal.com/it/cgi-bin/webscr",
+            "url_domain": "paypal.com",
+            "url_full_domain": "www.paypal.com",
+            "url_path": "/it/cgi-bin/webscr",
+            "url_subdomain": "www"
+          },
+          {
+            "login": "paypal@multimedialservices.it",
+            "login_domain": "multimedialservices.it",
+            "password": "matteo90",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "www.multimedialservices.it/",
+            "url_domain": "multimedialservices.it",
+            "url_full_domain": "www.multimedialservices.it",
+            "url_path": "/",
+            "url_subdomain": "www"
+          },
+          {
+            "login": "paypal@multimedialservices.it",
+            "login_domain": "multimedialservices.it",
+            "password": "matteo90",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "www.multimedialservices.it/roundcube/",
+            "url_domain": "multimedialservices.it",
+            "url_full_domain": "www.multimedialservices.it",
+            "url_path": "/roundcube/",
+            "url_subdomain": "www"
+          },
+          {
+            "login": "paypal@multimedialservices.it",
+            "login_domain": "multimedialservices.it",
+            "password": "Matteo90",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "my.hidemyass.com/",
+            "url_domain": "hidemyass.com",
+            "url_full_domain": "my.hidemyass.com",
+            "url_path": "/",
+            "url_subdomain": "my"
+          },
+          {
+            "login": "paypal@multimedialservices.it",
+            "login_domain": "multimedialservices.it",
+            "password": "matteo90",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "www.enjoyhosting.net/",
+            "url_domain": "enjoyhosting.net",
+            "url_full_domain": "www.enjoyhosting.net",
+            "url_path": "/",
+            "url_subdomain": "www"
+          },
+          {
+            "login": "paypal@multimedialservices.it",
+            "login_domain": "multimedialservices.it",
+            "password": "xMatteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "www.paypal.com/",
+            "url_domain": "paypal.com",
+            "url_full_domain": "www.paypal.com",
+            "url_path": "/",
+            "url_subdomain": "www"
+          },
+          {
+            "login": "paypal@multimedialservices.it",
+            "login_domain": "multimedialservices.it",
+            "password": "matteo90",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "mail.maxfocus.com/",
+            "url_domain": "maxfocus.com",
+            "url_full_domain": "mail.maxfocus.com",
+            "url_path": "/",
+            "url_subdomain": "mail"
+          },
+          {
+            "login": "paypal@multimedialservices.it",
+            "login_domain": "multimedialservices.it",
+            "password": "matteo90",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "mail.multimedialservices.it/",
+            "url_domain": "multimedialservices.it",
+            "url_full_domain": "mail.multimedialservices.it",
+            "url_path": "/",
+            "url_subdomain": "mail"
+          }
+        ],
+        "stealer_logs_30_06_2025": [
+          {
+            "login": "paypal@multimedialservices.it",
+            "login_domain": "multimedialservices.it",
+            "password": "matteo90",
+            "source_db": "stealer_logs_30_06_2025",
+            "url": "enjoyhosting.net/roundcube/",
+            "url_domain": "enjoyhosting.net",
+            "url_full_domain": "enjoyhosting.net",
+            "url_path": "/roundcube/"
+          },
+          {
+            "login": "paypal@multimedialservices.it",
+            "login_domain": "multimedialservices.it",
+            "password": "matteo90",
+            "source_db": "stealer_logs_30_06_2025",
+            "url": "mail.multimedialservices.it/roundcube/",
+            "url_domain": "multimedialservices.it",
+            "url_full_domain": "mail.multimedialservices.it",
+            "url_path": "/roundcube/",
+            "url_subdomain": "mail"
+          }
+        ]
+      },
+      "size": 11,
+      "took": 241
+    }
+  },
+  "oathnet_breaches": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "reincubate.com": [
+          {
+            "_domain": "multimedialservices.it",
+            "email": "paypal@multimedialservices.it",
+            "hash": "pbkdf2_sha256$12000$SrwCbrAQT5sk$IlEkPDXBNCc8cwp/qDeLGUWvGmSASlKnQn0217xFi/c=",
+            "id": "120525",
+            "name": "Matteo Andres Eduardo Pasquali",
+            "username": "paypal@multimedialservices.it"
+          }
+        ],
+        "stealer_logs": [
+          {
+            "LOG": "https://mail.maxfocus.com/login/index.jsp|paypal@multimedialservices.it|matteo90",
+            "_version_": 1845672656655876000,
+            "domain": [
+              "maxfocus.com",
+              "multimedialservices.it"
+            ],
+            "email": [
+              "paypal@multimedialservices.it"
+            ],
+            "id": "34017c105a0e24e2",
+            "path": [
+              "/login/index.jsp"
+            ],
+            "subdomain": [
+              "mail.maxfocus.com"
+            ]
+          },
+          {
+            "LOG": "http://www.multimedialservices.it/roundcube/|paypal@multimedialservices.it|matteo90",
+            "_version_": 1845647913712091100,
+            "domain": [
+              "multimedialservices.it"
+            ],
+            "email": [
+              "paypal@multimedialservices.it"
+            ],
+            "id": "5ad7010ea2e4d696",
+            "path": [
+              "/roundcube"
+            ],
+            "subdomain": [
+              "www.multimedialservices.it"
+            ]
+          },
+          {
+            "LOG": "https://my.hidemyass.com/|paypal@multimedialservices.it|Matteo90",
+            "_version_": 1845713266040373200,
+            "domain": [
+              "hidemyass.com",
+              "multimedialservices.it"
+            ],
+            "email": [
+              "paypal@multimedialservices.it"
+            ],
+            "id": "8e2dd89ef5593113",
+            "subdomain": [
+              "my.hidemyass.com"
+            ]
+          },
+          {
+            "LOG": "https://www.paypal.com/it/cgi-bin/webscr|paypal@multimedialservices.it|xMatteo90!",
+            "_version_": 1845674489667387400,
+            "domain": [
+              "paypal.com",
+              "multimedialservices.it"
+            ],
+            "email": [
+              "paypal@multimedialservices.it"
+            ],
+            "id": "9ca2dcb3a5d3528c",
+            "path": [
+              "/it/cgi-bin/webscr"
+            ],
+            "subdomain": [
+              "www.paypal.com"
+            ]
+          },
+          {
+            "LOG": "enjoyhosting.net/roundcube/:paypal@multimedialservices.it:matteo90",
+            "_version_": 1834878604458066000,
+            "domain": [
+              "enjoyhosting.net",
+              "multimedialservices.it"
+            ],
+            "id": "a71857698e166c37",
+            "path": [
+              "/roundcube"
+            ]
+          },
+          {
+            "LOG": "http://mail.multimedialservices.it/roundcube/|paypal@multimedialservices.it|matteo90",
+            "_version_": 1845633617341972500,
+            "domain": [
+              "multimedialservices.it"
+            ],
+            "email": [
+              "paypal@multimedialservices.it"
+            ],
+            "id": "c3082731dc19c0d3",
+            "path": [
+              "/roundcube"
+            ],
+            "subdomain": [
+              "mail.multimedialservices.it"
+            ]
+          },
+          {
+            "LOG": "http://www.enjoyhosting.net/roundcube/|paypal@multimedialservices.it|matteo90",
+            "_version_": 1845646993657954300,
+            "domain": [
+              "enjoyhosting.net",
+              "multimedialservices.it"
+            ],
+            "email": [
+              "paypal@multimedialservices.it"
+            ],
+            "id": "c6e7190e82435cee",
+            "path": [
+              "/roundcube"
+            ],
+            "subdomain": [
+              "www.enjoyhosting.net"
+            ]
+          }
+        ]
+      },
+      "size": 8,
+      "took": 2204
+    }
+  },
+  "breachbase": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279a9c84467cf345f1\u0027,cH: \u00279_6_sJjG2k72A6RZ3acgrjfLDRKnqSRRFOtozpnyocA-1765031798-1.2.1.1-lK3LBRSKm317RzSS0d_YVyu.vXlvwP0aJ3kCJbJrqn3t79miU67Xbsy3G.iudyHX\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/breachbase?__cf_chl_tk=aLP7wo2rtu5hYcmGcM8_xUAEfVJyuydoSPf2CUBnlMQ-1765031798-1.0.1.1-wqaYyuC47uEzyyxrbBK5lJwqWUQaR4Qpea8IFrJeCvM\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765031798\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/breachbase?__cf_chl_f_tk=aLP7wo2rtu5hYcmGcM8_xUAEfVJyuydoSPf2CUBnlMQ-1765031798-1.0.1.1-wqaYyuC47uEzyyxrbBK5lJwqWUQaR4Qpea8IFrJeCvM\\\u0022,md: \u0027StpP30oonk97iJkX8mWIQB65gYCjkEVykxm4CM14Gwc-1765031798-1.2.1.1-I7Toilpe0MABIa2b6yRhTvSZiQeAm9nxg.0qBpqPHC8UhVdu4v9ol1_SvhShhhktmwnku4.FZSFCTVWW9IELN2SZsbmDFkLGQc4kRPe3KQwJEsDp.QTl_chcxuGdYp7yu5HynRXJD8_1eK0j_KPa6.Of2BvPyBV0Dm7XkZloekYrUNVAPyzsOVA478c3JsbuDG3BaIFEEx_9DdCrw0.zYIAIQ4j5FihjNGF44qIbpzEbCN3JW9bbD1DEn.ONO2W1c1t1rJRv2qqY22OAv1JZgSSDH9uydsvyh72.JH2G1rnd1txNP1YoHKI1CGQ1bIjbABC.FgFVbTo1jiAWonPJ9lrLm6uOkwSTobRsOIhITtEyHI7gxftHvXPhzvHO8ARIVzWpu0hI3NXb1L86niKsMa.4zMu9vbnlUuVv5d3yPOBAS6TCGk8eZ99Y5WWi5j.bA9QPoHxCZn6Y4N1tfoGvkJl0Grk_LlcIebACk83z08G38o615lG1ETvullaD7en0_iurnpInxu1FbFhEci1jN36DOFJJTr7JR23E1arctBqCJKDS2DKz4gJz4nEKYNhgoGRv9CyOTUfae9HRPdokuAuxrV4nxsTyNr9aJJIiq.DtfkyiORWf8ksHgbbgckB9OfqKtNOSdBb6Kd54SiqFiwhptIdKBoKJ1N5DWY8Sq4H6CpWhZ2kbJH_Xdwa7P.mMCpTtXDB6LhvtXt96.TznyFWPQwXVclNPAZFgXoDjLBmEx.PWw2EglP0YV3Sa9OCWca9pe_1trLTI.aDJSZLj2IrGoaP9QBJqDdIpElBm0CQxoE0_GRVAXtkkJ9B5rEYnsQQQRfUTfLFSQT6TEyj8eA\u0027,mdrd: \u0027YKTm4Ek26bMJlbpu4KKTnZ1cfRxDjGS3OA5uR0ONnTs-1765031798-1.2.1.1-S.STSgxJmBZShLupXC0T_edAapd1W0qPDFkU7p_H5ggBRFoDVV8W2JSz5mFWtQruHetVGfCRilSNihae3XQOllaABKSo7_PJfIF1JZsYU8FdNEA6ECP4Y9n_aNQBDXFq479.MQ_ytYKXbnhRgFJ7db_9Q2_VtI25NMGCWJ4cEEduTU9NBxyz70g8WAMT_KjDwk9NGsSFtXC6jYj5r_NarH9Eq4kx1S3KA6JBm2zzKaP.9jUEZNKlscMlLabAPmX76vpwazMODGGXBCtIsmj_HtJMrbZ.BVJEjwH8q_iU3t0DnDdyqLHdarDhJ70JeqsN.bkbsLlC0XYptC1Ues8v_zT_4tqqP_FYeXw06VA.WiqUmdh1AGajNVYut4Ty1iuZkNe_pRbMeFqw26oLBVMBfNslWP4NZYfSYqX1Ikg66C7b0K1IOApbhOi0J4hD4.qC8ajR6.fDRht8vYCcl1GjtHB9A00Z9RWt5yZflG26OwX19FeTVT_UvcdY8VuQXEhYwrd8fIvNcujigqlZEQy4ggnHLRn0LnW164s50ymNn8.GHMdwdj1xihkih8DFiAjAR3CjbyiVq9BfEsaZweKnHqZaVsRXzc329AIknTF9tXzPe.t.3rho.kj6rBAqBjqi4yAmS2pgCjBLJaTXMjCFfPKFaPVgNYBWDq.W60Xu9quhHAJmTtv2KbEEI.068v2Md6vcN85RsLeFNpmYbzUfZaL1RIOGzsaPHAT8PZYbUAQCjxysVRf3Y8hzZCOEk7ezL0HBp.YZZjO5gj5VwEHWFFMhWCs1SzXJKsmlihO2.kkI4MQaZ7kNQI9qY7yMdUA2fKRvWXfZdUrR47XKxEQz3kgj1GV0sV0wOJf795Of5UYRqTwmKV5bdJNBDtSH_Fd2lDyjZiS.KDE14dhBeLOVjmUBsj5eGah_HwyazvdeEBcHRNNiwgC1ROb7QNVbcsgLTnZwGwOMAI9zizJxt2HqxZK8eelpGCmvQ.E0XFLoo0rxX9g1l3uJDw8MiI3olheW8knCwq05zzOYByZfLXYNmVYHPYWcQIQglFwSFyLfBQzpPCkb32lf1tIfh9FUGSj7DI7mX0YZYGAHSrQDtzQSy6tzuQLZEpaDRgt5WvjqUkzDm29vrmh35SjNaChxG6jvEzYgPpWI9YPfIuhc4dvarpBYwjuNUI7JH31Xd6l.G6kpOi8C2XuFRdnIfNgtK1qQYSZwuGubyXXEQEavyob0aHSYnm1Leq2.PaS0Is.YCSZSPnCJni97ZyusQAZkF4bc21eCSwTFvgG86mv7szWT.naZcwSBUybhXDqgCEmkZ96z0smTrBIyT7_WQjBM8FbRp0jK80b6ohLraK1s_17Cy.AyPnGuy7HERL1lq5WjJsJ6da9MObXDO52Wff4_24g.iyrVDf0EMqUAP5v55zdqlCHmqSsef3y4YV9cwXPfulTJbtK8FKdmOXgA.SLv5x_WFHhXfMrBzf6GBN4QDmhpZkmn6xITAKaxiMRr4e_YZdPiIUm76Ee5wrrlECfSmLX9iwuCjyVJW59KN2ebVWfWOClZCeMakvRX9.SIRsWEuYOuMZxVxX_FlbFXHx6TV_IM1w0QA.1XxFvyAZPwcMI7Um_wGnWSHd6HidnjlAgx6gJTFsb1u6Ygz57AXkZjZMWJTj1GXiJRt8Gj0PweaWoURyfVztOZnKogWPG3WsUWFkey78BSLKUymozwuVZc_tP46Ex06VxHEB9HwRnRtXTsqiilxLrbERgM67SXmQcDuAB8JeDAnR1gPBaTrGfzwwCAv6IwtSTKuRtFtaS_q9UXLyniBRRyNDPlsdY.CRVfAQFqZau4rtHQC6q2nim3a__VRhxE2May7Q9YKCsYfSA1wJFCXAs.8aIZ8XZhNzKvbEF9ZRO8oQX9DLoSyg1ZwurnnWdrhIXUm_L36nt8KswKaAA2ECL5G0tBg6Ry4sRL7EQ3vAHFKnOWAVrZlndvV2ShuNZWvFcR34djsQetzXA.zb_AdCKeXZoivr76TYxCVOnQLqjeRup4SvgsWShUOG1JkV2KdEPMaojL6hj4MCnKGgP_5qMyeO76jJTvSTAjAUcTrKLfcAmYXtxprO.I5KznXZHv.eEIKfzPDv6i9p8HEw\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9a9c84467cf345f1\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/breachbase?__cf_chl_rt_tk=aLP7wo2rtu5hYcmGcM8_xUAEfVJyuydoSPf2CUBnlMQ-1765031798-1.0.1.1-wqaYyuC47uEzyyxrbBK5lJwqWUQaR4Qpea8IFrJeCvM\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "seon1": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "ghosint.seon": {
+          "account_details": {},
+          "applied_rules": [],
+          "breach_details": {
+            "breaches": [
+              {
+                "date": "2017-05-11",
+                "domain": "reincubate.com",
+                "name": "Reincubate"
+              },
+              {
+                "date": "2025-02-15",
+                "domain": "",
+                "name": "ALIEN TXTBASE Stealer Logs"
+              },
+              {
+                "date": "2025-04-11",
+                "domain": "",
+                "name": "Synthient Stealer Log Threat Data"
+              },
+              {
+                "date": "2025-04-11",
+                "domain": "",
+                "name": "Synthient Credential Stuffing Threat Data"
+              }
+            ],
+            "first_breach": "2017-05-11",
+            "haveibeenpwned_listed": true,
+            "number_of_breaches": 4
+          },
+          "deliverable": false,
+          "domain_details": {
+            "accept_all": false,
+            "created": null,
+            "custom": true,
+            "disposable": false,
+            "dmarc_enforced": false,
+            "domain": "multimedialservices.it",
+            "expires": null,
+            "free": false,
+            "registered": false,
+            "registered_to": null,
+            "registrar_name": null,
+            "spf_strict": false,
+            "suspicious_tld": false,
+            "tld": ".it",
+            "updated": null,
+            "valid_mx": false,
+            "website_exists": false
+          },
+          "email": "paypal@multimedialservices.it",
+          "score": 0
+        }
+      },
+      "size": 0,
+      "took": 2024
+    }
+  },
+  "inf0sec_leaks": {
+    "success": true,
+    "data": {
+      "success": true,
+      "credit": "Lookup made by https://osintdog.com",
+      "service": "INF0SEC Leaks",
+      "results": {
+        "success": true,
+        "time_taken": "0.32s",
+        "count": 1,
+        "results": [
+          {
+            "id": 868,
+            "label": "REINCUBATE COM 218K FINANCE 112017",
+            "date": "112017",
+            "logs": [
+              {
+                "username": "paypal@multimedialservices.it",
+                "email": "paypal@multimedialservices.it",
+                "hash": "pbkdf2_sha256$12000$SrwCbrAQT5sk$IlEkPDXBNCc8cwp/qDeLGUWvGmSASlKnQn0217xFi/c=",
+                "name": "Matteo Andres Eduardo Pasquali",
+                "domain": "multimedialservices.it",
+                "id": "120525"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "results_count": 0,
+    "timestamp": "2025-12-06T14:36:39.179Z"
+  },
+  "crowsint": {
+    "success": true,
+    "data": {
+      "query": "paypal@multimedialservices.it",
+      "searchType": "email",
+      "ipAddress": "N/A",
+      "country": "N/A",
+      "city": "N/A",
+      "isp": "N/A",
+      "emails": [],
+      "passwords": [],
+      "sources": [],
+      "allIPs": [],
+      "totalBreaches": 0,
+      "ipCount": 0
+    },
+    "timestamp": "2025-12-06T14:36:38.892Z"
+  },
+  "inf0sec": {
+    "success": true,
+    "data": {
+      "success": true,
+      "credit": "Lookup made by https://osintdog.com",
+      "service": "INF0SEC HLR",
+      "results": {
+        "success": true,
+        "time_taken": "0.08s",
+        "result": {
+          "active": false,
+          "number": null,
+          "country": null,
+          "country_code": null,
+          "network_provider": null,
+          "type": null,
+          "description": "cannot perform HLR lookup for this destination",
+          "mobile_country_code": null,
+          "mobile_network_code": null,
+          "is_ported": null,
+          "is_roaming": null,
+          "is_mobile": null
+        }
+      }
+    },
+    "results_count": 0,
+    "timestamp": "2025-12-06T14:36:38.991Z"
+  },
+  "seon2": {
+    "success": true,
+    "rate_limited": false,
+    "data": {
+      "success": true,
+      "data": {
+        "success": true,
+        "error": {},
+        "data": {
+          "id": "0890b7c8-e0b7-42a5-9d36-e74faf670c16",
+          "email": "paypal@multimedialservices.it",
+          "risk_scores": {
+            "global_network_score": 16.16
+          },
+          "email_details": {
+            "deliverable": false,
+            "full_inbox": null,
+            "valid_format": true,
+            "minimum_age_months": 104,
+            "earliest_profile_date": "2017-05-11 00:00:00",
+            "email_randomness_score": 2.8
+          },
+          "email_domain_details": {
+            "accept_all": false,
+            "created": null,
+            "custom": true,
+            "disposable": false,
+            "dmarc_enforced": false,
+            "domain": "multimedialservices.it",
+            "expires": null,
+            "free": false,
+            "registered": null,
+            "registered_to": null,
+            "registrar_name": null,
+            "spf_strict": false,
+            "suspicious_tld": false,
+            "tld": ".it",
+            "updated": null,
+            "valid_mx": false,
+            "website_exists": false
+          },
+          "account_aggregates": {
+            "total_registration": 1,
+            "business": {
+              "total_registration": 1,
+              "technology": {
+                "registered": 1,
+                "checked": 32
+              },
+              "science_and_education": {
+                "registered": 0,
+                "checked": 6
+              },
+              "jobs_and_employment": {
+                "registered": 0,
+                "checked": 6
+              },
+              "money_transfer_remittance": {
+                "registered": 0,
+                "checked": 4
+              }
+            },
+            "personal": {
+              "total_registration": 0,
+              "email_service": {
+                "registered": 0,
+                "checked": 6
+              },
+              "technology": {
+                "registered": 0,
+                "checked": 8
+              },
+              "adult_sites": {
+                "registered": 0,
+                "checked": 7
+              },
+              "delivery": {
+                "registered": 0,
+                "checked": 6
+              },
+              "ecommerce": {
+                "registered": 0,
+                "checked": 18
+              },
+              "entertainment": {
+                "registered": 0,
+                "checked": 35
+              },
+              "health_and_fitness": {
+                "registered": 0,
+                "checked": 5
+              },
+              "social_media": {
+                "registered": 0,
+                "checked": 21
+              },
+              "travel": {
+                "registered": 0,
+                "checked": 7
+              },
+              "betting_and_gaming": {
+                "registered": 0,
+                "checked": 8
+              },
+              "dating": {
+                "registered": 0,
+                "checked": 5
+              },
+              "real_estate": {
+                "registered": 0,
+                "checked": 3
+              }
+            }
+          },
+          "seon_fraud_history": {
+            "fraudulent_decline_first_seen": null,
+            "fraudulent_decline_last_seen": null,
+            "fraudulent_decline_customer_hits": 0,
+            "fraudulent_decline_hits": 0,
+            "first_seen": null,
+            "last_seen": null,
+            "customer_hits": 0,
+            "hits": 0,
+            "flags": []
+          },
+          "breach_details": {
+            "breaches": [
+              {
+                "date": "2017-05-11",
+                "domain": "reincubate.com",
+                "name": "Reincubate"
+              },
+              {
+                "date": "2025-02-15",
+                "domain": "",
+                "name": "ALIEN TXTBASE Stealer Logs"
+              },
+              {
+                "date": "2025-04-11",
+                "domain": "",
+                "name": "Synthient Stealer Log Threat Data"
+              },
+              {
+                "date": "2025-04-11",
+                "domain": "",
+                "name": "Synthient Credential Stuffing Threat Data"
+              }
+            ],
+            "first_breach": "2017-05-11",
+            "haveibeenpwned_listed": true,
+            "number_of_breaches": 4
+          },
+          "associated_domain_registrations": {
+            "exists": false,
+            "number_of_domains": 0,
+            "domains": [],
+            "first_registration_date": null
+          }
+        }
+      },
+      "timestamp": "2025-12-06T14:36:43.762Z"
+    },
+    "error": null
+  }
+}

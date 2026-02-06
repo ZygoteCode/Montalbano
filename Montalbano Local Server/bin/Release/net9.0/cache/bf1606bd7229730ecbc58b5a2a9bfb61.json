@@ -1,0 +1,4024 @@
+{
+  "leakosint": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {},
+      "size": 0,
+      "took": 5483
+    }
+  },
+  "breachvip": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "ghosint.breachvip": []
+      },
+      "size": 0,
+      "took": 330
+    }
+  },
+  "xkeyscore_old": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022elasticsearch error: map[error:map[index:leaks index_uuid:_na_ reason:no such index [leaks] resource.id:leaks resource.type:index_or_alias root_cause:[map[index:leaks index_uuid:_na_ reason:no such index [leaks] resource.id:leaks resource.type:index_or_alias type:index_not_found_exception]] type:index_not_found_exception] status:404]. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "akula": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279a9c5511792499ed\u0027,cH: \u0027fqERsdG4ITvYKn7U3wLDsUrL4uvRGiyRs1l6TpVUj6U-1765029865-1.2.1.1-MM7W93w1cM32V._vmj99NseWCcRE2XZiE2i2mYHLH6gi95C7EO2_S1XissFHYFJJ\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/akula?__cf_chl_tk=PbfnVSYRVVCxNXFPPYgfD3dS5Zzbta2EoDTRljE69wg-1765029865-1.0.1.1-1.E2UTnrE5Dmk5F7w4fwSvzKMh7IOpNkuQ386louFao\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765029865\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/akula?__cf_chl_f_tk=PbfnVSYRVVCxNXFPPYgfD3dS5Zzbta2EoDTRljE69wg-1765029865-1.0.1.1-1.E2UTnrE5Dmk5F7w4fwSvzKMh7IOpNkuQ386louFao\\\u0022,md: \u00277scT9dZWk9gyvf8EJpfWxkVyXR0mHmkS.7SoMr_NWe0-1765029865-1.2.1.1-dN8rGQgGuJShsRRAFIN25hhADyiIyWmWC7lDjPw9rOcKPgeFMQ46LiekM.vRp6z7B_W3ywVssnyL27LrXmds98ZC4q5aPuANI7BhMRKN1HREV0b5sTyaa6G2GiiSlRxrbZFLX36fIeZYwc1xlkhCD_O4jSlakT7qBpm71QOxjnnPDCrFmU0PeGPu7oHgkF1WYgQcp9PDcbuLa132ji3nzqcd6O63DcpBf6b7NRkzyB5hU52ls.PglWJbElZMiR9WpImlISMTg9xEgUa2GpsW62Zr1Gw6sUuvS41p_.thqn1BFFF0K8GHpefnfRKoO7M9RAAMK5KsJb0QdQ_UVB2pTwiiAI4VwJOz5Y8648b38OEI9gi.wT8MSrlLLM35w7IfPn30CWGlW_rPGfqM4tNQXcgLAMQAy.6MXnhquYjgAE4yC0NJDPnRoEkckB4QJYSatld2t8UkNfx8mj3Hc8kx4AmC.MwPvm5I4tF_HT4RwuYrRp5QgEidctyLSC8XnEz2akjr7PLPW8bzjcpdL2GwBIpQxOF5CII0jP3n0rin5.kBQxMhES55IBcymnUlgOVoDut37gnZCGo7fMvTBmYWvt7VSOTmxdi_0b99EdBy56gr7W_b2kPFRDvpzG7Z3yObtmDBKX1uogeZmBBX32P3Ljzly.qQ5r48PJS.lPD1FGphL.cgXXPU10ntZM.JVUMROdU.HYL2bojjkmBdSvMyW5z.cJqqnqZyFveEjagCxEzuTTZrXszBUoPymwWKiGyU2yJnd2E5bB4OBtkhOHc6TK5rlcodToyeXWH68nNjN9VYky7GXBs_kmqYiUoNnomCe9D_F4HqG4aKoIJnl2cOiw\u0027,mdrd: \u0027KKx3eL8DvFVLcw6C4UCrzlBQG0cV3OEuKRYubm0QMGs-1765029865-1.2.1.1-vFLpTMcY0OkV8mGesTeB4BGwpOnGIEs6PJdv2wd4t_F9QaMmNCLHrmPOl4fcNrBkTdbomtkgo0qpAYDozmYQNLl7N7L3BKQPTCk8dfrHih8tHKv3ula3y0ECpuR4vF4V0x2vytQ9LEEMklbQpmapi4WHBYa7BktvaBPUPwune1gDPHYtRRE9zaDm4W1iN6wgFi4.SqsRbHVrXQKxdktrWJZy9fwcptyqkbNGbGRgaThCbJ03pjdp1mscu2fMSqrNoDmsWrb5iGBYXAI7xbp7q_dS8k6M.nKmQRGXzJ6yvSAGfbcRZCwt4447OzqnSK.MffG4jbG3iSDCPozlVJ6mXxvMtmqc5BHQlx56.kJ5zgjS1BuZcAX6xkVmJFcsvSMv965WKjEVfGdaRAjsNgqbiYv7Nx1IIAsgRuEKNRZ_E8RwojC2lTZlIq2pJeDzFLycuQrkLod4y1GaC1y7ADR64TUWqmpW.twt6Vtw.u_cVAfbR3Lx6bNCXWeDq1Q8__.HGIk37w_SitBkqgQN69p1N4y8Dqf2wXfABPEG3ZdSxH_Sfc25cqYbEyFEJW2rJ5Ehnu8LGw_n9.cd6s0ZANCfFfKYdh1_DAw7kF_36akJz.pXuyBlSdnS71UwXaL4tDca792Skr0ytSl_Luzq1RNqIgmBeIGclV1paFvJEpXC..YSRIFT7YS1cyCGzozFXH0Seh6LDedBKSD59tAaaBWgJipmJ9aql0hNJTHDT5VKgw_V2vHrGht5kfDAqpkwm6k.N_GlXBJfnSF4XGCREyVFaV2pd.SuV2X_8dGcUcbaAOsiGKlp1tbhCafy.uMeFRBQ75illflJvUnbntdXn7vHTjKGvSGljIf98pQ0CH_1kUxZRvrYzp94avyO8LeD4Lss0gaDV5bQrEQYIEI.emcENgvugMk2ifRgFsVaXe5P4ALJHyL6E.c5rkzeRDjgf0r9jfv5Q8N8bdMwK6gmSTOWkSsCTecHQjQRBTmU11eP29LoVzluSElG7iNBWURwwA_SkkXlZnUfzeadoKGcIfmLWaii8wf3xHjOg.zOTMdfVNTixDbqhv5kVrE.CUuHHlE4vhqu4fyPNywSVu.na.RTtxB.I_ZOJgQdECSEZnFA.RiP5M8WQ3BkTdfc7WsKhvOd2YzEwFT8OY6K5KmwsuE6hGFGWYZW3CyeJTeK5Gu1z3W0zkPfMlRIPT5B6p4bSSKZm_HOVYnfmtv5l69bH_zTgA92toFvX537iFIDgY5RK0z.DI7j8thQdyowSrihLzS4AasXxqqcexGEh9PX3PoYu9u3ufKykSCkV.kKHZyh5JCpIdsXXAYGOziLld0TaolnFNwFtNi_vGpMZ4vbAsgsVMJucpSM2269qF5GyGlZV0onUfsZwIaWYJfzZSGAckpWvp1peAgSeIZBLjAvNyJCbNy7kMTShRNu77Y0boVBBorlxlMH_WjrNGR7zbHFeVzI8FWT7ShbY2ZDsMiL9QgvCWxaFmYI.dp4EB6O30vtew6F6SBLuhH7NxuGL3rtr5CnoLt.u1xmu5OlKiMZ9wZl9HiIh3iIjmrn.sVEnl456k97dx.cqQiAGfkjvv9DjjmMRowF4M9.SfUsgGerJl_kRqa43u2DruXcNlN6qCC08PpTt4nTP7zGnxLPXfqPBg7jdvUiqvUmHYiFHPL_lNu6rYJECtEsqz_eX55w3enaaT5JXKOriYYSPh0ht9AHSARJ_04AUD1JlwZy1Q30hDEZmaJ2c068z2b85UD_fewr0PqB1rT8VappYIPrrgJqVPip_5nCPAmWu6rB0dX_IwDP0D5MiHGNy_p9fY1uQJ7_7HrCu6iFjciD538l8Pj8m4g7DeNOcyaCrDqARKo3zqGp2s55IB_F7UgdqCXKH9BtSW_vVOfMJ141EkzyVMLuw2N0qkPhTNofck0j_47EsnqRO2ji.H05tPpsTICUwgt7zquFO9XH7JJM677Xqy5IcEv8d5wspM7jSNE0FECKNe8UAnryf3GFo8HIruCp2ztiSGX1VSVjo6se5u8qahv52o2aVWGnMfE4EhcElGWoS9qpDJaycLe67OMILwLKF614fTvdqcHQkq05yXc6ZpBOSKhcNfMnw6VcMinqDGbY.Lyv9Rp7Feh5rv0ogDMJrvSVYL4\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9a9c5511792499ed\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/akula?__cf_chl_rt_tk=PbfnVSYRVVCxNXFPPYgfD3dS5Zzbta2EoDTRljE69wg-1765029865-1.0.1.1-1.E2UTnrE5Dmk5F7w4fwSvzKMh7IOpNkuQ386louFao\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "leakcheck": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "Apollo": [
+          {
+            "available_fields": [
+              "country",
+              "name",
+              "phone",
+              "email"
+            ],
+            "breach_date": "2018-07",
+            "compilation": 0,
+            "email": "info@servicesnetwork.it",
+            "passwordless": 1,
+            "source_db": "Apollo",
+            "unverified": 0
+          }
+        ],
+        "Stealer Logs": [
+          {
+            "available_fields": [
+              "password",
+              "origin",
+              "email"
+            ],
+            "compilation": 1,
+            "email": "info@servicesnetwork.it",
+            "password": "Y4Yiv@yCn7TT8U$",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0
+          },
+          {
+            "available_fields": [
+              "password",
+              "origin",
+              "email"
+            ],
+            "compilation": 1,
+            "email": "info@servicesnetwork.it",
+            "password": "Matteo1990!",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0
+          },
+          {
+            "available_fields": [
+              "password",
+              "origin",
+              "email"
+            ],
+            "compilation": 1,
+            "email": "info@servicesnetwork.it",
+            "password": "dhtghiry4e",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0
+          },
+          {
+            "available_fields": [
+              "password",
+              "origin",
+              "email"
+            ],
+            "compilation": 1,
+            "email": "info@servicesnetwork.it",
+            "password": "Matteo90!",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0
+          },
+          {
+            "available_fields": [
+              "password",
+              "origin",
+              "email"
+            ],
+            "compilation": 1,
+            "email": "info@servicesnetwork.it",
+            "password": "qPH#r2?G9E",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0
+          },
+          {
+            "available_fields": [
+              "password",
+              "origin",
+              "email"
+            ],
+            "compilation": 1,
+            "email": "info@servicesnetwork.it",
+            "password": "matteo90",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0
+          },
+          {
+            "available_fields": [
+              "password",
+              "origin",
+              "email"
+            ],
+            "compilation": 1,
+            "email": "info@servicesnetwork.it",
+            "password": "Matteo90",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0
+          },
+          {
+            "available_fields": [
+              "password",
+              "origin",
+              "email"
+            ],
+            "compilation": 1,
+            "email": "info@servicesnetwork.it",
+            "password": "4b2kwzkbir",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0
+          },
+          {
+            "available_fields": [
+              "password",
+              "origin",
+              "email"
+            ],
+            "compilation": 1,
+            "email": "info@servicesnetwork.it",
+            "password": "xMatteo90!",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0
+          },
+          {
+            "available_fields": [
+              "password",
+              "origin",
+              "email"
+            ],
+            "compilation": 1,
+            "email": "info@servicesnetwork.it",
+            "password": "x1sesso1x",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0
+          },
+          {
+            "available_fields": [
+              "password",
+              "origin",
+              "email"
+            ],
+            "compilation": 1,
+            "email": "info@servicesnetwork.it",
+            "password": "xMatteo19990!",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0
+          },
+          {
+            "available_fields": [
+              "password",
+              "origin",
+              "email"
+            ],
+            "compilation": 1,
+            "email": "info@servicesnetwork.it",
+            "password": "dOcdmA27Z",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0
+          },
+          {
+            "available_fields": [
+              "password",
+              "origin",
+              "email"
+            ],
+            "compilation": 1,
+            "email": "info@servicesnetwork.it",
+            "password": "T3btO50v",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0
+          },
+          {
+            "available_fields": [
+              "password",
+              "origin",
+              "email"
+            ],
+            "compilation": 1,
+            "email": "info@servicesnetwork.it",
+            "password": "U8vb*B4nAJ#Hz.P",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0
+          },
+          {
+            "available_fields": [
+              "password",
+              "origin",
+              "email"
+            ],
+            "compilation": 1,
+            "email": "info@servicesnetwork.it",
+            "password": "Pzz2pSgM",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0
+          }
+        ]
+      },
+      "size": 16,
+      "took": 10928
+    }
+  },
+  "hackcheck": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "apollo.io": [
+          {
+            "email": "info@servicesnetwork.it",
+            "full_name": "Matteo Pasquali",
+            "id": "-hH4ngAgpKU6enDfddSd",
+            "other_fields": {
+              "job_start_date": "2008-05-01",
+              "modality": "contacts",
+              "person_detailed_function": "owner",
+              "person_email_status_cd": "Verified",
+              "person_linkedin_url": "http://www.linkedin.com/in/matteo-andres-eduard-pasquali-1957644b",
+              "person_location_country": "Italy",
+              "person_seniority": "owner",
+              "person_title": "Owner",
+              "person_title_normalized": "owner",
+              "primary_title_normalized_for_faceting": "Owner",
+              "prospected_by_team_ids": "[\u0027586165475dd1ba9eb2b9bfc8\u0027]",
+              "sanitized_organization_name_unanalyzed": "services network of andres eduardo matteo pasquali"
+            },
+            "phone_number": "393277803845",
+            "source": {
+              "date": "2018-07",
+              "name": "apollo.io"
+            }
+          }
+        ]
+      },
+      "size": 1,
+      "took": 1640
+    }
+  },
+  "oathnet_stealerlogs": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "apollo.io": [
+          {
+            "_version_": 1845440360777515000,
+            "country": [
+              "Italy"
+            ],
+            "email": "info@servicesnetwork.it",
+            "first_name": [
+              "matteo"
+            ],
+            "full_name": [
+              "Matteo Pasquali"
+            ],
+            "id": "bcf5c887ad7f24d71dbe3381478267bb",
+            "last_name": [
+              "pasquali"
+            ],
+            "linkedin": "http://www.linkedin.com/in/matteo-andres-eduard-pasquali-1957644b",
+            "phone_number": "\u002B393277803845",
+            "title": "Owner"
+          }
+        ],
+        "stealer_logs": [
+          {
+            "LOG": "https://leupay.eu/en/login|info@servicesnetwork.it|Matteo90!",
+            "_version_": 1845675663123546000,
+            "domain": [
+              "leupay.eu",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "0a8533b08fb07206",
+            "path": [
+              "/en/login"
+            ]
+          },
+          {
+            "LOG": "https://imsuccesscenter.com/customercare/index.php|info@servicesnetwork.it|4b2kwzkbir",
+            "_version_": 1845670275816882200,
+            "domain": [
+              "imsuccesscenter.com",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "0d2a6d84dac44657",
+            "path": [
+              "/customercare/index.php"
+            ]
+          },
+          {
+            "LOG": "https://admin.websites-madesimple.co.uk/login.php|info@servicesnetwork.it|Matteo1990!",
+            "_version_": 1845642298579222500,
+            "domain": [
+              "websites-madesimple.co.uk",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "207ffc316f88e7ee",
+            "path": [
+              "/login.php"
+            ],
+            "subdomain": [
+              "admin.websites-madesimple.co.uk"
+            ]
+          },
+          {
+            "LOG": "idmsa.apple.com/IDMSWebAuth/login:info@servicesnetwork.it:Matteo90!",
+            "_version_": 1845702282718478300,
+            "domain": [
+              "apple.com",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "43006ec3e1e7cddf",
+            "path": [
+              "/idmswebauth/login"
+            ],
+            "subdomain": [
+              "idmsa.apple.com"
+            ]
+          },
+          {
+            "LOG": "https://www.companiesmadesimple.com/support/|info@servicesnetwork.it|Matteo1990!",
+            "_version_": 1845649327665447000,
+            "domain": [
+              "servicesnetwork.it",
+              "companiesmadesimple.com"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "507c1fbfaba7c1d5",
+            "path": [
+              "/support"
+            ],
+            "subdomain": [
+              "www.companiesmadesimple.com"
+            ]
+          },
+          {
+            "LOG": "https://support.hostpc.com/clientarea.php|info@servicesnetwork.it|x1sesso1x",
+            "_version_": 1845675690531225600,
+            "domain": [
+              "hostpc.com",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "55404db82c02464c",
+            "path": [
+              "/clientarea.php"
+            ],
+            "subdomain": [
+              "support.hostpc.com"
+            ]
+          },
+          {
+            "LOG": "https://app.vidello.com/|info@servicesnetwork.it|qPH#r2?G9E",
+            "_version_": 1845646492156559400,
+            "domain": [
+              "vidello.com",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "5c798d2269d3a132",
+            "subdomain": [
+              "app.vidello.com"
+            ]
+          },
+          {
+            "LOG": "https://hetrixtools.com/register/|info@servicesnetwork.it|Matteo90!",
+            "_version_": 1845664213620490200,
+            "domain": [
+              "hetrixtools.com",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "60f6f17292de2f3f",
+            "path": [
+              "/register"
+            ]
+          },
+          {
+            "LOG": "https://access.ripe.net/registration|info@servicesnetwork.it|Y4Yiv@yCn7TT8U$",
+            "_version_": 1845640502547841000,
+            "domain": [
+              "ripe.net",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "65f29e5ae06937ba",
+            "path": [
+              "/registration"
+            ],
+            "subdomain": [
+              "access.ripe.net"
+            ]
+          },
+          {
+            "LOG": "https://getpopunder.com/account.html|info@servicesnetwork.it|Matteo90!",
+            "_version_": 1845642368009633800,
+            "domain": [
+              "getpopunder.com",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "7b2578c2e05da8f0",
+            "path": [
+              "/account.html"
+            ]
+          },
+          {
+            "LOG": "https://support.vidello.com/login|info@servicesnetwork.it|qPH#r2?G9E",
+            "_version_": 1845654864040820700,
+            "domain": [
+              "vidello.com",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "7df0c08d7df2d7c3",
+            "path": [
+              "/login"
+            ],
+            "subdomain": [
+              "support.vidello.com"
+            ]
+          },
+          {
+            "LOG": "wpprofitbuilder.com/members/login/:info@servicesnetwork.it:Matteo90!",
+            "_version_": 1845719980351422500,
+            "domain": [
+              "wpprofitbuilder.com",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "7e99ba1d3b11779c",
+            "path": [
+              "/members/login"
+            ]
+          },
+          {
+            "LOG": "https://leopay.eu/it|info@servicesnetwork.it|Matteo90!",
+            "_version_": 1845654304987283500,
+            "domain": [
+              "leopay.eu",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "84a35ae459c44d3e",
+            "path": [
+              "/it"
+            ]
+          },
+          {
+            "LOG": "https://inmotionmembers.com/membership-access3747441|info@servicesnetwork.it|Matteo90!",
+            "_version_": 1845635821940506600,
+            "domain": [
+              "inmotionmembers.com",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "94a99d1296e08fd0",
+            "path": [
+              "/membership-access3747441"
+            ]
+          },
+          {
+            "LOG": "http://app.videoscript.io/|info@servicesnetwork.it|Matteo90!",
+            "_version_": 1845647010347090000,
+            "domain": [
+              "videoscript.io",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "9a4a84c9191b2fcd",
+            "subdomain": [
+              "app.videoscript.io"
+            ]
+          },
+          {
+            "LOG": "https://app.audiostorm.co/|info@servicesnetwork.it|dhtghiry4e",
+            "_version_": 1845678578589499400,
+            "domain": [
+              "audiostorm.co",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "9d21e3da277915fe",
+            "subdomain": [
+              "app.audiostorm.co"
+            ]
+          },
+          {
+            "LOG": "getpopunder.com/account.html:info@servicesnetwork.it:Matteo90!",
+            "_version_": 1845668168956117000,
+            "domain": [
+              "getpopunder.com",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "a09272fd4eaeedca",
+            "path": [
+              "/account.html"
+            ]
+          },
+          {
+            "LOG": "https://www.mypos.eu/it/login|info@servicesnetwork.it|xMatteo19990!",
+            "_version_": 1845701448104411100,
+            "domain": [
+              "servicesnetwork.it",
+              "mypos.eu"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "a141331013449007",
+            "path": [
+              "/it/login"
+            ],
+            "subdomain": [
+              "www.mypos.eu"
+            ]
+          },
+          {
+            "LOG": "imsuccesscenter.com/customercare/index.php:info@servicesnetwork.it:4b2kwzkbir",
+            "_version_": 1845707667615514600,
+            "domain": [
+              "servicesnetwork.it",
+              "imsuccesscenter.com"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "a4d4fae931d963d7",
+            "path": [
+              "/customercare/index.php"
+            ]
+          },
+          {
+            "LOG": "http://servicesnetwork.it/roundcube/|info@servicesnetwork.it|matteo90",
+            "_version_": 1845669831991361500,
+            "domain": [
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "baf8a8ed7ba6c283",
+            "path": [
+              "/roundcube"
+            ]
+          },
+          {
+            "LOG": "https://idmsa.apple.com/IDMSWebAuth/login|info@servicesnetwork.it|Matteo90!",
+            "_version_": 1845656041390342100,
+            "domain": [
+              "apple.com",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "be031dd4c369698f",
+            "path": [
+              "/idmswebauth/login"
+            ],
+            "subdomain": [
+              "idmsa.apple.com"
+            ]
+          },
+          {
+            "LOG": "https://login.websites-madesimple.co.uk/login/index/index/embed/overlay/mode/account|info@servicesnetwork.it|Matteo1990!",
+            "_version_": 1845675571707641900,
+            "domain": [
+              "websites-madesimple.co.uk",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "c4f8b2062ab1c9a1",
+            "path": [
+              "/login/index/index/embed/overlay/mode/account"
+            ],
+            "subdomain": [
+              "login.websites-madesimple.co.uk"
+            ]
+          },
+          {
+            "LOG": "https://login.one.com/cp/|info@servicesnetwork.it|Matteo90!",
+            "_version_": 1845645155936239600,
+            "domain": [
+              "one.com",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "c591de0a2b315682",
+            "path": [
+              "/cp"
+            ],
+            "subdomain": [
+              "login.one.com"
+            ]
+          },
+          {
+            "LOG": "https://partners.ovh.com/signup|info@servicesnetwork.it|xMatteo90!",
+            "_version_": 1845624708097114000,
+            "domain": [
+              "ovh.com",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "ca6e2cfddc8fec39",
+            "path": [
+              "/signup"
+            ],
+            "subdomain": [
+              "partners.ovh.com"
+            ]
+          },
+          {
+            "LOG": "hetrixtools.com/register/:info@servicesnetwork.it:Matteo90!",
+            "_version_": 1845668189246062600,
+            "domain": [
+              "hetrixtools.com",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "d4608621891c24c9",
+            "path": [
+              "/register"
+            ]
+          },
+          {
+            "LOG": "https://wpprofitbuilder.com/members/login/|info@servicesnetwork.it|Matteo90!",
+            "_version_": 1845673956027138000,
+            "domain": [
+              "wpprofitbuilder.com",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "dca52b5b6c71b8e4",
+            "path": [
+              "/members/login"
+            ]
+          },
+          {
+            "LOG": "http://mail.servicesnetwork.it/roundcube/|info@servicesnetwork.it|matteo90",
+            "_version_": 1845713476589191200,
+            "domain": [
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "ed186ff758fc9cae",
+            "path": [
+              "/roundcube"
+            ],
+            "subdomain": [
+              "mail.servicesnetwork.it"
+            ]
+          },
+          {
+            "LOG": "http://enjoyhosting.net/roundcube/|info@servicesnetwork.it|matteo90",
+            "_version_": 1845701019706589200,
+            "domain": [
+              "enjoyhosting.net",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "f5233607386e706c",
+            "path": [
+              "/roundcube"
+            ]
+          }
+        ]
+      },
+      "size": 29,
+      "took": 2395
+    }
+  },
+  "osintsnow": {
+    "success": true,
+    "data": {
+      "query": {
+        "value": "info@servicesnetwork.it",
+        "timestamp": "2025-12-06T14:04:36.151Z"
+      },
+      "services": {
+        "osintdog": {
+          "success": false,
+          "rate_limited": false,
+          "data": null,
+          "error": "Service temporarily unavailable due to Cloudflare protection. Please try again later."
+        },
+        "osintcat": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": false,
+            "error": "{\u0022details\u0022:\u0022403 Client Error: Forbidden for url: https://api.minervaosint.com/search/email_osint\u0022,\u0022error\u0022:\u0022API Error\u0022,\u0022response\u0022:\u0022{\\\u0022error\\\u0022:\\\u0022USER_BANNED\\\u0022,\\\u0022message\\\u0022:\\\u0022This user has been banned due to suspicious query patterns that violate Minerva\u0027s Terms of Service or the purpose of your search was deemed unacceptable.\\\u0022}\u0022,\u0022status_code\u0022:403}\n",
+            "data": {},
+            "timestamp": "2025-12-06T14:04:26.757Z"
+          },
+          "error": null
+        },
+        "snusbase": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": true,
+            "data": {
+              "took": 124,
+              "size": 1,
+              "results": {
+                "0823_APOLLO_IO_129M_MARKETING_2018": [
+                  {
+                    "email": "info@servicesnetwork.it",
+                    "name": "Matteo Pasquali",
+                    "_domain": "servicesnetwork.it",
+                    "phone": "\u002B393277803845",
+                    "country": "Italy",
+                    "company": "Services Network of Andres Eduardo Matteo Pasquali",
+                    "url": "http://www.linkedin.com/in/matteo-andres-eduard-pasquali-1957644b",
+                    "job": "Owner"
+                  }
+                ]
+              }
+            },
+            "timestamp": "2025-12-06T14:04:25.338Z"
+          },
+          "error": null
+        },
+        "seon": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": true,
+            "data": {
+              "success": true,
+              "error": {},
+              "data": {
+                "id": "c43bf914-16b4-4ea6-85ed-92c8bdffe096",
+                "email": "info@servicesnetwork.it",
+                "risk_scores": {
+                  "global_network_score": 13.41
+                },
+                "email_details": {
+                  "deliverable": true,
+                  "full_inbox": false,
+                  "valid_format": true,
+                  "minimum_age_months": 212,
+                  "earliest_profile_date": "2008-06-28 00:00:00",
+                  "email_randomness_score": 2.79
+                },
+                "email_domain_details": {
+                  "accept_all": null,
+                  "created": null,
+                  "custom": true,
+                  "disposable": false,
+                  "dmarc_enforced": true,
+                  "domain": "servicesnetwork.it",
+                  "expires": null,
+                  "free": false,
+                  "registered": null,
+                  "registered_to": null,
+                  "registrar_name": null,
+                  "spf_strict": true,
+                  "suspicious_tld": false,
+                  "tld": ".it",
+                  "updated": null,
+                  "valid_mx": true,
+                  "website_exists": true
+                },
+                "account_aggregates": {
+                  "total_registration": 2,
+                  "business": {
+                    "total_registration": 0,
+                    "technology": {
+                      "registered": 0,
+                      "checked": 32
+                    },
+                    "science_and_education": {
+                      "registered": 0,
+                      "checked": 8
+                    },
+                    "jobs_and_employment": {
+                      "registered": 0,
+                      "checked": 6
+                    },
+                    "money_transfer_remittance": {
+                      "registered": 0,
+                      "checked": 4
+                    }
+                  },
+                  "personal": {
+                    "total_registration": 2,
+                    "email_service": {
+                      "registered": 2,
+                      "checked": 6
+                    },
+                    "technology": {
+                      "registered": 0,
+                      "checked": 8
+                    },
+                    "adult_sites": {
+                      "registered": 0,
+                      "checked": 8
+                    },
+                    "delivery": {
+                      "registered": 0,
+                      "checked": 6
+                    },
+                    "ecommerce": {
+                      "registered": 0,
+                      "checked": 18
+                    },
+                    "entertainment": {
+                      "registered": 0,
+                      "checked": 35
+                    },
+                    "health_and_fitness": {
+                      "registered": 0,
+                      "checked": 5
+                    },
+                    "social_media": {
+                      "registered": 0,
+                      "checked": 21
+                    },
+                    "travel": {
+                      "registered": 0,
+                      "checked": 7
+                    },
+                    "betting_and_gaming": {
+                      "registered": 0,
+                      "checked": 10
+                    },
+                    "dating": {
+                      "registered": 0,
+                      "checked": 6
+                    },
+                    "real_estate": {
+                      "registered": 0,
+                      "checked": 3
+                    }
+                  }
+                },
+                "seon_fraud_history": {
+                  "fraudulent_decline_first_seen": null,
+                  "fraudulent_decline_last_seen": null,
+                  "fraudulent_decline_customer_hits": 0,
+                  "fraudulent_decline_hits": 0,
+                  "first_seen": null,
+                  "last_seen": null,
+                  "customer_hits": 0,
+                  "hits": 0,
+                  "flags": []
+                },
+                "breach_details": {
+                  "breaches": [
+                    {
+                      "date": "2018-07-23",
+                      "domain": "apollo.io",
+                      "name": "Apollo"
+                    },
+                    {
+                      "date": "2020-03-04",
+                      "domain": "",
+                      "name": "Lead Hunter"
+                    },
+                    {
+                      "date": "2025-02-15",
+                      "domain": "",
+                      "name": "ALIEN TXTBASE Stealer Logs"
+                    },
+                    {
+                      "date": "2025-04-11",
+                      "domain": "",
+                      "name": "Synthient Stealer Log Threat Data"
+                    },
+                    {
+                      "date": "2025-04-11",
+                      "domain": "",
+                      "name": "Synthient Credential Stuffing Threat Data"
+                    },
+                    {
+                      "date": null,
+                      "domain": null,
+                      "name": "142.44.253.104"
+                    },
+                    {
+                      "date": null,
+                      "domain": null,
+                      "name": "142.44.253.104"
+                    },
+                    {
+                      "date": null,
+                      "domain": null,
+                      "name": "142.44.253.104"
+                    }
+                  ],
+                  "first_breach": "2018-07-23",
+                  "haveibeenpwned_listed": true,
+                  "number_of_breaches": 8
+                },
+                "associated_domain_registrations": {
+                  "exists": true,
+                  "number_of_domains": 3,
+                  "domains": [
+                    {
+                      "domain_name": "enjoyhosting.net",
+                      "create_date": "2008-06-28 00:00:00",
+                      "update_date": "2016-06-29 00:00:00",
+                      "expiry_date": "2017-06-28 00:00:00",
+                      "registrar_name": "PDR Ltd. d/b/a PublicDomainRegistry.com",
+                      "full_name": "Matteo Andres Eduardo Pasquali",
+                      "company_name": "Services Network di Matteo Andres Eduardo Pasquali",
+                      "mailing_address": "Corso milano 53",
+                      "city_name": "Vigevano",
+                      "state_name": "Pavia",
+                      "zip_code": "27029",
+                      "country_code": "IT",
+                      "phone_number": "\u002B393277803845"
+                    },
+                    {
+                      "domain_name": "enjoyhosting.net",
+                      "create_date": "2008-06-28 00:00:00",
+                      "update_date": "2017-06-29 00:00:00",
+                      "expiry_date": "2018-06-28 00:00:00",
+                      "registrar_name": "PDR Ltd. d/b/a PublicDomainRegistry.com",
+                      "full_name": "Matteo Andres Eduardo Pasquali",
+                      "company_name": "Services Network di Matteo Andres Eduardo Pasquali",
+                      "mailing_address": "Corso milano 53",
+                      "city_name": "Vigevano",
+                      "state_name": "Pavia",
+                      "zip_code": "27029",
+                      "country_code": "IT",
+                      "phone_number": "\u002B393277803845"
+                    },
+                    {
+                      "domain_name": "antihope.pro",
+                      "create_date": "2020-01-19 00:00:00",
+                      "update_date": "2020-01-19 00:00:00",
+                      "expiry_date": "2021-01-19 00:00:00",
+                      "registrar_name": "OVH sas",
+                      "full_name": "Matteo Andres Eduardo Pasquali",
+                      "company_name": "Services Network di Matteo Andres Eduardo Pasquali",
+                      "mailing_address": "Corso milano 53",
+                      "city_name": "Vigevano",
+                      "state_name": "Pavia",
+                      "zip_code": "27029",
+                      "country_code": "IT",
+                      "phone_number": "\u002B393277803845"
+                    }
+                  ],
+                  "first_registration_date": "2008-06-28 00:00:00"
+                }
+              }
+            },
+            "timestamp": "2025-12-06T14:04:30.045Z"
+          },
+          "error": null
+        },
+        "keyscore": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": true,
+            "data": {
+              "Apollo": [
+                {
+                  "available_fields": [
+                    "country",
+                    "name",
+                    "phone",
+                    "email"
+                  ],
+                  "breach_date": "2018-07",
+                  "compilation": 0,
+                  "email": "info@servicesnetwork.it",
+                  "passwordless": 1,
+                  "source_db": "Apollo",
+                  "unverified": 0
+                }
+              ],
+              "Stealer Logs": [
+                {
+                  "available_fields": [
+                    "password",
+                    "origin",
+                    "email"
+                  ],
+                  "compilation": 1,
+                  "email": "info@servicesnetwork.it",
+                  "password": "Y4Yiv@yCn7TT8U$",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0
+                },
+                {
+                  "available_fields": [
+                    "password",
+                    "origin",
+                    "email"
+                  ],
+                  "compilation": 1,
+                  "email": "info@servicesnetwork.it",
+                  "password": "Matteo1990!",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0
+                },
+                {
+                  "available_fields": [
+                    "password",
+                    "origin",
+                    "email"
+                  ],
+                  "compilation": 1,
+                  "email": "info@servicesnetwork.it",
+                  "password": "dhtghiry4e",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0
+                },
+                {
+                  "available_fields": [
+                    "password",
+                    "origin",
+                    "email"
+                  ],
+                  "compilation": 1,
+                  "email": "info@servicesnetwork.it",
+                  "password": "Matteo90!",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0
+                },
+                {
+                  "available_fields": [
+                    "password",
+                    "origin",
+                    "email"
+                  ],
+                  "compilation": 1,
+                  "email": "info@servicesnetwork.it",
+                  "password": "qPH#r2?G9E",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0
+                },
+                {
+                  "available_fields": [
+                    "password",
+                    "origin",
+                    "email"
+                  ],
+                  "compilation": 1,
+                  "email": "info@servicesnetwork.it",
+                  "password": "matteo90",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0
+                },
+                {
+                  "available_fields": [
+                    "password",
+                    "origin",
+                    "email"
+                  ],
+                  "compilation": 1,
+                  "email": "info@servicesnetwork.it",
+                  "password": "Matteo90",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0
+                },
+                {
+                  "available_fields": [
+                    "password",
+                    "origin",
+                    "email"
+                  ],
+                  "compilation": 1,
+                  "email": "info@servicesnetwork.it",
+                  "password": "4b2kwzkbir",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0
+                },
+                {
+                  "available_fields": [
+                    "password",
+                    "origin",
+                    "email"
+                  ],
+                  "compilation": 1,
+                  "email": "info@servicesnetwork.it",
+                  "password": "xMatteo90!",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0
+                },
+                {
+                  "available_fields": [
+                    "password",
+                    "origin",
+                    "email"
+                  ],
+                  "compilation": 1,
+                  "email": "info@servicesnetwork.it",
+                  "password": "x1sesso1x",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0
+                },
+                {
+                  "available_fields": [
+                    "password",
+                    "origin",
+                    "email"
+                  ],
+                  "compilation": 1,
+                  "email": "info@servicesnetwork.it",
+                  "password": "xMatteo19990!",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0
+                },
+                {
+                  "available_fields": [
+                    "password",
+                    "origin",
+                    "email"
+                  ],
+                  "compilation": 1,
+                  "email": "info@servicesnetwork.it",
+                  "password": "dOcdmA27Z",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0
+                },
+                {
+                  "available_fields": [
+                    "password",
+                    "origin",
+                    "email"
+                  ],
+                  "compilation": 1,
+                  "email": "info@servicesnetwork.it",
+                  "password": "T3btO50v",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0
+                },
+                {
+                  "available_fields": [
+                    "password",
+                    "origin",
+                    "email"
+                  ],
+                  "compilation": 1,
+                  "email": "info@servicesnetwork.it",
+                  "password": "U8vb*B4nAJ#Hz.P",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0
+                },
+                {
+                  "available_fields": [
+                    "password",
+                    "origin",
+                    "email"
+                  ],
+                  "compilation": 1,
+                  "email": "info@servicesnetwork.it",
+                  "password": "Pzz2pSgM",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0
+                }
+              ],
+              "apollo.io": [
+                {
+                  "email": "info@servicesnetwork.it",
+                  "full_name": "Matteo Pasquali",
+                  "id": "-hH4ngAgpKU6enDfddSd",
+                  "other_fields": {
+                    "job_start_date": "2008-05-01",
+                    "modality": "contacts",
+                    "person_detailed_function": "owner",
+                    "person_email_status_cd": "Verified",
+                    "person_linkedin_url": "http://www.linkedin.com/in/matteo-andres-eduard-pasquali-1957644b",
+                    "person_location_country": "Italy",
+                    "person_seniority": "owner",
+                    "person_title": "Owner",
+                    "person_title_normalized": "owner",
+                    "primary_title_normalized_for_faceting": "Owner",
+                    "prospected_by_team_ids": "[\u0027586165475dd1ba9eb2b9bfc8\u0027]",
+                    "sanitized_organization_name_unanalyzed": "services network of andres eduardo matteo pasquali"
+                  },
+                  "phone_number": "393277803845",
+                  "source": {
+                    "date": "2018-07",
+                    "name": "apollo.io"
+                  }
+                }
+              ],
+              "ghosint.breachvip": [],
+              "stealer_logs_13_07_2025": [
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "4b2kwzkbir",
+                  "source_db": "stealer_logs_13_07_2025",
+                  "url": "https://imsuccesscenter.com/customercare/index.php",
+                  "url_domain": "imsuccesscenter.com",
+                  "url_full_domain": "imsuccesscenter.com",
+                  "url_path": "/customercare/index.php"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_13_07_2025",
+                  "url": "https://hetrixtools.com/register/",
+                  "url_domain": "hetrixtools.com",
+                  "url_full_domain": "hetrixtools.com",
+                  "url_path": "/register/"
+                }
+              ],
+              "stealer_logs_26_06_2025": [
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "matteo90",
+                  "source_db": "stealer_logs_26_06_2025",
+                  "url": "enjoyhosting.net/roundcube/",
+                  "url_domain": "enjoyhosting.net",
+                  "url_full_domain": "enjoyhosting.net",
+                  "url_path": "/roundcube/"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_26_06_2025",
+                  "url": "https://idmsa.apple.com/IDMSWebAuth/login",
+                  "url_domain": "apple.com",
+                  "url_full_domain": "idmsa.apple.com",
+                  "url_path": "/idmswebauth/login",
+                  "url_subdomain": "idmsa"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "Matteo1990!",
+                  "source_db": "stealer_logs_26_06_2025",
+                  "url": "admin.websites-madesimple.co.uk/login.php",
+                  "url_domain": "co.uk",
+                  "url_full_domain": "admin.websites-madesimple.co.uk",
+                  "url_path": "/login.php",
+                  "url_subdomain": "admin.websites-madesimple"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "matteo90",
+                  "source_db": "stealer_logs_26_06_2025",
+                  "url": "servicesnetwork.it/roundcube/",
+                  "url_domain": "servicesnetwork.it",
+                  "url_full_domain": "servicesnetwork.it",
+                  "url_path": "/roundcube/"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "qPH#r2?G9E",
+                  "source_db": "stealer_logs_26_06_2025",
+                  "url": "app.vidello.com/",
+                  "url_domain": "vidello.com",
+                  "url_full_domain": "app.vidello.com",
+                  "url_path": "/",
+                  "url_subdomain": "app"
+                }
+              ],
+              "stealer_logs_27_06_2025": [
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "Matteo1990!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "login.websites-madesimple.co.uk/login/index/index/embed/overlay/mode/account",
+                  "url_domain": "co.uk",
+                  "url_full_domain": "login.websites-madesimple.co.uk",
+                  "url_path": "/login/index/index/embed/overlay/mode/account",
+                  "url_subdomain": "login.websites-madesimple"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "xMatteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "partners.ovh.com/",
+                  "url_domain": "ovh.com",
+                  "url_full_domain": "partners.ovh.com",
+                  "url_path": "/",
+                  "url_subdomain": "partners"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "qPH#r2?G9E",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "support.vidello.com/",
+                  "url_domain": "vidello.com",
+                  "url_full_domain": "support.vidello.com",
+                  "url_path": "/",
+                  "url_subdomain": "support"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "leupay.eu/",
+                  "url_domain": "leupay.eu",
+                  "url_full_domain": "leupay.eu",
+                  "url_path": "/"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "U8vb*B4nAJ#Hz.P",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "www.iab.com/guidelines/iab-new-ad-portfolio",
+                  "url_domain": "iab.com",
+                  "url_full_domain": "www.iab.com",
+                  "url_path": "/guidelines/iab-new-ad-portfolio",
+                  "url_subdomain": "www"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "matteo90",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "servicesnetwork.it/",
+                  "url_domain": "servicesnetwork.it",
+                  "url_full_domain": "servicesnetwork.it",
+                  "url_path": "/"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "getpopunder.com/account.html",
+                  "url_domain": "getpopunder.com",
+                  "url_full_domain": "getpopunder.com",
+                  "url_path": "/account.html"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "inmotionmembers.com/membership-access3747441",
+                  "url_domain": "inmotionmembers.com",
+                  "url_full_domain": "inmotionmembers.com",
+                  "url_path": "/membership-access3747441"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "login.one.com/",
+                  "url_domain": "one.com",
+                  "url_full_domain": "login.one.com",
+                  "url_path": "/",
+                  "url_subdomain": "login"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "Matteo1990!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "www.companiesmadesimple.com/",
+                  "url_domain": "companiesmadesimple.com",
+                  "url_full_domain": "www.companiesmadesimple.com",
+                  "url_path": "/",
+                  "url_subdomain": "www"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "wpprofitbuilder.com/members/login/",
+                  "url_domain": "wpprofitbuilder.com",
+                  "url_full_domain": "wpprofitbuilder.com",
+                  "url_path": "/members/login/"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "Matteo1990!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "admin.websites-madesimple.co.uk/",
+                  "url_domain": "co.uk",
+                  "url_full_domain": "admin.websites-madesimple.co.uk",
+                  "url_path": "/",
+                  "url_subdomain": "admin.websites-madesimple"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "xMatteo19990!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "www.mypos.eu/",
+                  "url_domain": "mypos.eu",
+                  "url_full_domain": "www.mypos.eu",
+                  "url_path": "/",
+                  "url_subdomain": "www"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "hetrixtools.com/",
+                  "url_domain": "hetrixtools.com",
+                  "url_full_domain": "hetrixtools.com",
+                  "url_path": "/"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "matteo90",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "mail.servicesnetwork.it/roundcube/",
+                  "url_domain": "servicesnetwork.it",
+                  "url_full_domain": "mail.servicesnetwork.it",
+                  "url_path": "/roundcube/",
+                  "url_subdomain": "mail"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "T3btO50v",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "da5.servicesnetwork.it/roundcube/",
+                  "url_domain": "servicesnetwork.it",
+                  "url_full_domain": "da5.servicesnetwork.it",
+                  "url_path": "/roundcube/",
+                  "url_subdomain": "da5"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "xMatteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "partners.ovh.com/signup",
+                  "url_domain": "ovh.com",
+                  "url_full_domain": "partners.ovh.com",
+                  "url_path": "/signup",
+                  "url_subdomain": "partners"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "login.one.com/cp/",
+                  "url_domain": "one.com",
+                  "url_full_domain": "login.one.com",
+                  "url_path": "/cp/",
+                  "url_subdomain": "login"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "inmotionmembers.com/",
+                  "url_domain": "inmotionmembers.com",
+                  "url_full_domain": "inmotionmembers.com",
+                  "url_path": "/"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "leopay.eu/",
+                  "url_domain": "leopay.eu",
+                  "url_full_domain": "leopay.eu",
+                  "url_path": "/"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "4b2kwzkbir",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "imsuccesscenter.com/",
+                  "url_domain": "imsuccesscenter.com",
+                  "url_full_domain": "imsuccesscenter.com",
+                  "url_path": "/"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "leopay.eu/it",
+                  "url_domain": "leopay.eu",
+                  "url_full_domain": "leopay.eu",
+                  "url_path": "/it"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "qPH#r2?G9E",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "support.vidello.com/login",
+                  "url_domain": "vidello.com",
+                  "url_full_domain": "support.vidello.com",
+                  "url_path": "/login",
+                  "url_subdomain": "support"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "Y4Yiv@yCn7TT8U$",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "access.ripe.net/registration",
+                  "url_domain": "ripe.net",
+                  "url_full_domain": "access.ripe.net",
+                  "url_path": "/registration",
+                  "url_subdomain": "access"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "matteo90",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "mail.servicesnetwork.it/",
+                  "url_domain": "servicesnetwork.it",
+                  "url_full_domain": "mail.servicesnetwork.it",
+                  "url_path": "/",
+                  "url_subdomain": "mail"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "idmsa.apple.com/",
+                  "url_domain": "apple.com",
+                  "url_full_domain": "idmsa.apple.com",
+                  "url_path": "/",
+                  "url_subdomain": "idmsa"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "x1sesso1x",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "support.hostpc.com/clientarea.php",
+                  "url_domain": "hostpc.com",
+                  "url_full_domain": "support.hostpc.com",
+                  "url_path": "/clientarea.php",
+                  "url_subdomain": "support"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "x1sesso1x",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "support.hostpc.com/",
+                  "url_domain": "hostpc.com",
+                  "url_full_domain": "support.hostpc.com",
+                  "url_path": "/",
+                  "url_subdomain": "support"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "Pzz2pSgM",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "mail.servicesnetwork.it/roundcube/",
+                  "url_domain": "servicesnetwork.it",
+                  "url_full_domain": "mail.servicesnetwork.it",
+                  "url_path": "/roundcube/",
+                  "url_subdomain": "mail"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "matteo90",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "enjoyhosting.net/",
+                  "url_domain": "enjoyhosting.net",
+                  "url_full_domain": "enjoyhosting.net",
+                  "url_path": "/"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "Matteo1990!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "login.websites-madesimple.co.uk/",
+                  "url_domain": "co.uk",
+                  "url_full_domain": "login.websites-madesimple.co.uk",
+                  "url_path": "/",
+                  "url_subdomain": "login.websites-madesimple"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "U8vb*B4nAJ#Hz.P",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "login.iab.com/Signup",
+                  "url_domain": "iab.com",
+                  "url_full_domain": "login.iab.com",
+                  "url_path": "/signup",
+                  "url_subdomain": "login"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "dhtghiry4e",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "app.audiostorm.co/",
+                  "url_domain": "audiostorm.co",
+                  "url_full_domain": "app.audiostorm.co",
+                  "url_path": "/",
+                  "url_subdomain": "app"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "dOcdmA27Z",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "da4.servicesnetwork.eu/roundcube/",
+                  "url_domain": "servicesnetwork.eu",
+                  "url_full_domain": "da4.servicesnetwork.eu",
+                  "url_path": "/roundcube/",
+                  "url_subdomain": "da4"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "wpprofitbuilder.com/",
+                  "url_domain": "wpprofitbuilder.com",
+                  "url_full_domain": "wpprofitbuilder.com",
+                  "url_path": "/"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "getpopunder.com/",
+                  "url_domain": "getpopunder.com",
+                  "url_full_domain": "getpopunder.com",
+                  "url_path": "/"
+                }
+              ],
+              "stealer_logs_30_06_2025": [
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "Matteo1990!",
+                  "source_db": "stealer_logs_30_06_2025",
+                  "url": "www.companiesmadesimple.com/support/",
+                  "url_domain": "companiesmadesimple.com",
+                  "url_full_domain": "www.companiesmadesimple.com",
+                  "url_path": "/support/",
+                  "url_subdomain": "www"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_30_06_2025",
+                  "url": "leupay.eu/en/login",
+                  "url_domain": "leupay.eu",
+                  "url_full_domain": "leupay.eu",
+                  "url_path": "/en/login"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_30_06_2025",
+                  "url": "app.videoscript.io/",
+                  "url_domain": "videoscript.io",
+                  "url_full_domain": "app.videoscript.io",
+                  "url_path": "/",
+                  "url_subdomain": "app"
+                },
+                {
+                  "login": "info@servicesnetwork.it",
+                  "login_domain": "servicesnetwork.it",
+                  "password": "xMatteo19990!",
+                  "source_db": "stealer_logs_30_06_2025",
+                  "url": "www.mypos.eu/it/login",
+                  "url_domain": "mypos.eu",
+                  "url_full_domain": "www.mypos.eu",
+                  "url_path": "/it/login",
+                  "url_subdomain": "www"
+                }
+              ]
+            },
+            "count": 64,
+            "took": 10917,
+            "source": "both",
+            "raw": {
+              "results": {
+                "Apollo": [
+                  {
+                    "available_fields": [
+                      "country",
+                      "name",
+                      "phone",
+                      "email"
+                    ],
+                    "breach_date": "2018-07",
+                    "compilation": 0,
+                    "email": "info@servicesnetwork.it",
+                    "passwordless": 1,
+                    "source_db": "Apollo",
+                    "unverified": 0
+                  }
+                ],
+                "Stealer Logs": [
+                  {
+                    "available_fields": [
+                      "password",
+                      "origin",
+                      "email"
+                    ],
+                    "compilation": 1,
+                    "email": "info@servicesnetwork.it",
+                    "password": "Y4Yiv@yCn7TT8U$",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0
+                  },
+                  {
+                    "available_fields": [
+                      "password",
+                      "origin",
+                      "email"
+                    ],
+                    "compilation": 1,
+                    "email": "info@servicesnetwork.it",
+                    "password": "Matteo1990!",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0
+                  },
+                  {
+                    "available_fields": [
+                      "password",
+                      "origin",
+                      "email"
+                    ],
+                    "compilation": 1,
+                    "email": "info@servicesnetwork.it",
+                    "password": "dhtghiry4e",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0
+                  },
+                  {
+                    "available_fields": [
+                      "password",
+                      "origin",
+                      "email"
+                    ],
+                    "compilation": 1,
+                    "email": "info@servicesnetwork.it",
+                    "password": "Matteo90!",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0
+                  },
+                  {
+                    "available_fields": [
+                      "password",
+                      "origin",
+                      "email"
+                    ],
+                    "compilation": 1,
+                    "email": "info@servicesnetwork.it",
+                    "password": "qPH#r2?G9E",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0
+                  },
+                  {
+                    "available_fields": [
+                      "password",
+                      "origin",
+                      "email"
+                    ],
+                    "compilation": 1,
+                    "email": "info@servicesnetwork.it",
+                    "password": "matteo90",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0
+                  },
+                  {
+                    "available_fields": [
+                      "password",
+                      "origin",
+                      "email"
+                    ],
+                    "compilation": 1,
+                    "email": "info@servicesnetwork.it",
+                    "password": "Matteo90",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0
+                  },
+                  {
+                    "available_fields": [
+                      "password",
+                      "origin",
+                      "email"
+                    ],
+                    "compilation": 1,
+                    "email": "info@servicesnetwork.it",
+                    "password": "4b2kwzkbir",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0
+                  },
+                  {
+                    "available_fields": [
+                      "password",
+                      "origin",
+                      "email"
+                    ],
+                    "compilation": 1,
+                    "email": "info@servicesnetwork.it",
+                    "password": "xMatteo90!",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0
+                  },
+                  {
+                    "available_fields": [
+                      "password",
+                      "origin",
+                      "email"
+                    ],
+                    "compilation": 1,
+                    "email": "info@servicesnetwork.it",
+                    "password": "x1sesso1x",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0
+                  },
+                  {
+                    "available_fields": [
+                      "password",
+                      "origin",
+                      "email"
+                    ],
+                    "compilation": 1,
+                    "email": "info@servicesnetwork.it",
+                    "password": "xMatteo19990!",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0
+                  },
+                  {
+                    "available_fields": [
+                      "password",
+                      "origin",
+                      "email"
+                    ],
+                    "compilation": 1,
+                    "email": "info@servicesnetwork.it",
+                    "password": "dOcdmA27Z",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0
+                  },
+                  {
+                    "available_fields": [
+                      "password",
+                      "origin",
+                      "email"
+                    ],
+                    "compilation": 1,
+                    "email": "info@servicesnetwork.it",
+                    "password": "T3btO50v",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0
+                  },
+                  {
+                    "available_fields": [
+                      "password",
+                      "origin",
+                      "email"
+                    ],
+                    "compilation": 1,
+                    "email": "info@servicesnetwork.it",
+                    "password": "U8vb*B4nAJ#Hz.P",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0
+                  },
+                  {
+                    "available_fields": [
+                      "password",
+                      "origin",
+                      "email"
+                    ],
+                    "compilation": 1,
+                    "email": "info@servicesnetwork.it",
+                    "password": "Pzz2pSgM",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0
+                  }
+                ],
+                "apollo.io": [
+                  {
+                    "email": "info@servicesnetwork.it",
+                    "full_name": "Matteo Pasquali",
+                    "id": "-hH4ngAgpKU6enDfddSd",
+                    "other_fields": {
+                      "job_start_date": "2008-05-01",
+                      "modality": "contacts",
+                      "person_detailed_function": "owner",
+                      "person_email_status_cd": "Verified",
+                      "person_linkedin_url": "http://www.linkedin.com/in/matteo-andres-eduard-pasquali-1957644b",
+                      "person_location_country": "Italy",
+                      "person_seniority": "owner",
+                      "person_title": "Owner",
+                      "person_title_normalized": "owner",
+                      "primary_title_normalized_for_faceting": "Owner",
+                      "prospected_by_team_ids": "[\u0027586165475dd1ba9eb2b9bfc8\u0027]",
+                      "sanitized_organization_name_unanalyzed": "services network of andres eduardo matteo pasquali"
+                    },
+                    "phone_number": "393277803845",
+                    "source": {
+                      "date": "2018-07",
+                      "name": "apollo.io"
+                    }
+                  }
+                ],
+                "ghosint.breachvip": [],
+                "stealer_logs_13_07_2025": [
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "4b2kwzkbir",
+                    "source_db": "stealer_logs_13_07_2025",
+                    "url": "https://imsuccesscenter.com/customercare/index.php",
+                    "url_domain": "imsuccesscenter.com",
+                    "url_full_domain": "imsuccesscenter.com",
+                    "url_path": "/customercare/index.php"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_13_07_2025",
+                    "url": "https://hetrixtools.com/register/",
+                    "url_domain": "hetrixtools.com",
+                    "url_full_domain": "hetrixtools.com",
+                    "url_path": "/register/"
+                  }
+                ],
+                "stealer_logs_26_06_2025": [
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "matteo90",
+                    "source_db": "stealer_logs_26_06_2025",
+                    "url": "enjoyhosting.net/roundcube/",
+                    "url_domain": "enjoyhosting.net",
+                    "url_full_domain": "enjoyhosting.net",
+                    "url_path": "/roundcube/"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_26_06_2025",
+                    "url": "https://idmsa.apple.com/IDMSWebAuth/login",
+                    "url_domain": "apple.com",
+                    "url_full_domain": "idmsa.apple.com",
+                    "url_path": "/idmswebauth/login",
+                    "url_subdomain": "idmsa"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "Matteo1990!",
+                    "source_db": "stealer_logs_26_06_2025",
+                    "url": "admin.websites-madesimple.co.uk/login.php",
+                    "url_domain": "co.uk",
+                    "url_full_domain": "admin.websites-madesimple.co.uk",
+                    "url_path": "/login.php",
+                    "url_subdomain": "admin.websites-madesimple"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "matteo90",
+                    "source_db": "stealer_logs_26_06_2025",
+                    "url": "servicesnetwork.it/roundcube/",
+                    "url_domain": "servicesnetwork.it",
+                    "url_full_domain": "servicesnetwork.it",
+                    "url_path": "/roundcube/"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "qPH#r2?G9E",
+                    "source_db": "stealer_logs_26_06_2025",
+                    "url": "app.vidello.com/",
+                    "url_domain": "vidello.com",
+                    "url_full_domain": "app.vidello.com",
+                    "url_path": "/",
+                    "url_subdomain": "app"
+                  }
+                ],
+                "stealer_logs_27_06_2025": [
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "Matteo1990!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "login.websites-madesimple.co.uk/login/index/index/embed/overlay/mode/account",
+                    "url_domain": "co.uk",
+                    "url_full_domain": "login.websites-madesimple.co.uk",
+                    "url_path": "/login/index/index/embed/overlay/mode/account",
+                    "url_subdomain": "login.websites-madesimple"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "xMatteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "partners.ovh.com/",
+                    "url_domain": "ovh.com",
+                    "url_full_domain": "partners.ovh.com",
+                    "url_path": "/",
+                    "url_subdomain": "partners"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "qPH#r2?G9E",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "support.vidello.com/",
+                    "url_domain": "vidello.com",
+                    "url_full_domain": "support.vidello.com",
+                    "url_path": "/",
+                    "url_subdomain": "support"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "leupay.eu/",
+                    "url_domain": "leupay.eu",
+                    "url_full_domain": "leupay.eu",
+                    "url_path": "/"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "U8vb*B4nAJ#Hz.P",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "www.iab.com/guidelines/iab-new-ad-portfolio",
+                    "url_domain": "iab.com",
+                    "url_full_domain": "www.iab.com",
+                    "url_path": "/guidelines/iab-new-ad-portfolio",
+                    "url_subdomain": "www"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "matteo90",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "servicesnetwork.it/",
+                    "url_domain": "servicesnetwork.it",
+                    "url_full_domain": "servicesnetwork.it",
+                    "url_path": "/"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "getpopunder.com/account.html",
+                    "url_domain": "getpopunder.com",
+                    "url_full_domain": "getpopunder.com",
+                    "url_path": "/account.html"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "inmotionmembers.com/membership-access3747441",
+                    "url_domain": "inmotionmembers.com",
+                    "url_full_domain": "inmotionmembers.com",
+                    "url_path": "/membership-access3747441"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "login.one.com/",
+                    "url_domain": "one.com",
+                    "url_full_domain": "login.one.com",
+                    "url_path": "/",
+                    "url_subdomain": "login"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "Matteo1990!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "www.companiesmadesimple.com/",
+                    "url_domain": "companiesmadesimple.com",
+                    "url_full_domain": "www.companiesmadesimple.com",
+                    "url_path": "/",
+                    "url_subdomain": "www"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "wpprofitbuilder.com/members/login/",
+                    "url_domain": "wpprofitbuilder.com",
+                    "url_full_domain": "wpprofitbuilder.com",
+                    "url_path": "/members/login/"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "Matteo1990!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "admin.websites-madesimple.co.uk/",
+                    "url_domain": "co.uk",
+                    "url_full_domain": "admin.websites-madesimple.co.uk",
+                    "url_path": "/",
+                    "url_subdomain": "admin.websites-madesimple"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "xMatteo19990!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "www.mypos.eu/",
+                    "url_domain": "mypos.eu",
+                    "url_full_domain": "www.mypos.eu",
+                    "url_path": "/",
+                    "url_subdomain": "www"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "hetrixtools.com/",
+                    "url_domain": "hetrixtools.com",
+                    "url_full_domain": "hetrixtools.com",
+                    "url_path": "/"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "matteo90",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "mail.servicesnetwork.it/roundcube/",
+                    "url_domain": "servicesnetwork.it",
+                    "url_full_domain": "mail.servicesnetwork.it",
+                    "url_path": "/roundcube/",
+                    "url_subdomain": "mail"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "T3btO50v",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "da5.servicesnetwork.it/roundcube/",
+                    "url_domain": "servicesnetwork.it",
+                    "url_full_domain": "da5.servicesnetwork.it",
+                    "url_path": "/roundcube/",
+                    "url_subdomain": "da5"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "xMatteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "partners.ovh.com/signup",
+                    "url_domain": "ovh.com",
+                    "url_full_domain": "partners.ovh.com",
+                    "url_path": "/signup",
+                    "url_subdomain": "partners"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "login.one.com/cp/",
+                    "url_domain": "one.com",
+                    "url_full_domain": "login.one.com",
+                    "url_path": "/cp/",
+                    "url_subdomain": "login"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "inmotionmembers.com/",
+                    "url_domain": "inmotionmembers.com",
+                    "url_full_domain": "inmotionmembers.com",
+                    "url_path": "/"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "leopay.eu/",
+                    "url_domain": "leopay.eu",
+                    "url_full_domain": "leopay.eu",
+                    "url_path": "/"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "4b2kwzkbir",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "imsuccesscenter.com/",
+                    "url_domain": "imsuccesscenter.com",
+                    "url_full_domain": "imsuccesscenter.com",
+                    "url_path": "/"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "leopay.eu/it",
+                    "url_domain": "leopay.eu",
+                    "url_full_domain": "leopay.eu",
+                    "url_path": "/it"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "qPH#r2?G9E",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "support.vidello.com/login",
+                    "url_domain": "vidello.com",
+                    "url_full_domain": "support.vidello.com",
+                    "url_path": "/login",
+                    "url_subdomain": "support"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "Y4Yiv@yCn7TT8U$",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "access.ripe.net/registration",
+                    "url_domain": "ripe.net",
+                    "url_full_domain": "access.ripe.net",
+                    "url_path": "/registration",
+                    "url_subdomain": "access"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "matteo90",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "mail.servicesnetwork.it/",
+                    "url_domain": "servicesnetwork.it",
+                    "url_full_domain": "mail.servicesnetwork.it",
+                    "url_path": "/",
+                    "url_subdomain": "mail"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "idmsa.apple.com/",
+                    "url_domain": "apple.com",
+                    "url_full_domain": "idmsa.apple.com",
+                    "url_path": "/",
+                    "url_subdomain": "idmsa"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "x1sesso1x",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "support.hostpc.com/clientarea.php",
+                    "url_domain": "hostpc.com",
+                    "url_full_domain": "support.hostpc.com",
+                    "url_path": "/clientarea.php",
+                    "url_subdomain": "support"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "x1sesso1x",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "support.hostpc.com/",
+                    "url_domain": "hostpc.com",
+                    "url_full_domain": "support.hostpc.com",
+                    "url_path": "/",
+                    "url_subdomain": "support"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "Pzz2pSgM",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "mail.servicesnetwork.it/roundcube/",
+                    "url_domain": "servicesnetwork.it",
+                    "url_full_domain": "mail.servicesnetwork.it",
+                    "url_path": "/roundcube/",
+                    "url_subdomain": "mail"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "matteo90",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "enjoyhosting.net/",
+                    "url_domain": "enjoyhosting.net",
+                    "url_full_domain": "enjoyhosting.net",
+                    "url_path": "/"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "Matteo1990!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "login.websites-madesimple.co.uk/",
+                    "url_domain": "co.uk",
+                    "url_full_domain": "login.websites-madesimple.co.uk",
+                    "url_path": "/",
+                    "url_subdomain": "login.websites-madesimple"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "U8vb*B4nAJ#Hz.P",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "login.iab.com/Signup",
+                    "url_domain": "iab.com",
+                    "url_full_domain": "login.iab.com",
+                    "url_path": "/signup",
+                    "url_subdomain": "login"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "dhtghiry4e",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "app.audiostorm.co/",
+                    "url_domain": "audiostorm.co",
+                    "url_full_domain": "app.audiostorm.co",
+                    "url_path": "/",
+                    "url_subdomain": "app"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "dOcdmA27Z",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "da4.servicesnetwork.eu/roundcube/",
+                    "url_domain": "servicesnetwork.eu",
+                    "url_full_domain": "da4.servicesnetwork.eu",
+                    "url_path": "/roundcube/",
+                    "url_subdomain": "da4"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "wpprofitbuilder.com/",
+                    "url_domain": "wpprofitbuilder.com",
+                    "url_full_domain": "wpprofitbuilder.com",
+                    "url_path": "/"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "getpopunder.com/",
+                    "url_domain": "getpopunder.com",
+                    "url_full_domain": "getpopunder.com",
+                    "url_path": "/"
+                  }
+                ],
+                "stealer_logs_30_06_2025": [
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "Matteo1990!",
+                    "source_db": "stealer_logs_30_06_2025",
+                    "url": "www.companiesmadesimple.com/support/",
+                    "url_domain": "companiesmadesimple.com",
+                    "url_full_domain": "www.companiesmadesimple.com",
+                    "url_path": "/support/",
+                    "url_subdomain": "www"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_30_06_2025",
+                    "url": "leupay.eu/en/login",
+                    "url_domain": "leupay.eu",
+                    "url_full_domain": "leupay.eu",
+                    "url_path": "/en/login"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_30_06_2025",
+                    "url": "app.videoscript.io/",
+                    "url_domain": "videoscript.io",
+                    "url_full_domain": "app.videoscript.io",
+                    "url_path": "/",
+                    "url_subdomain": "app"
+                  },
+                  {
+                    "login": "info@servicesnetwork.it",
+                    "login_domain": "servicesnetwork.it",
+                    "password": "xMatteo19990!",
+                    "source_db": "stealer_logs_30_06_2025",
+                    "url": "www.mypos.eu/it/login",
+                    "url_domain": "mypos.eu",
+                    "url_full_domain": "www.mypos.eu",
+                    "url_path": "/it/login",
+                    "url_subdomain": "www"
+                  }
+                ]
+              },
+              "size": 64,
+              "took": 10917
+            }
+          },
+          "error": null
+        }
+      },
+      "summary": {
+        "totalServices": 5,
+        "successfulServices": 4,
+        "rateLimitedServices": 0,
+        "failedServices": 1,
+        "hasResults": true
+      },
+      "mode": "individual",
+      "timestamp": "2025-12-06T14:04:36.151Z"
+    }
+  },
+  "leaksight": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279a9c5511792399ed\u0027,cH: \u0027Ek.wMeb2DWUjC4dvQHQBywLJruIngunKehuW47j2y9U-1765029865-1.2.1.1-k6d_xI2XXtPNvWwB7bePfj7JFStmSshMxqhG.7lLIlMMAtsogr2ylVLJZBUfPGbE\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/leaksight?__cf_chl_tk=T.isavt887IYFyMjYPnoTz56_yKU5Liha0Ldt9qwonU-1765029865-1.0.1.1-fXBZDdHl7vpHAmjst32jBwrSS3Jqjv3w_hg2GA1BRt8\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765029865\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/leaksight?__cf_chl_f_tk=T.isavt887IYFyMjYPnoTz56_yKU5Liha0Ldt9qwonU-1765029865-1.0.1.1-fXBZDdHl7vpHAmjst32jBwrSS3Jqjv3w_hg2GA1BRt8\\\u0022,md: \u0027wT30URfNCFVpUmTHM.cjq5_c.rUkWFmZLqMTyfXe4pg-1765029865-1.2.1.1-3iYo6HjccheRmqGN_GJaBEyzYRW_E7ZyUw0wMy7nxR.i6wV318MuK4PtUhXWtgYYQxAARJZrujTxZY5lo92nt8CDKshSzG62CkYux2B2Pvrbb3vvWmzoEq8TGlCDFUKH0KYwBTi_eiwETrRUfGGN3UBQrYRxvcyevnpPoJI6PJZpogBTz2Wfi9K_4JcYTwvmwiXgib1AAOA7OUCso5Jy0fN.tVd4c15D_nlnZqW3L_0Uv3lOlEsUVNyuOM5YjktaVRWPXhJT4oZkFmyYUX0gIWNcH6R14WFImPRrhwUhq_2RS5wKWnD_7sMqwVi8DDApIoJH1iOb2g0rJoVmv6PoRUBT3D_UKU7a4AhaCxpkjPngBCPKg8F4FdFPOjfLUJJhbewHsdKy9VC.qQikBucNBw5q3KRbI6bZ5H5eUBurLnDBTbSJY3FKSosGehSM2_Asc54Yi.SGLogSUJOzvGmYpkcQsKprLRFgL8CavR.mOXImfCV7ik9li7gfopvm6hRMrq0pwgzxUhwJrCEjjX7GaRJvHWwYfXIDDHO.5iUVGRXlasBfYj8yWkCKAve3jNyCQ3w0vJMLdzCwpcLSjsN.58_jpUbUzqefp5AnNT_DdVwjfVgBXKPR4LSWJzTj4k40RqBFpMY0_v5ooHdstKwpfXyEoN12bUkD7VdpV6b97wE5Js07x_vsjPGw9zzmtw9FRfIUppmRJ6f_hZH7cxYWY5MYZlkHHWBbanLCZpEcqWR7ooSnE4VBA.f3IAtTwLov9_5cOH4NP8mdkc0VK5OJPcKcF6az0h3AFvwCVcZmTXPNKY_AVvtHuO7bdbGixaJcUxrL6jNw.efA.7akWRBz8g\u0027,mdrd: \u0027cHPirqRyVEg901sAHTGGMnsvkefyWRoeGg8rhSFSusg-1765029865-1.2.1.1-wACMZCN0rDaRK68nw32Slvb7rI0Zrq8F5ARAgu9DpwG5CON3iVanZDWQepddFBQIjjp6hOe0t8Egq07UDNmkC8KULiPIoAPkkmH6jyWPlo3yrqytND07gwAZTb75oK6Fd6pdhG_iEMmixfoOLx9tn3HZ6aXiHVVj3TGJGlU7Si1dWgcM2QCqElMI2q35sNwgAqQWSknBAqBAl_j1.dQ4pr9AdzvVFVNPPMPrqf1d3E8R7MYn1H12RbBlG_afIOk9sUZiKtoVxJIfyNjy03z7JkIl6Q5d9SreJNycPa7E.YIRDm9yC9njnFMMVHAbKEvDs5xOi._sYarh4EvXXCH27FBh5QIepyiezLUm8tXwc69oYxGqdZSXbVwF0hEw30.p59NHnyi2Vm6SjBAKt0a3PKde_U7EgoEH8UygBxgk4wvCS0U96HjuaMjkCRm0.XSis1CdQI9d4pODPzII2SsWzb7MthqObhOtXfK055Zbwy5yeavVU_Z8PRMwzOJeHIS9qETvdVUMfK7AG5TNwWGgoFhVxGHpsMbIx5Sy1KQUrVqV0eCktqPDqiaYAt___BIr2YOHqeECj2eRMnYUK6j4ecFhTQREMo3_yhf5MzBBye4q6LBsqJ921W_183ZSQzlSDvuUIcboQfe95ZxTesjjM6Dtv5vc49RxPpYMAzLOfLAeA9mCUNmioLnALqbO7HlW_Tb7sGQyF0Ih5wUiS6aaucjASLe.joHyP8yL03aUmQdwdR4r6R.GC1cUJpsiTaf_iPbV3i6YIuOZsyCehbJwj6dJcvmXGlyr_CT1PPrVoDjcA0JXW8HDVfJmt93S17xxu12.Gf3L6RxyepVxI7q.uvUYhdPPGpmGOxiEVw3J.Sr1ASRU1vM3iNHOH6Jteyec3qU6r8yksxKQUcfpWfVzNUxHmUGCNLko0_NuemXjUAhy.RCNyk2dLim_WugsIn0N9NV88geQ4jpwsXfeXy_lL.yByq8RsufdpYybI23ZI2l8tE7eV5EXUh4_NgJEGqGB_bw0E9qYauAWoXpWmvdwP3yvvvr0GwOvlu.05Atu3r0cMA6zEulYfZoJ4k0ETKq7grLu_1sS9sMkWslrUzhyUNnm2oDJxJ2tqIKZMFc5y5z7DAyRhO.ksNZCPk20_0kY6UqQy40y6KVaraxcBG1OlKVXclIxcjaBoyb2zzPatNp8sFb4LSuEFf2HVvN6QNJXPYJadwaWEvc8.bi33K905CjPbGlk89OET0oR4gxwPqjSa4du4MNrpF3gwi_myuJ7LxufJQcQ..3aLdM.qHGgTuwcD9t1A4ThTqlaq80DxOxxK8ehPaflS2DSljsv2vDUiFXHhhaaGD9M8S3E2iUFkF8hSZm_r3yXV1LhrbE4uzNcaDmH1YBPWTAjsrkBo_ZuaeO91C3muGIMRH_Kc5vm7S4DgnbZyGAAPiujzAmCkADNClClQXJJxrCUyhQtTOZGJEfBfgmEszLrgXSI3SwpuYquMJVUL79jWhPGAkcLVvD9ICKydkezPX4pdrnJ6EjQYF_NqhZkrOxAcDijgo.gaQQuc.3p2yFEdO_9Pu_HyomckF7x2b2GW5_iNQEVmLbqGStFyH8T_lA9Oeh62QDleXYN.qro2U1SYxHNoQOm6EgkfGDdqm2b63LEU7FUm1MdjpHxeg2W2esB0JDLRZBxhb4j8ZenWEGESZPsQcFxQjBJ6cc.DtVl7bOOpiqgseIq0gcoqTZQC5SSGXGloBSucbOpRq7XnkDRvKsryibP9enFBbPZ1Mo96D0bRQZ3i7Awnqf4eCaKgKvRr4R9R3rM5yEUvQcFc6hNZxJQCLMWkfYOLCe3f420s2Gw_dGKSfhFXqlQoorXg012YylqZbImTKik..eZQpc2XEbSRAAnaAh_Ifty0P0ea0MQXf1AgJMMS2dPJJl.ZNkG0loBmdRHlUxgMKgywMahV9OfdhddRbtrN1hpSP_AQaot8eYOMJDziLCcpoBLUtOY8Pxhun3VUOLO4jbM.H_us5Aq41Uf2LBrV7oBnlX7ubMmAYEp6H1qXd6mivpCdUvEHdAku4GwqlbH_njiVx7KlDeS40SV6GCo9xFezycc1V1QmYOWODgJ\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9a9c5511792399ed\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/leaksight?__cf_chl_rt_tk=T.isavt887IYFyMjYPnoTz56_yKU5Liha0Ldt9qwonU-1765029865-1.0.1.1-fXBZDdHl7vpHAmjst32jBwrSS3Jqjv3w_hg2GA1BRt8\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "intelvault": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279a9c5511892f99ed\u0027,cH: \u00273ElSL3fIcFvSjlLwZFh5GGGRaCukZCMdGQMHrPrwyJs-1765029865-1.2.1.1-.XwV04lWbJj6jT8uqjUTWUSq4Vuae4tdNXYBNcbuADzehO8ogpRLEQhd9fVquxDd\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/intelvault?__cf_chl_tk=bvYVZuUULjnQCV3DmDWE8KJ_c_0kGmjcIHwiGGeh1gI-1765029865-1.0.1.1-M3Aszm6iyUGTx1Jy5J3DFFZjelFfvJmwUGoH4720knU\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765029865\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/intelvault?__cf_chl_f_tk=bvYVZuUULjnQCV3DmDWE8KJ_c_0kGmjcIHwiGGeh1gI-1765029865-1.0.1.1-M3Aszm6iyUGTx1Jy5J3DFFZjelFfvJmwUGoH4720knU\\\u0022,md: \u0027lnoTo7fNavfCtOjpuADA1MJ9tqQO9hqrEG.Go1m26nc-1765029865-1.2.1.1-zKdMQlUkJXo5MRxSpIezEFZq3Bc0bws4ixy9rZa.ObVtwkdcv13oXJUZS4UKt6BezmfAzHoGFrqhyLybfe_av6FZp9dhn0edMaKptyuK241_fKjr5pw2WTM0VMzgPI6I7HT1ug_9Xf_GuP6YOdvYC0Xx3DO6lNWiMq_2hpMjOwRtWjgy6u0_yz.fDHBDkLBxZefZig6MyJS.26Q4KIpnzKA7Y7wKSXNyhkCP3LjoxturY4G9_MmjXV1ccxgg.5yYBD9xc.JUS03aGMN6Dss17UmVI8xqPksCO1s.vNqzK3lcyFFZxOvAZw6xmbCIkwwqUC1ECBSJlI6_lvPU3idWX1J_73lheBpPy5c4599SI3xf05k_8FWAT_XCSDdqLjY0xksWR9Kd5TAgKZ24rkwjwLUGt8D46nGbOL_ZAUMXFvRDTb7Ip9sidV.3EOqLWu5oE_FCy3l1QSKu1hb.MdwJaoIWsMlRzjU07YDMgy3OCmUrzwBUMi.j1vJ2lMGRYvnQoWudlkmBf_7OtqpK1YtZDTsYA83cR4fI51EdEeh.Plx.oES5XuoAvq06cyr6wIkzOXmuW4PF7SqOC3p.7QRsuJ24YGjrD9ru.V.L06sK8wnnyJdZ7ihnK8j28vacv2SzHrQ6suDlwIrRm7dP4Smg0JUN9MC9mfGwlj9fWA4IFLZ0nMpXrBrTRs59.a00.qXp1ZCprKxyiryfeeTwMUXLB3BEZZpEUWuqG7ycZL2rfyr3_IZnhWVQdBN2VHdeeucYBWLBa6CRKjEcnj53h1pO4jh2FbzBAe_RLL3_4lo9LnhYRrb2jVJOsPkCyPt_nXzflbjx.87aJ2dGdEvBDVLKXA\u0027,mdrd: \u00272amfjBpvgyVXwSjnGZ_lazIRxunS.Tytua2uEyB4TBk-1765029865-1.2.1.1-7xixtJNAzEOowv0H7lg5UuNz4d9NOmYAZ0XmfB.KkzVlo_YIhetYmopLVTgVYD.xcVL6BRbnTUf.UMHfzHalkuZvkLEV2.rEaSBzPOEZ94vTVo.dY1aclusnt03Tzga6q6cAo4tcZMNqkl9QZ10kWvFwPPCE.HlLEJ1CoCEIpanTyDwBDpXU3ztavcM7ieyvGOHNezrRTEu1CNOU57gCdRkTEczcVt6LC2KULld.pLxPJlqLL.Q40fvaEA.BuyzvesUMzRSGVVmfISs5AJLWsS9cvmCruObQXJr5BsbBcG18_tSfU9wZqDfCyRpYEQ1QQpzkr0_8azx6P52EzDzlOajyt5q12WVvf_R0RMKPOnlfWeUj.21MjfHwSm40q0elDCEVD68FyD2mhNPpDOggt24SnFH.s2AD1odfEg2YGjtszhH.RT.jDXO3rpNwvKbDTf2wPWGul2TgkUDlKo7abvqjE8vaQ4DINtKjL5p6GIr3PXCfsk1a3V7J0y_U8zggoUO8zUR8F_TrVwxIbG27J1a9dl0SOropfo.ImZJfJ5.ZI6bs2qBaDmYcZG8ZXifNKDPNt727OYiJn2xa5ryVBqhu_SeWKJW5hi0qayncxYvmCrBCl_QLB.kA1zUUsjdTGrMslh1CGhdz_mRa7MDJ1fBn0p1gAUut7dCg3ZpF76ui38mDzCLuQnMzsbfA4A9FMUPIgVb7CXhQ3BQQ.RW1UiI7fjXOUUeiHfM8FbUoFZp4aVYImgWB5nnc1kKsE2NQC6iy2f6OR4CvZWiCe3QzF4IOBwDADAfYOPkc15vFdg2ZX2S.Y4gCiZB8Ry65BkGSSkodvu1VPRZA8v2K7Lzp3jP0nBirdYABCNp7iZOad2qU4RpSE8HegomznV9JBIkexdIpFYa_6fJ4Dkgz7UtOcUCUfml_3D2QhhlN.mTrxXMceu9pEsGSSd0rJWxUHWWp6XdTkPHM_CX0lx5JJZKsGs9nxWNijhpBv8I4.gejRJUKLxb7lzMkyRIkeT_RMI7b47YdVfGVwK3mYp0YYr90FFEwd74nCqH9LBvZvtPfJEdNnUtrrX5n2nrDyZibTzGtK81OlcVMTXKi8fTlTasQ1HhECfNKU3YIu_nKwguqsOD1EfEspfB4LmOM68uVQJRaZOJMIRD4XSzffyffyHzVD5jhxY2_1y8eBwilEGPSNbDb_ss.wcvWvBC22rde0GWDDc.oN9pDqduz93N0MyaaftG35BGS2i6VYV8qVDcQ6.PS7s0OR.U3D9avpBzeZYZO2dNvEJMPhyesYuPmMiW5DEKzbooecubnjGoIRpIhBqGopYXW7l5O4ayUvASNq2Svu24ebUIJgPQcz3M_uIvY3MrwWr_RZgR_rqBT7xXlcyqg4KD8hFa17dWQVeEszzeUrj44ZLSy2Vx_hqaMI5A8zcn.wwPmRQ5wDHHIPLu.tL2WAYcltkqcqnwJKSeNBVTbD34Z5A.jBzelM3Fwc3JkV.r2qwaHn0PEbVAxTjaCsTgEcVHqfgF.wNL4OgACh5QNZig6gxHpPp_OiO51kNzj0ggaV2XZhbo2FKZaBqNaW1dHsssXMBQ2k2k2XlqLXZvYzcq1huIHjTA4SaeQRpRj1doGZzAk8n.4qNbOuPlEGeey6MRRNbbkoFLdee8OBvC4s5WiPu1rCZ8jP6CjsSlW_UKtxyc1NzAMgiKwLqvcxEDrN5mQMy5OhgsWnbVuqPw.wcB83HMh8nY7wVt7yppNf_KoevbiQzvD9g0D1ZKjPepZ8l0Elmij8N7cPpnU_T2vjqyS2dHjiUw1A3FE1nrX9lMCA5L5R20JwhUNovJpVjEBgcS7eGuzWOd_q3UQjxHD0W1MMuVtIOb9AF4KnKGV4h6b5_80zQCHkMZ0Am7tYT1ObKSZ9vNnXqTARgBZzYLo2mdXcq.gOlnQL4b4bwxEZbbJjXZ.FN_Y8UKs0eP_UY0_nFrUciF4pRaKYrbXIioXMrPuADE3NHA7z0nsJdtZmGY456uXJruJNCFODT9GS37AvdyrHHgCad3aIO20Y6.tV4Mv9PtaWzZBwWIlNHig5Ag.RWjb6O2k3OZc5r3r3rPg7tGV5VOnu9jEIDXu9.r0fCTqflC8UxDJXXRg5NAcSg\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9a9c5511892f99ed\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/intelvault?__cf_chl_rt_tk=bvYVZuUULjnQCV3DmDWE8KJ_c_0kGmjcIHwiGGeh1gI-1765029865-1.0.1.1-M3Aszm6iyUGTx1Jy5J3DFFZjelFfvJmwUGoH4720knU\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "xkeyscore": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "stealer_logs_13_07_2025": [
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "4b2kwzkbir",
+            "source_db": "stealer_logs_13_07_2025",
+            "url": "https://imsuccesscenter.com/customercare/index.php",
+            "url_domain": "imsuccesscenter.com",
+            "url_full_domain": "imsuccesscenter.com",
+            "url_path": "/customercare/index.php"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_13_07_2025",
+            "url": "https://hetrixtools.com/register/",
+            "url_domain": "hetrixtools.com",
+            "url_full_domain": "hetrixtools.com",
+            "url_path": "/register/"
+          }
+        ],
+        "stealer_logs_26_06_2025": [
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "matteo90",
+            "source_db": "stealer_logs_26_06_2025",
+            "url": "enjoyhosting.net/roundcube/",
+            "url_domain": "enjoyhosting.net",
+            "url_full_domain": "enjoyhosting.net",
+            "url_path": "/roundcube/"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_26_06_2025",
+            "url": "https://idmsa.apple.com/IDMSWebAuth/login",
+            "url_domain": "apple.com",
+            "url_full_domain": "idmsa.apple.com",
+            "url_path": "/idmswebauth/login",
+            "url_subdomain": "idmsa"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "Matteo1990!",
+            "source_db": "stealer_logs_26_06_2025",
+            "url": "admin.websites-madesimple.co.uk/login.php",
+            "url_domain": "co.uk",
+            "url_full_domain": "admin.websites-madesimple.co.uk",
+            "url_path": "/login.php",
+            "url_subdomain": "admin.websites-madesimple"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "matteo90",
+            "source_db": "stealer_logs_26_06_2025",
+            "url": "servicesnetwork.it/roundcube/",
+            "url_domain": "servicesnetwork.it",
+            "url_full_domain": "servicesnetwork.it",
+            "url_path": "/roundcube/"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "qPH#r2?G9E",
+            "source_db": "stealer_logs_26_06_2025",
+            "url": "app.vidello.com/",
+            "url_domain": "vidello.com",
+            "url_full_domain": "app.vidello.com",
+            "url_path": "/",
+            "url_subdomain": "app"
+          }
+        ],
+        "stealer_logs_27_06_2025": [
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "Matteo1990!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "login.websites-madesimple.co.uk/login/index/index/embed/overlay/mode/account",
+            "url_domain": "co.uk",
+            "url_full_domain": "login.websites-madesimple.co.uk",
+            "url_path": "/login/index/index/embed/overlay/mode/account",
+            "url_subdomain": "login.websites-madesimple"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "xMatteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "partners.ovh.com/",
+            "url_domain": "ovh.com",
+            "url_full_domain": "partners.ovh.com",
+            "url_path": "/",
+            "url_subdomain": "partners"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "leupay.eu/",
+            "url_domain": "leupay.eu",
+            "url_full_domain": "leupay.eu",
+            "url_path": "/"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "qPH#r2?G9E",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "support.vidello.com/",
+            "url_domain": "vidello.com",
+            "url_full_domain": "support.vidello.com",
+            "url_path": "/",
+            "url_subdomain": "support"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "U8vb*B4nAJ#Hz.P",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "www.iab.com/guidelines/iab-new-ad-portfolio",
+            "url_domain": "iab.com",
+            "url_full_domain": "www.iab.com",
+            "url_path": "/guidelines/iab-new-ad-portfolio",
+            "url_subdomain": "www"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "matteo90",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "servicesnetwork.it/",
+            "url_domain": "servicesnetwork.it",
+            "url_full_domain": "servicesnetwork.it",
+            "url_path": "/"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "getpopunder.com/account.html",
+            "url_domain": "getpopunder.com",
+            "url_full_domain": "getpopunder.com",
+            "url_path": "/account.html"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "inmotionmembers.com/membership-access3747441",
+            "url_domain": "inmotionmembers.com",
+            "url_full_domain": "inmotionmembers.com",
+            "url_path": "/membership-access3747441"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "Matteo1990!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "www.companiesmadesimple.com/",
+            "url_domain": "companiesmadesimple.com",
+            "url_full_domain": "www.companiesmadesimple.com",
+            "url_path": "/",
+            "url_subdomain": "www"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "login.one.com/",
+            "url_domain": "one.com",
+            "url_full_domain": "login.one.com",
+            "url_path": "/",
+            "url_subdomain": "login"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "wpprofitbuilder.com/members/login/",
+            "url_domain": "wpprofitbuilder.com",
+            "url_full_domain": "wpprofitbuilder.com",
+            "url_path": "/members/login/"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "Matteo1990!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "admin.websites-madesimple.co.uk/",
+            "url_domain": "co.uk",
+            "url_full_domain": "admin.websites-madesimple.co.uk",
+            "url_path": "/",
+            "url_subdomain": "admin.websites-madesimple"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "xMatteo19990!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "www.mypos.eu/",
+            "url_domain": "mypos.eu",
+            "url_full_domain": "www.mypos.eu",
+            "url_path": "/",
+            "url_subdomain": "www"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "hetrixtools.com/",
+            "url_domain": "hetrixtools.com",
+            "url_full_domain": "hetrixtools.com",
+            "url_path": "/"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "matteo90",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "mail.servicesnetwork.it/roundcube/",
+            "url_domain": "servicesnetwork.it",
+            "url_full_domain": "mail.servicesnetwork.it",
+            "url_path": "/roundcube/",
+            "url_subdomain": "mail"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "T3btO50v",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "da5.servicesnetwork.it/roundcube/",
+            "url_domain": "servicesnetwork.it",
+            "url_full_domain": "da5.servicesnetwork.it",
+            "url_path": "/roundcube/",
+            "url_subdomain": "da5"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "xMatteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "partners.ovh.com/signup",
+            "url_domain": "ovh.com",
+            "url_full_domain": "partners.ovh.com",
+            "url_path": "/signup",
+            "url_subdomain": "partners"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "login.one.com/cp/",
+            "url_domain": "one.com",
+            "url_full_domain": "login.one.com",
+            "url_path": "/cp/",
+            "url_subdomain": "login"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "inmotionmembers.com/",
+            "url_domain": "inmotionmembers.com",
+            "url_full_domain": "inmotionmembers.com",
+            "url_path": "/"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "leopay.eu/",
+            "url_domain": "leopay.eu",
+            "url_full_domain": "leopay.eu",
+            "url_path": "/"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "4b2kwzkbir",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "imsuccesscenter.com/",
+            "url_domain": "imsuccesscenter.com",
+            "url_full_domain": "imsuccesscenter.com",
+            "url_path": "/"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "leopay.eu/it",
+            "url_domain": "leopay.eu",
+            "url_full_domain": "leopay.eu",
+            "url_path": "/it"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "qPH#r2?G9E",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "support.vidello.com/login",
+            "url_domain": "vidello.com",
+            "url_full_domain": "support.vidello.com",
+            "url_path": "/login",
+            "url_subdomain": "support"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "Y4Yiv@yCn7TT8U$",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "access.ripe.net/registration",
+            "url_domain": "ripe.net",
+            "url_full_domain": "access.ripe.net",
+            "url_path": "/registration",
+            "url_subdomain": "access"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "matteo90",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "mail.servicesnetwork.it/",
+            "url_domain": "servicesnetwork.it",
+            "url_full_domain": "mail.servicesnetwork.it",
+            "url_path": "/",
+            "url_subdomain": "mail"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "idmsa.apple.com/",
+            "url_domain": "apple.com",
+            "url_full_domain": "idmsa.apple.com",
+            "url_path": "/",
+            "url_subdomain": "idmsa"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "x1sesso1x",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "support.hostpc.com/clientarea.php",
+            "url_domain": "hostpc.com",
+            "url_full_domain": "support.hostpc.com",
+            "url_path": "/clientarea.php",
+            "url_subdomain": "support"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "x1sesso1x",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "support.hostpc.com/",
+            "url_domain": "hostpc.com",
+            "url_full_domain": "support.hostpc.com",
+            "url_path": "/",
+            "url_subdomain": "support"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "Pzz2pSgM",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "mail.servicesnetwork.it/roundcube/",
+            "url_domain": "servicesnetwork.it",
+            "url_full_domain": "mail.servicesnetwork.it",
+            "url_path": "/roundcube/",
+            "url_subdomain": "mail"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "matteo90",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "enjoyhosting.net/",
+            "url_domain": "enjoyhosting.net",
+            "url_full_domain": "enjoyhosting.net",
+            "url_path": "/"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "Matteo1990!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "login.websites-madesimple.co.uk/",
+            "url_domain": "co.uk",
+            "url_full_domain": "login.websites-madesimple.co.uk",
+            "url_path": "/",
+            "url_subdomain": "login.websites-madesimple"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "U8vb*B4nAJ#Hz.P",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "login.iab.com/Signup",
+            "url_domain": "iab.com",
+            "url_full_domain": "login.iab.com",
+            "url_path": "/signup",
+            "url_subdomain": "login"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "dhtghiry4e",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "app.audiostorm.co/",
+            "url_domain": "audiostorm.co",
+            "url_full_domain": "app.audiostorm.co",
+            "url_path": "/",
+            "url_subdomain": "app"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "dOcdmA27Z",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "da4.servicesnetwork.eu/roundcube/",
+            "url_domain": "servicesnetwork.eu",
+            "url_full_domain": "da4.servicesnetwork.eu",
+            "url_path": "/roundcube/",
+            "url_subdomain": "da4"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "wpprofitbuilder.com/",
+            "url_domain": "wpprofitbuilder.com",
+            "url_full_domain": "wpprofitbuilder.com",
+            "url_path": "/"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "getpopunder.com/",
+            "url_domain": "getpopunder.com",
+            "url_full_domain": "getpopunder.com",
+            "url_path": "/"
+          }
+        ],
+        "stealer_logs_30_06_2025": [
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "Matteo1990!",
+            "source_db": "stealer_logs_30_06_2025",
+            "url": "www.companiesmadesimple.com/support/",
+            "url_domain": "companiesmadesimple.com",
+            "url_full_domain": "www.companiesmadesimple.com",
+            "url_path": "/support/",
+            "url_subdomain": "www"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_30_06_2025",
+            "url": "leupay.eu/en/login",
+            "url_domain": "leupay.eu",
+            "url_full_domain": "leupay.eu",
+            "url_path": "/en/login"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_30_06_2025",
+            "url": "app.videoscript.io/",
+            "url_domain": "videoscript.io",
+            "url_full_domain": "app.videoscript.io",
+            "url_path": "/",
+            "url_subdomain": "app"
+          },
+          {
+            "login": "info@servicesnetwork.it",
+            "login_domain": "servicesnetwork.it",
+            "password": "xMatteo19990!",
+            "source_db": "stealer_logs_30_06_2025",
+            "url": "www.mypos.eu/it/login",
+            "url_domain": "mypos.eu",
+            "url_full_domain": "www.mypos.eu",
+            "url_path": "/it/login",
+            "url_subdomain": "www"
+          }
+        ]
+      },
+      "size": 47,
+      "took": 280
+    }
+  },
+  "oathnet_breaches": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "apollo.io": [
+          {
+            "_version_": 1845440360777515000,
+            "country": [
+              "Italy"
+            ],
+            "email": "info@servicesnetwork.it",
+            "first_name": [
+              "matteo"
+            ],
+            "full_name": [
+              "Matteo Pasquali"
+            ],
+            "id": "bcf5c887ad7f24d71dbe3381478267bb",
+            "last_name": [
+              "pasquali"
+            ],
+            "linkedin": "http://www.linkedin.com/in/matteo-andres-eduard-pasquali-1957644b",
+            "phone_number": "\u002B393277803845",
+            "title": "Owner"
+          }
+        ],
+        "stealer_logs": [
+          {
+            "LOG": "https://leupay.eu/en/login|info@servicesnetwork.it|Matteo90!",
+            "_version_": 1845675663123546000,
+            "domain": [
+              "leupay.eu",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "0a8533b08fb07206",
+            "path": [
+              "/en/login"
+            ]
+          },
+          {
+            "LOG": "https://imsuccesscenter.com/customercare/index.php|info@servicesnetwork.it|4b2kwzkbir",
+            "_version_": 1845670275816882200,
+            "domain": [
+              "imsuccesscenter.com",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "0d2a6d84dac44657",
+            "path": [
+              "/customercare/index.php"
+            ]
+          },
+          {
+            "LOG": "https://admin.websites-madesimple.co.uk/login.php|info@servicesnetwork.it|Matteo1990!",
+            "_version_": 1845642298579222500,
+            "domain": [
+              "websites-madesimple.co.uk",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "207ffc316f88e7ee",
+            "path": [
+              "/login.php"
+            ],
+            "subdomain": [
+              "admin.websites-madesimple.co.uk"
+            ]
+          },
+          {
+            "LOG": "idmsa.apple.com/IDMSWebAuth/login:info@servicesnetwork.it:Matteo90!",
+            "_version_": 1845702282718478300,
+            "domain": [
+              "apple.com",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "43006ec3e1e7cddf",
+            "path": [
+              "/idmswebauth/login"
+            ],
+            "subdomain": [
+              "idmsa.apple.com"
+            ]
+          },
+          {
+            "LOG": "https://www.companiesmadesimple.com/support/|info@servicesnetwork.it|Matteo1990!",
+            "_version_": 1845649327665447000,
+            "domain": [
+              "servicesnetwork.it",
+              "companiesmadesimple.com"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "507c1fbfaba7c1d5",
+            "path": [
+              "/support"
+            ],
+            "subdomain": [
+              "www.companiesmadesimple.com"
+            ]
+          },
+          {
+            "LOG": "https://support.hostpc.com/clientarea.php|info@servicesnetwork.it|x1sesso1x",
+            "_version_": 1845675690531225600,
+            "domain": [
+              "hostpc.com",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "55404db82c02464c",
+            "path": [
+              "/clientarea.php"
+            ],
+            "subdomain": [
+              "support.hostpc.com"
+            ]
+          },
+          {
+            "LOG": "https://app.vidello.com/|info@servicesnetwork.it|qPH#r2?G9E",
+            "_version_": 1845646492156559400,
+            "domain": [
+              "vidello.com",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "5c798d2269d3a132",
+            "subdomain": [
+              "app.vidello.com"
+            ]
+          },
+          {
+            "LOG": "https://hetrixtools.com/register/|info@servicesnetwork.it|Matteo90!",
+            "_version_": 1845664213620490200,
+            "domain": [
+              "hetrixtools.com",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "60f6f17292de2f3f",
+            "path": [
+              "/register"
+            ]
+          },
+          {
+            "LOG": "https://access.ripe.net/registration|info@servicesnetwork.it|Y4Yiv@yCn7TT8U$",
+            "_version_": 1845640502547841000,
+            "domain": [
+              "ripe.net",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "65f29e5ae06937ba",
+            "path": [
+              "/registration"
+            ],
+            "subdomain": [
+              "access.ripe.net"
+            ]
+          },
+          {
+            "LOG": "https://getpopunder.com/account.html|info@servicesnetwork.it|Matteo90!",
+            "_version_": 1845642368009633800,
+            "domain": [
+              "getpopunder.com",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "7b2578c2e05da8f0",
+            "path": [
+              "/account.html"
+            ]
+          },
+          {
+            "LOG": "https://support.vidello.com/login|info@servicesnetwork.it|qPH#r2?G9E",
+            "_version_": 1845654864040820700,
+            "domain": [
+              "vidello.com",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "7df0c08d7df2d7c3",
+            "path": [
+              "/login"
+            ],
+            "subdomain": [
+              "support.vidello.com"
+            ]
+          },
+          {
+            "LOG": "wpprofitbuilder.com/members/login/:info@servicesnetwork.it:Matteo90!",
+            "_version_": 1845719980351422500,
+            "domain": [
+              "wpprofitbuilder.com",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "7e99ba1d3b11779c",
+            "path": [
+              "/members/login"
+            ]
+          },
+          {
+            "LOG": "https://leopay.eu/it|info@servicesnetwork.it|Matteo90!",
+            "_version_": 1845654304987283500,
+            "domain": [
+              "leopay.eu",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "84a35ae459c44d3e",
+            "path": [
+              "/it"
+            ]
+          },
+          {
+            "LOG": "https://inmotionmembers.com/membership-access3747441|info@servicesnetwork.it|Matteo90!",
+            "_version_": 1845635821940506600,
+            "domain": [
+              "inmotionmembers.com",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "94a99d1296e08fd0",
+            "path": [
+              "/membership-access3747441"
+            ]
+          },
+          {
+            "LOG": "http://app.videoscript.io/|info@servicesnetwork.it|Matteo90!",
+            "_version_": 1845647010347090000,
+            "domain": [
+              "videoscript.io",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "9a4a84c9191b2fcd",
+            "subdomain": [
+              "app.videoscript.io"
+            ]
+          },
+          {
+            "LOG": "https://app.audiostorm.co/|info@servicesnetwork.it|dhtghiry4e",
+            "_version_": 1845678578589499400,
+            "domain": [
+              "audiostorm.co",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "9d21e3da277915fe",
+            "subdomain": [
+              "app.audiostorm.co"
+            ]
+          },
+          {
+            "LOG": "getpopunder.com/account.html:info@servicesnetwork.it:Matteo90!",
+            "_version_": 1845668168956117000,
+            "domain": [
+              "getpopunder.com",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "a09272fd4eaeedca",
+            "path": [
+              "/account.html"
+            ]
+          },
+          {
+            "LOG": "https://www.mypos.eu/it/login|info@servicesnetwork.it|xMatteo19990!",
+            "_version_": 1845701448104411100,
+            "domain": [
+              "servicesnetwork.it",
+              "mypos.eu"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "a141331013449007",
+            "path": [
+              "/it/login"
+            ],
+            "subdomain": [
+              "www.mypos.eu"
+            ]
+          },
+          {
+            "LOG": "imsuccesscenter.com/customercare/index.php:info@servicesnetwork.it:4b2kwzkbir",
+            "_version_": 1845707667615514600,
+            "domain": [
+              "servicesnetwork.it",
+              "imsuccesscenter.com"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "a4d4fae931d963d7",
+            "path": [
+              "/customercare/index.php"
+            ]
+          },
+          {
+            "LOG": "http://servicesnetwork.it/roundcube/|info@servicesnetwork.it|matteo90",
+            "_version_": 1845669831991361500,
+            "domain": [
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "baf8a8ed7ba6c283",
+            "path": [
+              "/roundcube"
+            ]
+          },
+          {
+            "LOG": "https://idmsa.apple.com/IDMSWebAuth/login|info@servicesnetwork.it|Matteo90!",
+            "_version_": 1845656041390342100,
+            "domain": [
+              "apple.com",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "be031dd4c369698f",
+            "path": [
+              "/idmswebauth/login"
+            ],
+            "subdomain": [
+              "idmsa.apple.com"
+            ]
+          },
+          {
+            "LOG": "https://login.websites-madesimple.co.uk/login/index/index/embed/overlay/mode/account|info@servicesnetwork.it|Matteo1990!",
+            "_version_": 1845675571707641900,
+            "domain": [
+              "websites-madesimple.co.uk",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "c4f8b2062ab1c9a1",
+            "path": [
+              "/login/index/index/embed/overlay/mode/account"
+            ],
+            "subdomain": [
+              "login.websites-madesimple.co.uk"
+            ]
+          },
+          {
+            "LOG": "https://login.one.com/cp/|info@servicesnetwork.it|Matteo90!",
+            "_version_": 1845645155936239600,
+            "domain": [
+              "one.com",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "c591de0a2b315682",
+            "path": [
+              "/cp"
+            ],
+            "subdomain": [
+              "login.one.com"
+            ]
+          },
+          {
+            "LOG": "https://partners.ovh.com/signup|info@servicesnetwork.it|xMatteo90!",
+            "_version_": 1845624708097114000,
+            "domain": [
+              "ovh.com",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "ca6e2cfddc8fec39",
+            "path": [
+              "/signup"
+            ],
+            "subdomain": [
+              "partners.ovh.com"
+            ]
+          },
+          {
+            "LOG": "hetrixtools.com/register/:info@servicesnetwork.it:Matteo90!",
+            "_version_": 1845668189246062600,
+            "domain": [
+              "hetrixtools.com",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "d4608621891c24c9",
+            "path": [
+              "/register"
+            ]
+          },
+          {
+            "LOG": "https://wpprofitbuilder.com/members/login/|info@servicesnetwork.it|Matteo90!",
+            "_version_": 1845673956027138000,
+            "domain": [
+              "wpprofitbuilder.com",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "dca52b5b6c71b8e4",
+            "path": [
+              "/members/login"
+            ]
+          },
+          {
+            "LOG": "http://mail.servicesnetwork.it/roundcube/|info@servicesnetwork.it|matteo90",
+            "_version_": 1845713476589191200,
+            "domain": [
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "ed186ff758fc9cae",
+            "path": [
+              "/roundcube"
+            ],
+            "subdomain": [
+              "mail.servicesnetwork.it"
+            ]
+          },
+          {
+            "LOG": "http://enjoyhosting.net/roundcube/|info@servicesnetwork.it|matteo90",
+            "_version_": 1845701019706589200,
+            "domain": [
+              "enjoyhosting.net",
+              "servicesnetwork.it"
+            ],
+            "email": [
+              "info@servicesnetwork.it"
+            ],
+            "id": "f5233607386e706c",
+            "path": [
+              "/roundcube"
+            ]
+          }
+        ]
+      },
+      "size": 29,
+      "took": 2926
+    }
+  },
+  "breachbase": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279a9c5511792099ed\u0027,cH: \u0027Ep5q7GlZuccgLy9izxFi8koL5piOOC5qK5IEYTrqfto-1765029865-1.2.1.1-jsuIqDcbGRX6LF8GVPbnGd.H0oZkAAdo0VkxZo3BOpyVTdUMuYmAg.BiBuZXBwsx\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/breachbase?__cf_chl_tk=gjSawdLuxRM1W6wJnHnDNWKK4.i3b6yYVAZqWuZHFaA-1765029865-1.0.1.1-k4fp..Zg0UFnaOJ5_Ac3QwZjCylGzpnJhMhcfwSUDNE\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765029865\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/breachbase?__cf_chl_f_tk=gjSawdLuxRM1W6wJnHnDNWKK4.i3b6yYVAZqWuZHFaA-1765029865-1.0.1.1-k4fp..Zg0UFnaOJ5_Ac3QwZjCylGzpnJhMhcfwSUDNE\\\u0022,md: \u0027XYcK8i6Fc3z9k1amE8UjcXHmFUtFcuVxz3zSG6rHNto-1765029865-1.2.1.1-piIwHxn99MDzCw56mnllmtLezY2wTG7iP6EC4l4RpOZTWSmccdmeAUWwMGPqozWbBHas1VFgRIz1En_NSrvRHB4XS2zgxlqpggBnPH3p5TufY8vOilc_BJ5kSFpmQn2XZRejBdfKTZAx2QHtqO3cLz1z4kYijbkZIjehE9b0tSuYLPgA18q71icf_ISFcjmLbvdVpV1symBtuyRKjHWxeENMQaepNPaV5y9sIynz.ENuIEKz3PSIxIo0zY9UNNCAtOSC9hvkPxVF8YUfLfgFle2zKZjWYdZJ6nDBb2E.hKmgt6hxrY1dLV1FhpvFyIbofAk5hqKZGh9UkSOKrYjN.PtZSfL_cjpEq3duS.ZjIY.TkWajXjeYa.ShES9bI17pnxA_nD2rD28JHbUUznU8k0SdGhLxSjLqaF3DqTyk3JnPosWEdZayJtaPCBbNPoVmC0EBLla6y7NBWRj4r6fpnTSrlwkg_K6sZF4BgRMV60ZnXoXxiJ4XuynGQLB7H1hQDb527diRVy0jx1Q1Z1waj9dw2.WGVqB8xraN6vdMuSavQlTJ4tW85.Y7gVO5nGliASkHVogI7teIYyCl9lZC2O5HneBytkqDY68xtvxwFKKAnwesHslojT6tcgZssbRseSbK3k4dJz1SuRkW9c.WGrtaQl4WpostYSVW3xyYLT7HV_Y57FR9iNkgR2UTuEsB2jtVbWIA8Vvl7KTMTBFACqkgTIEIBEKFy1crWDau4PU1hMUprMXJ9y7GFw.QYGgVAXoVgxZ3KnaFnxRlClss2.uqwRKa__OBNgHq0yrCtWqt5jtdIhDgma4E2CXEHPcMKlB2hzI9.uz_aY1aegdA2A\u0027,mdrd: \u0027_Mtnlevg_iRf7vx4fTrP_tD2RB_C7xLjVJt2NXJrfzg-1765029865-1.2.1.1-5A8XddyIRjX_opeWabAKsfHEESqJD9vp6iG4gheYUo6OzR9P_UcV4VlY9GG.yNvx7yVUcQ2Xgj4g6.Q2z1Kx9yQOB4ZqLpFQRShpjaG7kENtuq8LuqzoQSuY3VLQR5iLk5yeBkqN2GBzXeMIEN2Uqf6RdSSeISo2NppudblHTwh5Lws2lTFXQ.wV_c86sS8S3vpDTAwilHcaIM5oglLIXC98GQsElQcXIfnRWEbLOEGypSJOlPdy3.9jvcpadFYtTqK.QtlGZLu227l.6e1Yh.7.xJNXCZ4511AVpiPAb6TJBMyrnAbuatx.cKqhWhbPJgCX1cfbahu8NTMiHxmTBnteypHd78ihJV_mz3mLHHquryzULkfYFmOgQJOjCaXwG2ELqUMfPGJ39T3ItOCqr2WIBWJ65rmZLjdUfpMEXVwugVfvtCK5OZurxBBzX7I2pd4i_cyY6oCjwnrBWrSy4ENKU59Ffsff6CLOUKj4uOZAcnSf39mzmzqZ7pZ1hrJZFFnOS5ISN9TuN0c2hAqumXLYddoztdXDVef5elOf.CN77.Uq5rUq_gnmP3siZTWnMP1hJrkFtx043C0vLJUqM0ubd1lDSjhRx.lbiS3BWRjoMyIJnT.gunDrWeUD3UL61N07LsgxnVejbTSFg9Y4fc7ouZ3jnM6yqajnWhhM7ZLvdwKY1g.MV5eDwmwJNHA4WE2dzh6rFFm6ulFzHL1_gTAe4.qQBtN8cAmds8Wwmg5n2kMAsyHn3nsRbrdeh4z1wB9F7ZuTcJgVsgHLoR8eyH2h2t.hBNKsIPC0BS..n64WpaEAZVgAzkMjwvF3TEbgGiaP3SDsQPp5Oj9oN.PQ6bNvb0yTbXUKnxItdf9kjFrXNNwnR1ehvbToyP1DW7m.9WaMD5SmrdZ2L_mKIFgbzwn5nyL16W8u32HF2weni08_Q4rNfst6md39W0YeO5.33NnGnGju6LomWKUlipcs3x9avWJIbz2.eDerEdTU1DgJP7eTbEA5YKFfhUEgFQCfspvFUoBb.HsWFG5iFEJUuUeFGrUegItAErPK0NTQI7keIYRc1rUp56I4G5QD8F89tYoQMshFlOzj4O.n56im2pI17SRKIYLmRomMft_d9VdUh1bNwnaZIBtWltH8opO564Yb9AO_ZRDXBwY2rMlh9x69fhPWZSiYkiTFbYRKY.RO0dwbk05_tDPLCTQF_AvR7uNpeqZnyZj31.Vg22kGD9uqhllWkEbk1vhOM60egwsRm.hvWVvGp3knHin7Ag.mEamH9RW6UyaMUqJkx6wjs2IWlOi9BscsVpqTzDvPQovXuwBrC9WiL_oYiDlPYXkieIUIsSKfHn2qLk93muVTWqfMeibZFuKRLI9dni1GzzK_tsl7UYYJVFCmE9z..qR1zWXg8UZ6IPVU8gpu4AhbDsu0NO5v5k9NiZ5Qd_k_SPP511e6KHfgmZUj8px86LninfJfQOoJLykO_aapV_APIvAVOCdNsKm9_GOr9v0BfoKLrHa.tkVrIK77WWj8ivCBpiLJEQP4uIy8dXNZ7gEOSaAyMAprI2hH1R4RbEHOQMrxDMd5_ZvuHACj22xFySL_iKwOdAp_Xs.L0MglZtYr.MWNjYqag5.GXEWEmwajTCs21caQ_wPPAo4_HoCnXVzjzglhSJW8AiuIVAcF8FDpin2wnx4HdvrQQtQSUGTj1dJqHKyo6Q3ZkxDshlUHF5U3I8Kl_h9UkytbwMbS6ZuxtdE7UDTE5QX5iRfdnx9vkKB6cP3A.lxA2PqvCuTH6RDcjmNmTNkqhrD4rdRxipLKtsiU7GyQosB3tagv4Xt8zKgIgUCiF7foLNWUwSV.z8IR022gd5S1ppv71i3RjQARkjCCPuHFmAnW0mcV_ytwYxJAW06I7yk40PPi23CiS6icawi2PgTWCf1cMnbzjcoxis58xgwETbR4AXB5Nlb6p.T.J56oj1XVolpSc5VChPDXvZG04187DNLGDRQJ8s0pVqvRp2mfEdirdq70Wzsoa1a0L5sZnljcTKt0hbVSsE.A96O2YCreKgIGSRD4r_JPKw6z0GkKyc.kn1ATQeYlH6aevogBbSY.3CtzsEAM8slwyUJKj0SCuk4u66QLHV6oWSd0zeQGOQhkTe_b9hv6SI.ECo5.Ux9vfSxB8tZPYoYIkC_nZkQBsZBY.zkey7DlgvIOdDpwToOucw2CEwtHa4C.J9FpgA6ma0jrA7yDer0gVvCj95SJjIaiyLskkRB6OWXaWM1bsOwqMKFVctkh8hX0kvdUy63YqkIM92pwUQTR.G9Lfdw3xH8I53etr_kgZqf9Cs9rfSGdKgdK4TsTKWHeNymny6WyVtQJhoW_1IPalDbMuoFz8DVYzMR.qPEgk.nkew8_Z9b0EWwkUHdX.gnHtTKK.AftXEu0_ozYMsmCIuBNJd5U3PtrQ0PXafmOW.1YTXEq5z4MEvyI0s5OZjJ27DOw1V1QLDq1EXpYm.UyRFBFGRc3DLuKgu_mY2UGr2X6fos2xn_Xn.R5Fe6GDpyrgNTdwSL1UMjhrs3jhFYmp8Ni7hj1wUIlX2ikbSlqIl74NB3ct6GL_2ZZmP_Rf_jvP5BnlmtMUE9rGOfxNX4tN9oCcCVOURByb3bx4iStTqj0g8O_2wQvzbpqD9Sa4eJoWeXx.idfFL3_37aj3nQmchnvY0gXnByxXVXdDFyX0bYG2MoeOins5Gjp_TKqAG2xNvk_Anzf0QkkXwju5C_xr0l4ikKmPAxINfh1GOSRXiEqpRz0B3Ljp2jTFUAUL4FtoiNppmaD6fQbDcYQZWnYSkiO5.qrBYfpZx7vEh1Pu9tK3ozRs4Y.c7qT0yE4kQnrPAVue3ennYL_ZPLwDQ804z.wER5cJZVdYEysH0RLTiko7o84t9Swj.ll2CBuQs_chlzYakDjDOheWoqiw436l6wPrD8aSWiMaAETHvKWq2Mtb7wj31MSvOVRnGo3i7NQNp8Y0mrgUuEaOz0PrRM9tRWELmKhHT4qYEN6DNc_QljsWzyX8jAFZXaj_FlaWj1PKgQEkjGZFEF5jqRCsgpqStiKb0.9WaCM.sFYbdamjl6BWMKKSpeqgUCU2nAlifmesN3PK.hYxBSiTidU1Wzq8BYnaEK6Z1ny9C0zdrWzjaZHeukYLMdldA86GX80NCleUm60RatNuVvWk4u_VZA_4qE9t3C9rqBqmlRMEYOkylJpWDnWVjaUOAOzdiA7nunzpctgxiJRgf7RJ2cMURrWN9JsVeELJKN_vh8Cl0SImGDzCo7ecBFApH9JHyihSHhTQRBSmV3OhbQ8m.WLyZII0_ECLv69g022GT5Bw.8H._njnRlVoKB34kc5yOmC3B7boKFII7.V4fx6hrsa98R9AnOocxvTtfuZy8.JMOxN3NM8Pz9fFDgp0sZ2A3wDwwE.JIja9y1YwxHxyQf954mpYokVO1MCgJMuXSi4fpezMoLg2q9zxWJfftmIwMnwYly1cpJm1EPpN9W7EhrAaNYMkG_JTSZ3oWPazneco3YLj_EPflO_6josb.2jHx.nVU3_Ju6Qx5YnctapNvsxGrYG6emMujDuPYbSTgNmMzrIyTcA5lAsNwb657_jgOb8IeWsSG2.4Rfn6oYnoEJUNS9YihaQEiAUJIha0FK2nZTz_cfrqaN_9XnZUEAVKzOTKDLA1wC86h7p0yhpHVvs4caGgXVGz0IHuZ_n8HYzCWw5s6AdQAUH31tjibaXPZFfW1dfmmP9KSgKLa3i8NToAFCF05odsdyqFA2DJFaGBfKVIP3DTZxQFapiOueZHz9jOgAKDPeb8JTf1w63GIZVEPr7AtoxrgKPAF33sR4RpFtbHVuBe7DRrJ3VITPHM7rUV7wIQ7dSGVZmq8iOTMUQbKKpCsMGLpypHHy_EhymapjaBnxdEEpiVg7tPcEc.nHHx0UyqO5f4IrUVGQ04yhOBjBJ8.hMyPC.lMGk3DHs.ScmSZ3sqD_ZuxgwIqphtQu97xrftFd4n4kHBDaV6kWsWPTi_dW3fNXBYyWAhV6YDZTendSW8hUgNZ9rnATzX4SeSlyexAeSYK7KArS3_245GvYqBfBnK5sXwsunj4wYT.fUfnry1vjXzZYBJQE_Piziw7lMU4TbqdSNW2uKsFYTSGEj8fGXzZnlvf3eLQ_L6Y_O62RPC2VhLueeTzTDIFdrbj0Ks.iTZYfggYFK8K_yfbBhZplf9VGeLjFqJpwvZZQGWZkY2aSJ29Qm1niEPChqEBo\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9a9c5511792099ed\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/breachbase?__cf_chl_rt_tk=gjSawdLuxRM1W6wJnHnDNWKK4.i3b6yYVAZqWuZHFaA-1765029865-1.0.1.1-k4fp..Zg0UFnaOJ5_Ac3QwZjCylGzpnJhMhcfwSUDNE\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "seon1": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "ghosint.seon": {
+          "account_details": {
+            "apple": {
+              "registered": true
+            },
+            "google": {
+              "activity": {
+                "answers": null,
+                "edits": null,
+                "facts_checked": null,
+                "photos": null,
+                "places_added": null,
+                "published_lists": null,
+                "q_and_a": null,
+                "ratings": null,
+                "reviews": null,
+                "roads_added": null,
+                "videos": null
+              },
+              "is_enterprise_user": null,
+              "last_updated": 1679693235,
+              "photo": "https://lh3.googleusercontent.com/a-/ALV-UjUGjRvGgxPY0x5Q2FvqC7s0rJ26f6Y2JSAxgpXOaNqdu8d51Q",
+              "registered": true
+            }
+          },
+          "applied_rules": [
+            {
+              "id": "E109",
+              "name": "Domain is custom and was registered more than 1 month ago. At least 1 online profile was found. It was involved in at least a data breach",
+              "operation": "\u002B",
+              "score": 0
+            }
+          ],
+          "breach_details": {
+            "breaches": [
+              {
+                "date": "2018-07-23",
+                "domain": "apollo.io",
+                "name": "Apollo"
+              },
+              {
+                "date": "2020-03-04",
+                "domain": "",
+                "name": "Lead Hunter"
+              },
+              {
+                "date": "2025-02-15",
+                "domain": "",
+                "name": "ALIEN TXTBASE Stealer Logs"
+              },
+              {
+                "date": "2025-04-11",
+                "domain": "",
+                "name": "Synthient Stealer Log Threat Data"
+              },
+              {
+                "date": "2025-04-11",
+                "domain": "",
+                "name": "Synthient Credential Stuffing Threat Data"
+              },
+              {
+                "date": null,
+                "domain": null,
+                "name": "142.44.253.104"
+              },
+              {
+                "date": null,
+                "domain": null,
+                "name": "142.44.253.104"
+              },
+              {
+                "date": null,
+                "domain": null,
+                "name": "142.44.253.104"
+              }
+            ],
+            "first_breach": "2018-07-23",
+            "haveibeenpwned_listed": true,
+            "number_of_breaches": 8
+          },
+          "deliverable": null,
+          "domain_details": {
+            "accept_all": null,
+            "created": null,
+            "custom": true,
+            "disposable": false,
+            "dmarc_enforced": true,
+            "domain": "servicesnetwork.it",
+            "expires": null,
+            "free": false,
+            "registered": true,
+            "registered_to": null,
+            "registrar_name": null,
+            "spf_strict": true,
+            "suspicious_tld": false,
+            "tld": ".it",
+            "updated": null,
+            "valid_mx": null,
+            "website_exists": true
+          },
+          "email": "info@servicesnetwork.it",
+          "score": 0
+        }
+      },
+      "size": 0,
+      "took": 1888
+    }
+  },
+  "inf0sec_leaks": {
+    "success": true,
+    "data": {
+      "success": true,
+      "credit": "Lookup made by https://osintdog.com",
+      "service": "INF0SEC Leaks",
+      "results": {
+        "success": true,
+        "time_taken": "0.34s",
+        "count": 1,
+        "results": [
+          {
+            "id": 823,
+            "label": "APOLLO IO 129M MARKETING 2018",
+            "date": "2018",
+            "logs": [
+              {
+                "email": "info@servicesnetwork.it",
+                "name": "Matteo Pasquali",
+                "domain": "servicesnetwork.it",
+                "phone": "\u002B393277803845",
+                "country": "Italy",
+                "company": "Services Network of Andres Eduardo Matteo Pasquali",
+                "url": "http://www.linkedin.com/in/matteo-andres-eduard-pasquali-1957644b",
+                "job": "Owner"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "results_count": 0,
+    "timestamp": "2025-12-06T14:04:25.498Z"
+  },
+  "crowsint": {
+    "success": true,
+    "data": {
+      "query": "info@servicesnetwork.it",
+      "searchType": "email",
+      "ipAddress": "N/A",
+      "country": "N/A",
+      "city": "N/A",
+      "isp": "N/A",
+      "emails": [],
+      "passwords": [],
+      "sources": [],
+      "allIPs": [],
+      "totalBreaches": 0,
+      "ipCount": 0
+    },
+    "timestamp": "2025-12-06T14:04:25.154Z"
+  },
+  "inf0sec": {
+    "success": true,
+    "data": {
+      "success": true,
+      "credit": "Lookup made by https://osintdog.com",
+      "service": "INF0SEC HLR",
+      "results": {
+        "success": true,
+        "time_taken": "0.21s",
+        "result": {
+          "active": false,
+          "number": null,
+          "country": null,
+          "country_code": null,
+          "network_provider": null,
+          "type": null,
+          "description": "cannot perform HLR lookup for this destination",
+          "mobile_country_code": null,
+          "mobile_network_code": null,
+          "is_ported": null,
+          "is_roaming": null,
+          "is_mobile": null
+        }
+      }
+    },
+    "results_count": 0,
+    "timestamp": "2025-12-06T14:04:25.357Z"
+  },
+  "seon2": {
+    "success": true,
+    "rate_limited": false,
+    "data": {
+      "success": true,
+      "data": {
+        "success": true,
+        "error": {},
+        "data": {
+          "id": "4f1485d7-ce18-499f-851d-ce6998e2a582",
+          "email": "info@servicesnetwork.it",
+          "risk_scores": {
+            "global_network_score": 8.58
+          },
+          "email_details": {
+            "deliverable": true,
+            "full_inbox": false,
+            "valid_format": true,
+            "minimum_age_months": 212,
+            "earliest_profile_date": "2008-06-28 00:00:00",
+            "email_randomness_score": 2.79
+          },
+          "email_domain_details": {
+            "accept_all": null,
+            "created": "2010-01-20 21:55:01",
+            "custom": true,
+            "disposable": false,
+            "dmarc_enforced": true,
+            "domain": "servicesnetwork.it",
+            "expires": "2026-01-21 00:00:00",
+            "free": false,
+            "registered": true,
+            "registered_to": null,
+            "registrar_name": "Centralnic Group Ltd",
+            "spf_strict": true,
+            "suspicious_tld": false,
+            "tld": ".it",
+            "updated": "2025-11-20 17:32:48",
+            "valid_mx": true,
+            "website_exists": true
+          },
+          "account_aggregates": {
+            "total_registration": 3,
+            "business": {
+              "total_registration": 0,
+              "technology": {
+                "registered": 0,
+                "checked": 31
+              },
+              "science_and_education": {
+                "registered": 0,
+                "checked": 7
+              },
+              "jobs_and_employment": {
+                "registered": 0,
+                "checked": 7
+              },
+              "money_transfer_remittance": {
+                "registered": 0,
+                "checked": 4
+              }
+            },
+            "personal": {
+              "total_registration": 3,
+              "email_service": {
+                "registered": 2,
+                "checked": 6
+              },
+              "technology": {
+                "registered": 0,
+                "checked": 8
+              },
+              "adult_sites": {
+                "registered": 0,
+                "checked": 8
+              },
+              "delivery": {
+                "registered": 0,
+                "checked": 7
+              },
+              "ecommerce": {
+                "registered": 0,
+                "checked": 17
+              },
+              "entertainment": {
+                "registered": 0,
+                "checked": 36
+              },
+              "health_and_fitness": {
+                "registered": 0,
+                "checked": 5
+              },
+              "social_media": {
+                "registered": 1,
+                "checked": 21
+              },
+              "travel": {
+                "registered": 0,
+                "checked": 7
+              },
+              "betting_and_gaming": {
+                "registered": 0,
+                "checked": 10
+              },
+              "dating": {
+                "registered": 0,
+                "checked": 6
+              },
+              "real_estate": {
+                "registered": 0,
+                "checked": 3
+              }
+            }
+          },
+          "seon_fraud_history": {
+            "fraudulent_decline_first_seen": null,
+            "fraudulent_decline_last_seen": null,
+            "fraudulent_decline_customer_hits": 0,
+            "fraudulent_decline_hits": 0,
+            "first_seen": null,
+            "last_seen": null,
+            "customer_hits": 0,
+            "hits": 0,
+            "flags": []
+          },
+          "breach_details": {
+            "breaches": [
+              {
+                "date": "2018-07-23",
+                "domain": "apollo.io",
+                "name": "Apollo"
+              },
+              {
+                "date": "2020-03-04",
+                "domain": "",
+                "name": "Lead Hunter"
+              },
+              {
+                "date": "2025-02-15",
+                "domain": "",
+                "name": "ALIEN TXTBASE Stealer Logs"
+              },
+              {
+                "date": "2025-04-11",
+                "domain": "",
+                "name": "Synthient Stealer Log Threat Data"
+              },
+              {
+                "date": "2025-04-11",
+                "domain": "",
+                "name": "Synthient Credential Stuffing Threat Data"
+              },
+              {
+                "date": null,
+                "domain": null,
+                "name": "142.44.253.104"
+              },
+              {
+                "date": null,
+                "domain": null,
+                "name": "142.44.253.104"
+              },
+              {
+                "date": null,
+                "domain": null,
+                "name": "142.44.253.104"
+              }
+            ],
+            "first_breach": "2018-07-23",
+            "haveibeenpwned_listed": true,
+            "number_of_breaches": 8
+          },
+          "associated_domain_registrations": {
+            "exists": true,
+            "number_of_domains": 3,
+            "domains": [
+              {
+                "domain_name": "enjoyhosting.net",
+                "create_date": "2008-06-28 00:00:00",
+                "update_date": "2016-06-29 00:00:00",
+                "expiry_date": "2017-06-28 00:00:00",
+                "registrar_name": "PDR Ltd. d/b/a PublicDomainRegistry.com",
+                "full_name": "Matteo Andres Eduardo Pasquali",
+                "company_name": "Services Network di Matteo Andres Eduardo Pasquali",
+                "mailing_address": "Corso milano 53",
+                "city_name": "Vigevano",
+                "state_name": "Pavia",
+                "zip_code": "27029",
+                "country_code": "IT",
+                "phone_number": "\u002B393277803845"
+              },
+              {
+                "domain_name": "enjoyhosting.net",
+                "create_date": "2008-06-28 00:00:00",
+                "update_date": "2017-06-29 00:00:00",
+                "expiry_date": "2018-06-28 00:00:00",
+                "registrar_name": "PDR Ltd. d/b/a PublicDomainRegistry.com",
+                "full_name": "Matteo Andres Eduardo Pasquali",
+                "company_name": "Services Network di Matteo Andres Eduardo Pasquali",
+                "mailing_address": "Corso milano 53",
+                "city_name": "Vigevano",
+                "state_name": "Pavia",
+                "zip_code": "27029",
+                "country_code": "IT",
+                "phone_number": "\u002B393277803845"
+              },
+              {
+                "domain_name": "antihope.pro",
+                "create_date": "2020-01-19 00:00:00",
+                "update_date": "2020-01-19 00:00:00",
+                "expiry_date": "2021-01-19 00:00:00",
+                "registrar_name": "OVH sas",
+                "full_name": "Matteo Andres Eduardo Pasquali",
+                "company_name": "Services Network di Matteo Andres Eduardo Pasquali",
+                "mailing_address": "Corso milano 53",
+                "city_name": "Vigevano",
+                "state_name": "Pavia",
+                "zip_code": "27029",
+                "country_code": "IT",
+                "phone_number": "\u002B393277803845"
+              }
+            ],
+            "first_registration_date": "2008-06-28 00:00:00"
+          }
+        }
+      },
+      "timestamp": "2025-12-06T14:04:29.881Z"
+    },
+    "error": null
+  }
+}

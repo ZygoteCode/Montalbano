@@ -1,0 +1,20 @@
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano Local Server\bin\Release\net9.0\Montalbano Local Server.exe
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano Local Server\bin\Release\net9.0\Montalbano Local Server.deps.json
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano Local Server\bin\Release\net9.0\Montalbano Local Server.runtimeconfig.json
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano Local Server\bin\Release\net9.0\Montalbano Local Server.dll
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano Local Server\bin\Release\net9.0\Montalbano Local Server.pdb
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano Local Server\bin\Release\net9.0\OsintSnowSharp.dll
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano Local Server\bin\Release\net9.0\OsintSnowSharp.pdb
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano Local Server\obj\Release\net9.0\Montalbano Local Server.csproj.AssemblyReference.cache
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano Local Server\obj\Release\net9.0\Montalbano Local Server.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano Local Server\obj\Release\net9.0\Montalbano Local Server.AssemblyInfoInputs.cache
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano Local Server\obj\Release\net9.0\Montalbano Local Server.AssemblyInfo.cs
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano Local Server\obj\Release\net9.0\Montalbano Local Server.csproj.CoreCompileInputs.cache
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano Local Server\obj\Release\net9.0\Montalba.CAFDBBCE.Up2Date
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano Local Server\obj\Release\net9.0\Montalbano Local Server.dll
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano Local Server\obj\Release\net9.0\refint\Montalbano Local Server.dll
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano Local Server\obj\Release\net9.0\Montalbano Local Server.pdb
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano Local Server\obj\Release\net9.0\Montalbano Local Server.genruntimeconfig.cache
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano Local Server\obj\Release\net9.0\ref\Montalbano Local Server.dll
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano Local Server\bin\Release\net9.0\OsintCatSharp.dll
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano Local Server\bin\Release\net9.0\OsintCatSharp.pdb

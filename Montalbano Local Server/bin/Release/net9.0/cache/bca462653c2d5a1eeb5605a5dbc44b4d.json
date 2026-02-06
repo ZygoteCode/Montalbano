@@ -1,0 +1,515 @@
+{
+  "leakosint": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {},
+      "size": 0,
+      "took": 210
+    }
+  },
+  "breachvip": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "ghosint.breachvip": []
+      },
+      "size": 0,
+      "took": 378
+    }
+  },
+  "xkeyscore_old": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022elasticsearch error: map[error:map[index:leaks index_uuid:_na_ reason:no such index [leaks] resource.id:leaks resource.type:index_or_alias root_cause:[map[index:leaks index_uuid:_na_ reason:no such index [leaks] resource.id:leaks resource.type:index_or_alias type:index_not_found_exception]] type:index_not_found_exception] status:404]. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "akula": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279ac036554933eba8\u0027,cH: \u00279i2rhAxE09.KzprpMe8Cjdl8mAbAYaDWuodmOADNslg-1765406093-1.2.1.1-H742ZhJJE29cQG.AH9XM_QvMgi8zpOuk8sQD8pzf5FNpyn2rgw4lOK0x8WmXscWd\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/akula?__cf_chl_tk=pk8ZJ3W9gLc..6U3IOnAJSDJr87rJjjhMMDMJcqoQIM-1765406093-1.0.1.1-NHPfv35Crf5vopk7Hi7r6WkttBNDb0XREJTB3PSATa8\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765406093\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/akula?__cf_chl_f_tk=pk8ZJ3W9gLc..6U3IOnAJSDJr87rJjjhMMDMJcqoQIM-1765406093-1.0.1.1-NHPfv35Crf5vopk7Hi7r6WkttBNDb0XREJTB3PSATa8\\\u0022,md: \u0027kzfUfkfmKZ9zHFiVgWolvQzVQn2p1Mpy.snRY0OLHng-1765406093-1.2.1.1-YxeYN6uFTekN10IJZvi9uj1vzUpNz6z7aa_s.dDOoMS9qIspG0Qu3YvgiSDrCV5uI_dj3Ym5AIpPklnrgwJ.yIUU9ce4RxgC48gk6DWyQgOMIFWWG9QJ1RQ1tzZDS2mN5Ew15depFUUDw8eDPntLimknSsLyMQNyW37TLrLxMMxhw7wbGeQH7PSidTjqioCVHfQjEgXvSaePsNSnyowfP8NbqWu8lb3znSxBy2LaDN5zI86EUO_JkFVp7zm_7VYHqF4xV6IYDHPdAo_.PRNYZnaELBhsdIn8NaR14LkH54Y0vjHJvabGOPO1E9kf.7hhlL.Z7MXQMGibx.A_o2FYq.jKqzoTTNbtQc9mriqYClFPhsnLD3aOEf0euGcX60j3jmipjmz87xwgqaEkM7cPJ5SWvZ95QOsU21AIQnp69BF2jr9S0T9nI2xtVDQlD.6CDvmXS._T9CKEImKEZltVyCUcCkssjTLaRvAG7rFL.eGYLZuKbzUz7umETLQ5BvEaZijxUjmhDKAlzHCkoF3zPuVmNHADLt3eACQ.SvSAfMZw3NOSO9LMGbDL24aubqWCuL3liIbPJOqXXKwnkBsn9L7YrEo6K6YfdjEUtJXaZI_5sf2rBLR_Anem7McVCsqQNAzjiHmf65vu1oKR7dMwUkk.HXvGoMm6DhlDC5cYW04qOCHr5bXOH2WyaJpLiSCVt2s_.yOV1Rcks4UCnd6o3.rPWLarzmUBOsXSWPeDWorORv4A.NjZ92k9JNfc9UwDUHV4S58XUm43YXCm6TuJbPywSvX9a8ezSxE1YI0w3TM3YviUq.G0.r.1ChySgTpid0yZxrxPRo4KltmNcJtyaw\u0027,mdrd: \u00277ovsSnxPhGyHXFscAgwwp6mnbW5bnSFHPJPVIZLC_Vw-1765406093-1.2.1.1-ldqKMNaWrVm3O7T.JXgorSxh1hHTO0vY0.OXYeBRkpOw.LucnhieIzPrig73E8j9sthnYaX3Esihr9YVWftijtjI3CPDsJeBA1g3bFoHbrxAs4xbu.UHXNZYBQiGPCltQOHGWby5CIzfyLNJhvB0cMQbe4qHsSzYxM3XqGyqYJye9f8YcuwJM.AqYJ5ljYoCsDX39FqZpfj7_1cZKSOC1xaW1OX2hkDG4X.BvoRZhoL83KAIp.sl9tX2lkGdlBZJF3BvT2WE7xkkdg_dfBGmgu.ZyyO6pVlomOxAOB2okrzflkKAgeshCjuJ4oqGK575dOtjJFCIcnWq0D1qvPtAWlM093KR5XadC6xeuWLYzmWooNMafZ0j2iBsufKl_h91yfuvZI4.UrF_r8Ob0YyL6CQg_Z83S0GGKk6tC478gLsevTC0F_.7dmUkLR2MGLsigkfKb62PRbZenqcXD4Ss3rJyTYf9C0OcJVGBcrniD_4GYRV2A.gqcrKXzAgkhYWQ9NcVEPa23nMMifp_KACP52OeKMc9483BTMorojNDx869IwPVXDDv8zmCdX8Hx3E3EA9bmK5gej5zmEb3p7dHTAy.1B_t9NL81KNz7CcNsUtMf9Fj93bKfacSJ0B7xi4e_RxdkbHEVbiLRTEfwIPIYmUhtBm4L_s20dtb_kAHLO2QbPLG9Zgvnc40WuJzPZqw5jzyDCBi5Wmt8srW.g8kSn8fzL833fMI8m8b_dqoIuuoEaqzJVWVe.sz86mZlE5lkc57gITU_BOxSEQtuVjAN1EdpwpvcbGtchdw4FTIu7..KF.JDsF4DdakAc3_rFOYFkUHSfFiYPkpVr.luvvmaw0ge_a6Zz59g9pzhg2nY66tbX8txdZbgDrapIQL4F5JKRSCwFSZjkXls.Ua4ULoaAbKNOsT5lTtlWhlQO_WqZ6KoY38IzLT6c_zCpfcO1G42wMQnjlHIG3iyIhGaUGmkOO.bDCyhtgwljRFC7Lfc4hwDS.z1Kbk0ec64aNCC4ORntip.BT833EwFYozdlq1L3jazpCRoGAjmhjAkyMXUVbUIkCdIRheSZd06VQMjPXakP2FGTNh7RaitwGlpcHR1IxTC0QfEHMYyteo2KPRs2fjXi2FFeSX3Kzf9Mc3nLbD6_wNfrzuC8yIs1xWW5gc_y4vAXT3nqTgGs04PGNWqBV_ZSFENall3Sk9Ebqg8WI1OmWwgAr1lpWzovyRKEBYvgp.5Qn_jOiLs1GenqTA4SJ9DvCAPfHjBZE2BiXEFRAtBxeLdTqB48zKnD9Lbd4PIOmmGs1wgOyfUlWqPSf7ssiKeoOoHnGxp6YeTrUuTVWKtyk066Tp8oKaLq8CLJIIxVh4Kj7DI_r7HyYNYI7CYIYeMF6ea12S4sSOUqLStXQIO.xA6zVYRkkEpWNlcF1xjtkn2J_d2I_eH1L761yXfE2FiWoxeOp6kTx1IiunpahtqutFINCtkm6n8lapQ5.7YEJu8EWrQPMOyTww5RqRa.74yLqheSSrQlwffNlEP1cs9T.RDbLPfvqAOzwDzDyEMPiamGepfMxqt7gF5ykrVYNjYYr7DueMFc3UQz9yCnHmkfM.26T8QgaD4i.dr1bAbQq3t5_585O5uepJbX3gcujJisfkfmhERjpNKzpZ1RVBBDyVAZ0VmqUS7q8yXNFLT68bY4GWGiYxa2_C8eI0vIyT5TDw.0RaUnIPO2otFtuvN6Ql8vwO5gi2HVj0YeAWQrYU7QoO6KtFcL1UMKMA3C8kzI1VjqNIvqlt4gLqlrG19CxoERrCtfkYhZ6M.kbE14Wtt7Nfgj2VfScGYW9WQiBnO3cSVbVspz02Olic9ZBcvMEWZMOz4DXFcLT1Jaqg2ERQnagATtGykfrztFCzi1dxkEykkCeedTvNZMYa3LBjPhMA3so.SeqnJEED2gGtsKtVHshr1de_JaZHTai6VxF0710TBDw.z95qNToO0gbIAa.RjVWniDTO5w65GttY2KjUME4dvE6vXJ8R8JR_re7n.aIqERdLQGLAtkNLpwwT0np8TBroQ6yF8pkz901VDfxOx2DDn5vPkeBBD_HrlqLEZJb6iCQSO9xDM9Qu8irC\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9ac036554933eba8\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/akula?__cf_chl_rt_tk=pk8ZJ3W9gLc..6U3IOnAJSDJr87rJjjhMMDMJcqoQIM-1765406093-1.0.1.1-NHPfv35Crf5vopk7Hi7r6WkttBNDb0XREJTB3PSATa8\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "leakcheck": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "Stealer Logs": [
+          {
+            "available_fields": [
+              "password",
+              "username",
+              "origin"
+            ],
+            "compilation": 1,
+            "password": "gia.89an",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0,
+            "username": "niomatrix78"
+          },
+          {
+            "available_fields": [
+              "username",
+              "password",
+              "origin"
+            ],
+            "compilation": 1,
+            "password": "giannigianni2020",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0,
+            "username": "NioMatrix78"
+          },
+          {
+            "available_fields": [
+              "username",
+              "password",
+              "origin"
+            ],
+            "compilation": 1,
+            "password": "Gianni123*",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0,
+            "username": "Niomatrix78"
+          }
+        ]
+      },
+      "size": 3,
+      "took": 65
+    }
+  },
+  "hackcheck": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {},
+      "size": 0,
+      "took": 184
+    }
+  },
+  "oathnet_stealerlogs": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {},
+      "size": 0,
+      "took": 1876
+    }
+  },
+  "osintsnow": {
+    "success": true,
+    "data": {
+      "query": {
+        "value": "Niomatrix78",
+        "timestamp": "2025-12-10T22:35:03.514Z"
+      },
+      "services": {
+        "osintdog": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": true,
+            "data": {
+              "success": true,
+              "credit": "Lookup made by https://osintdog.com",
+              "search_term": "Niomatrix78",
+              "search_type": "username",
+              "results": {
+                "keyscore": {
+                  "error": "Insufficient credits. Required: 1, Available: 0. Visit https://docs.keysco.re/ for more information.",
+                  "status": "failed",
+                  "http_status": 402
+                },
+                "leakcheck": {
+                  "success": true,
+                  "quota": 999999,
+                  "found": 3,
+                  "result": [
+                    {
+                      "password": "gia.89an",
+                      "source": {
+                        "name": "Stealer Logs",
+                        "breach_date": null,
+                        "unverified": 0,
+                        "passwordless": 0,
+                        "compilation": 1
+                      },
+                      "username": "niomatrix78",
+                      "origin": [
+                        "android-app:com.roblox.client",
+                        "signup.euw.leagueoflegends.com"
+                      ],
+                      "fields": [
+                        "password",
+                        "username",
+                        "origin"
+                      ]
+                    },
+                    {
+                      "username": "NioMatrix78",
+                      "password": "giannigianni2020",
+                      "source": {
+                        "name": "Stealer Logs",
+                        "breach_date": null,
+                        "unverified": 0,
+                        "passwordless": 0,
+                        "compilation": 1
+                      },
+                      "origin": [
+                        "auth.riotgames.com",
+                        "eu.recovery.riotgames.com"
+                      ],
+                      "fields": [
+                        "username",
+                        "password",
+                        "origin"
+                      ]
+                    },
+                    {
+                      "source": {
+                        "name": "Stealer Logs",
+                        "breach_date": null,
+                        "unverified": 0,
+                        "passwordless": 0,
+                        "compilation": 1
+                      },
+                      "username": "Niomatrix78",
+                      "password": "Gianni123*",
+                      "origin": [
+                        "cliente.gdenlinea.net"
+                      ],
+                      "fields": [
+                        "username",
+                        "password",
+                        "origin"
+                      ]
+                    }
+                  ]
+                },
+                "snusbase": {
+                  "took": 73,
+                  "size": 0,
+                  "results": {}
+                },
+                "hackcheck": {
+                  "found": 0,
+                  "databases": 0,
+                  "first_seen": "",
+                  "last_seen": "",
+                  "elapsed": "97ms",
+                  "results": []
+                }
+              }
+            },
+            "results_count": 0,
+            "timestamp": "2025-12-10T22:34:54.085Z"
+          },
+          "error": null
+        },
+        "osintcat": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": false,
+            "error": "The operation was aborted due to timeout",
+            "data": {},
+            "timestamp": "2025-12-10T22:35:03.511Z"
+          },
+          "error": null
+        },
+        "snusbase": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": true,
+            "data": {
+              "took": 102,
+              "size": 0,
+              "results": {}
+            },
+            "timestamp": "2025-12-10T22:34:53.711Z"
+          },
+          "error": null
+        },
+        "seon": {
+          "success": false,
+          "rate_limited": false,
+          "data": null,
+          "error": "SEON does not support query type: username. Supported types are: email, phone, ip"
+        },
+        "keyscore": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": true,
+            "data": {
+              "Stealer Logs": [
+                {
+                  "available_fields": [
+                    "password",
+                    "username",
+                    "origin"
+                  ],
+                  "compilation": 1,
+                  "password": "gia.89an",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0,
+                  "username": "niomatrix78"
+                },
+                {
+                  "available_fields": [
+                    "username",
+                    "password",
+                    "origin"
+                  ],
+                  "compilation": 1,
+                  "password": "giannigianni2020",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0,
+                  "username": "NioMatrix78"
+                },
+                {
+                  "available_fields": [
+                    "username",
+                    "password",
+                    "origin"
+                  ],
+                  "compilation": 1,
+                  "password": "Gianni123*",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0,
+                  "username": "Niomatrix78"
+                }
+              ],
+              "ghosint.breachvip": [],
+              "stealer_logs_27_06_2025": [
+                {
+                  "login": "niomatrix78",
+                  "password": "gia.89an",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "RGlUtI9NY0ps7eW1mdYoROkaZ3iIqThRr1OIJOwe5lqdRX93aUt2TxUUz13PLlTFN5B1C0mMDPyM4BsBic8Fmg==@com.roblox.client/",
+                  "url_domain": "roblox.client",
+                  "url_full_domain": "com.roblox.client",
+                  "url_path": "/",
+                  "url_subdomain": "com"
+                }
+              ],
+              "stealer_logs_28_06_2025": [
+                {
+                  "login": "Niomatrix78",
+                  "password": "Gianni123*",
+                  "source_db": "stealer_logs_28_06_2025",
+                  "url": "cliente.gdenlinea.net/pages/login",
+                  "url_domain": "gdenlinea.net",
+                  "url_full_domain": "cliente.gdenlinea.net",
+                  "url_path": "/pages/login",
+                  "url_subdomain": "cliente"
+                }
+              ]
+            },
+            "count": 5,
+            "took": 395,
+            "source": "both",
+            "raw": {
+              "results": {
+                "Stealer Logs": [
+                  {
+                    "available_fields": [
+                      "password",
+                      "username",
+                      "origin"
+                    ],
+                    "compilation": 1,
+                    "password": "gia.89an",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0,
+                    "username": "niomatrix78"
+                  },
+                  {
+                    "available_fields": [
+                      "username",
+                      "password",
+                      "origin"
+                    ],
+                    "compilation": 1,
+                    "password": "giannigianni2020",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0,
+                    "username": "NioMatrix78"
+                  },
+                  {
+                    "available_fields": [
+                      "username",
+                      "password",
+                      "origin"
+                    ],
+                    "compilation": 1,
+                    "password": "Gianni123*",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0,
+                    "username": "Niomatrix78"
+                  }
+                ],
+                "ghosint.breachvip": [],
+                "stealer_logs_27_06_2025": [
+                  {
+                    "login": "niomatrix78",
+                    "password": "gia.89an",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "RGlUtI9NY0ps7eW1mdYoROkaZ3iIqThRr1OIJOwe5lqdRX93aUt2TxUUz13PLlTFN5B1C0mMDPyM4BsBic8Fmg==@com.roblox.client/",
+                    "url_domain": "roblox.client",
+                    "url_full_domain": "com.roblox.client",
+                    "url_path": "/",
+                    "url_subdomain": "com"
+                  }
+                ],
+                "stealer_logs_28_06_2025": [
+                  {
+                    "login": "Niomatrix78",
+                    "password": "Gianni123*",
+                    "source_db": "stealer_logs_28_06_2025",
+                    "url": "cliente.gdenlinea.net/pages/login",
+                    "url_domain": "gdenlinea.net",
+                    "url_full_domain": "cliente.gdenlinea.net",
+                    "url_path": "/pages/login",
+                    "url_subdomain": "cliente"
+                  }
+                ]
+              },
+              "size": 5,
+              "took": 395
+            }
+          },
+          "error": null
+        }
+      },
+      "summary": {
+        "totalServices": 5,
+        "successfulServices": 4,
+        "rateLimitedServices": 0,
+        "failedServices": 1,
+        "hasResults": true
+      },
+      "mode": "individual",
+      "timestamp": "2025-12-10T22:35:03.514Z"
+    }
+  },
+  "room101": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279ac036554943eba8\u0027,cH: \u0027Zmm4P4X1j2A5QK9ir_3iDTowCZ4XE.lQFpnwAM5B6uc-1765406093-1.2.1.1-Bo51GgxjiAJI.gGPJKtW1QyT.bEGcNB2IHgUdJtbLITm_EjpYqQdB_mFkKASugBL\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/room101\\\\/analyze\\\\/Niomatrix78?model=gpt-4\\u0026sources=true\\u0026use_case=investigation\\u0026__cf_chl_tk=lfwHss_qP8bgS4_DyFFZM8eJKo_7TGUlTP6WS.d6.Eo-1765406093-1.0.1.1-zHH5GhlPu5jn8f3KZNAEW_Oie5U2NyMLEPxCJcXamvo\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765406093\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/room101\\\\/analyze\\\\/Niomatrix78?model=gpt-4\\u0026sources=true\\u0026use_case=investigation\\u0026__cf_chl_f_tk=lfwHss_qP8bgS4_DyFFZM8eJKo_7TGUlTP6WS.d6.Eo-1765406093-1.0.1.1-zHH5GhlPu5jn8f3KZNAEW_Oie5U2NyMLEPxCJcXamvo\\\u0022,md: \u0027ICZnCTgOVyjFeeCP.MaXxe5xvpEyK.pyzEmeJx6kgOg-1765406093-1.2.1.1-Lih7FhLMMu8wrr8Se4WNJaM7k17nTviN5FQgzgyipF47_6NN3uJc_datzUoEs67cT9e9Jw4cKLW9JTEoMLToORUFRjIQJE7Hw3vjMYBpw8cN9vjHOAW3ndP_J14_wyl_kcHs3dnfZz5P7ClX0zQ3TrHEtP8BVKfCEZPFXbaV0__zK9nJTcCkIV90lYqwvBROxfXzPA_dHcjrnCNZPUVbKq8dgIN.WG32xM6LvKg1JilIL3q.454TY2asM2T.Z4.2k6qETxV4o36hbX2LMvfQ5gxesV9qMLflzTLUVwdPudmLDfBtwgeer1D2UF_xe3M9tNJYLkAVEsHt5iNEOgncNa9A77uo_twRuFEC5YHI7dEx2iPEsQfd8cHNdkOEY4noGn3cIocVH5Fz_87BPtvpiISy6Owvd5Lv3TG0aJQJK7wmyWNQPyjPgKyr_XgmbxqaaCnF3imrgS1pWiFHqA1LN2pp76sw8FgfOYtQSFp.enIKnXLqu8E2C1siBrYGKpAxezpxMAKoj8KRxZ3PmATWj8FckBd9oQZD6HYKFLKuQ0PdnotcZVD5FgF_u7Y6RFLQ7Lj6vOCah_8nvS9Q11UvOV7JuNp7Nb6Y5ee8pqIKd9du81Q3Oki7mRJ4kEZitYv_VFyLnfmO2kD_0Pr0TaM0gi6vDarF8xJYOZbjXf6.SVWCcLmRsx5T5XUW.iQk8PalhfV9foi0i1t5jWT0iOfaqw_QoKdE7Np_MUFWoFlPeZXunfF0YSogMn_Stlug_JhoyGXk53ox45qmuUrMIhN2QTIdUAMcMtkxNLbqNU1_zfKG.eINqVfT8kPqDW2id3VRUtSYv9SgmKAAmyWgo1O084jssDLNWp4cd31YQPPuMXAqoU21pe19o828Uc1CjQSeZn1vuza5LiRqyxOrs7t.zhhl01INhV7wz1UYHzr4Ris\u0027,mdrd: \u00278aicLh.zE6.MIE9NkL1dUt67zr5TFMUiGmhBknrCMYw-1765406093-1.2.1.1-WASl1UGt7ZZoO6aam0ibTLVVmZU6Hz_pqLq5zadmHGzOCTxyg057ESx.EvharJFLBoOwgdWmif34Tf_.O7bD0xRUfcyzRrmw5cT4BMfvxc5IRo5b5T7.0XKke9s184HKAPLdYQWpCkaJJvicrxBFqOOyi1mJ9inMGyntg.Cxs.inFA_Vit6dooq4r.UO46xicioIiDSEL7j_bBJ9bobCS6_m8j95Qfq0qeBxGDTBzD48r25zj5_A8MkI0ISE0rhoseV.i57aDQNXmXb4nIIoaYLnH.I6FeR7QY6hNt4qCin7Mkj8Yq84slpvcYmKS.vVOvy32J5f3ljoj6jJUL_uqefrpjxn9kZ2_xhGutXeG45h8L2Ln8qwmGH.tEHnMpx0vX7UUnJesDcNzMnIhUzI84OT25ZMOj9NqJxq8m7paQGIScO36FEujb41zSnw67RRXNGdiRMTGRO6i5qsoEDKzPKjWx_hAtNcGvWE1ulEzkQzjeL6TfmNDulO5kQQxOLAy6FTn6MzZ2.QDf8V6gy92JSOp4NfKeEGHnEUpz5c1Glf5yyS1lMJSTf5mRsgIGjA.md3YsfPOfS51N0jvi1oKAsOhL0lU2XXpNG_FBuWI9Tark6NYBtSssJqkashKVCVBaQ9jsh9aWYTVlYBQHPdL2BBholpriWkxcEkY.LyKvj3Q1t4mC6xe57QetK1vXVuGhJHPFDwk8iqtQ_KO2aYrolzjF5AqV.dozGQMfIoShoga33tjpqrS1wD62P5n3JGQ4h4k5gb9AI1nB5UJjV8_9z27JnjAsgYq8Nx9RmQQCtT62xvzALVF9c92JejlSaUxWTMn9TIP583nyFoSKhSvcjA25Vd.R.WUzOxSP3xHVucek2nyHGioeEWgWtYAt8GPI3qmiitgCmWe3lkcwygqfdnaLm59YjAbR1xXyn7MnaM1b9Xsgmpy46kJK5XzKJdMbuBi.PzsFl4_wn467xxmAkJlOx.li9tIpM3WPzz.AcFEu45PbqxDO7JQOxYlGH_OQb.cfB2tcYY7HAln4YGdSJgo2_4_sw_oqU_dCoRkBKfz.snhEmEvjmU1MeOa1_Bq1e6hcsT7AVszLZWGLtdokLY9ZLkAJNHxb3WECaW0IVemhz3sL2L3UqkAt8KgKhn2Sk0W2X9paNess3eCKeOXPcIVz.dcC7snuC_HZqcC1_Yg2_c0DeOLv8J5pd3kHvSPOyWRsCSU0VCh8pi17HASeCyeSUZ44MkOO22wblfleMGm7k1qypRg3zfsqC2.ybIjiEW4OjeVV3KOqWdhjLdal_OQ9rJPcDuBb0qk6gm13YwGlk5HCYZL_uizboz0O.ZShg5X4Zr6mwXmvx_7ABoZlOC53UF7jCaOGZK6kSGBiAJApWKt64dpe64ioUvDRwTeYnV1x84hpgccH9JizhyzqR_MQ8NRssQJ232W9gGzye_uJghXQzx5_UriA5lAkWKd.H9j7CySJL7Ud7PRFqi8W.BSmkzhZekMPVuhDVb5cD8WUTvBqHw9GfJK9hzToHgfQjMu5wKlWxQ8Y2ppOIfnjvQIAZxd81_5o.uMG6Z55PjQAhn6hCDI0fgbdyZ3PsenxFivxCjOhd5x72.EJDjO7n1lfWV.LcJ4HBIjgnZkUiAsPt811r7_cC.Ch6TfQL7WlhJ0A0UETxgGhtoHmvs4dQUj5d.FsWisQtFyNr330nc6QuvQiIyxV_utZvrBZ8mtwmY.fv8QOhsQ0ervgLtzCeH0azs_x7Z4muQx2wJa3vH._UEdAe3AM4syiw41AMfF7OGnAj8eMAEQ6bCxccP3J.OoM4qQtwbTQlU2jx1M8deV8c8KHMCzz9i9PPWZLk17E8VbgZ5CNQsk08iDruTCgYZbfMuv3npIbkvT91lQ3Ic0oCSA0SIy2tVmi9lNqTAzx0VX19CUrQXuxc8_GxTdRmVUYpD0LPtnOzbyO2aQjA7ykO3ABgOt6n6MIBsGE7l_DrxUCRbZa4edDNIYnr5UA\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9ac036554943eba8\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/room101\\\\/analyze\\\\/Niomatrix78?model=gpt-4\\u0026sources=true\\u0026use_case=investigation\\u0026__cf_chl_rt_tk=lfwHss_qP8bgS4_DyFFZM8eJKo_7TGUlTP6WS.d6.Eo-1765406093-1.0.1.1-zHH5GhlPu5jn8f3KZNAEW_Oie5U2NyMLEPxCJcXamvo\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "leaksight": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279ac03654783ceba8\u0027,cH: \u0027fgJv1Ra2HaUEMOqdQTxc7YrIH3WUXkA_PN65ZW2mDLA-1765406093-1.2.1.1-z9GAe5LeRaZAvV5UhufLQPdn.SzAVXZoHNOrHyHOXbYZYODVEdAz23xsUbgQXljJ\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/leaksight?__cf_chl_tk=0GiOGfFx2hivWpsC9HZM1Ws.eyP50bo_DQ4iXpFvZo4-1765406093-1.0.1.1-gA7GE_StFN7j48ShfgegWFL1JEl7T3DQVzmXbsXMjCQ\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765406093\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/leaksight?__cf_chl_f_tk=0GiOGfFx2hivWpsC9HZM1Ws.eyP50bo_DQ4iXpFvZo4-1765406093-1.0.1.1-gA7GE_StFN7j48ShfgegWFL1JEl7T3DQVzmXbsXMjCQ\\\u0022,md: \u0027btsUhQuZrSKdtHsXWH4Eopu8rXd3k7k_440D3rP2S7s-1765406093-1.2.1.1-QaPZv_X43m_.McvUsPErX3iOqBdmhbziah7QaszcAZHXWZLb6nxcd0O31dLe2aPN0DUVjBlEroXjvIDV6fqdMX2LWWrxDsQuDD0Rvp.cfRzDrvAswK7HVvDHbURRJsKfNv2D.nJQQ_Ot7BBJ7bjX7jp_2TSKdxQWc9RH_zV9ynMtrPJe7K9x9_V7gr0OQ3Bz.HIYjI7ZnMHAyDywcYJvdaMiRM.MU06GKBUwoZNCdlzf2I1jniMNvh_CCxsXP6R4qNU4L5XL0tCt7afL1jTiEAQw_htGwL5uNfT8.Rjb1m6AiiLD7ITo_m0nd7hMvVBDLeTIJ4AY1yqrjOb4CPxznJ6Q0_UlaHtemuwqn1EnRBXCDKsPSzER8o3wG4A4h.uVtvSzNRtB9vTc_LOpEugPL5ZxEz5C1M2VQU6Cpwo6LIJPQ8yIc29_HC37QGTn8L_T.60UFbwronoPSjTV60lP.1gWFddPXaEhBHa3FwhmRnaPsuYnNH3AufuY.RWn8faQPGKRLaXNsbuAJ9LST_Jt5z9SC_e9yhPeC3sXlSRg6XwSgcFIamHRcHGmk17C27TVLuaJVpPu5mkwYdI1nbXD12a3j.3GVQQnqIgikV_jWUokrPa3n_3FyNKCJ5rMdmPLI8bqDpAQjNicbjiR3yYbyFwpKBtN9gxHXcb9MpT_4v7xXHpMb8pwLipxZiWpAKU9FCEQO2Pc_4aIR.cKCdtvxxQXx0lUDcWt1DqgK3nBX6_0xA8c3UAK4ub4HODG56E6Gg4D.2lHwyDmG8ysslj16L57RAHM7.5a4YGi281I9hBvQvn6sdxvXG50AdvlDzZJIfGCysQ1DfheLcnRIA8Yiw\u0027,mdrd: \u00273XY6oTJdCMuOqx.y0QCFPLBQhquvMvsfN_CfXezFgN8-1765406093-1.2.1.1-dzmsHDATpDWBQ6ZiSYm3CClNtHQi64acg4P.IP7Dvg.O6ihIcNXc8qFAAixK2MuO5rq684PNhuK32fNTzYB7SyKn1m_dYcNqY9vRfYKCHiYIPVjPou5oTXttrQUuJUgdDW7wbFWqBF4pcp_Isn9ui2.SIaxytDQlPoGJPvDQqx65yNrnc9WBCBvL6tKpmEzCzowlh4w1pg8kuAQ7mwEcRJbOmim8Ecl0FfbkBfd84GbEOz61VeIt8jJcUZfd6o9Am82MEhkcMDndpGYRV6JgA.HKJS4uRmRAK.Ut2Pws1CXBkIcyL_FgSHx7un8Ad_BWiF6zQ9KxXl_lg0jHk8jMfNjzm6odrRhpn1NWx72Z7j8CG0F4YOZze716ENT67IDnnIDrRrDCy0p.EgrAY9a8Sw6VBzJZFRCfIGKQmPUSQ_50a377lE_.lRSw1nt1CBcyyVGe3cTQ6TDmTsPqpWx5lfYoUKljIlAvUVBXWaREN887OMZhkANMr8LJ7q44PmSj5T13_9Vc1ILTyenysONnIv9Hf49g5ME9c9Db61w4o0A_58HB_kFVqJQlYtCGZ95DBzpwjP8s2CwuasLpbXfZP4BJHG0V02Kf02BMOPEzd5xSbQUBMxBrH5wrqp5Kj0Lz_e8X1KcozJgV_2zRpYHQMzktrTxUSCrjZcXyl2tofFKciM61VZ067awVc3bs6e9ZeDEyXT0Hak1aUiAJGV6fkOerc0GJJlsJOt8YqYGHH6CniZLBQf0_4D2.DqcEaSv6b8kjZrXlVEvajAvo0Hm1A3j1XgHJ98gQ9tsHnUpwjx44uErLzJFJDmIwuXr.d5bNTXvStkH_h.sEYdagH1rrH5RJgz1hJKNlQAhVTEGgU4kFTVUIV1d4uK.VkJJANwFot_qL0cfa.EkhA_dLH0aywQp04_n6UkhBfQq6ds4qWm.eFCu3kYLup.0FhAGyHX3rCDrbiJvXpFnL2SzEynGlnLsn212VWyktxplYkuemymO4ccSTBGLfudJohRPYIuCJ_PYsqUD5OF4rfrX.3uSkne5bAuAqIPp2RaF2R4g2HTHf2LQH999KtKasPtXXmBCv_fHYxowltN6kbK5KOfVAjhWteojS5Fh7sCx85acE.QdbaE49pb7QjqYmfRr1GY9mjweU34U9JTTwUrfNCPU_lUcoad3HU_.bwPkBiMM_YfWqf3.HUIfEDulUWf0FV6kPTcCuQ7uZx0.dlZY5gi6lC0FNL53PtMRW.gA0AIaHSpndP7rz7BuqZVQnUM1F1p517Wqxy5aeORb_.bVFMUwb1LwRmaZAYvX_BgShoxhKGTi9VXWVIzAjdehD5j1nqT04vVB4tSfl29_G_H0xzLToMEBoKJPOLcUMQjxFOXGjY1jV56j4irryUUUrlT08W57xJza1CEAkaeGrJhI3Takf9k0fTau5l9_rTx3PZ2IrdjaJQtH5gQHqvQbRVzickCGgDVgYojwleEHZ8fvgOoVetceIdx3eOZfKPHTuukStRSwMYSStwv3A16HVgTzfRJ9JS_Gm.n2TaP9PPm6uOlyApuQmxoJ7h2Ld_Yf8qk5jzWNhcl0qobWW53b0MD8X9nV1bjOc0GTX8z3u3_Br5GgDlNa.BZfJV9Q51Mt2UgVqVRLO2BSG4yPsBOFq0Haj50nFvKK.il38UGephky7qOsHPS4.4xmAgCxiL_uSwWSLR5kkB.SmO4.EezfL8iu0BCk0hBhm8RiMy7L8_piEV8Ujgm_EfpKBEAjc.OzHnMZT2b1_cF1K5XfXIZyr2CFzXfJx2fbrJAQ_QnCnZQ36fV74MAKEVpgOAqZ6mdq8hJ5QSMDWtA_MLvm751Ye_Lk1XdTfTPS9sqB_0xFtWCjB9EXHBOrgGseXsn41W39JdcNPva6EORP87pCLVPvKpHz6Fa3eQPMZmHzsrU0Sa3jMnUMIp.Qu.tOq0Ic1RSTQgiHDwhX3VE5hC8zXyISjKBZETasoJ4gBglDvgjGJsV3bqWMH36RoRe0CPQpD4n_tqYdkKuvmwe0HBdR5tT8yMdHrHj7N49DJZ6QnamVH_v0nK96IK6BlwpzncE7lUzd20dz3M8dCH.OwxJlimRse9bFEMM2yStiGEaNVfH159RPNr3K_3Q\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9ac03654783ceba8\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/leaksight?__cf_chl_rt_tk=0GiOGfFx2hivWpsC9HZM1Ws.eyP50bo_DQ4iXpFvZo4-1765406093-1.0.1.1-gA7GE_StFN7j48ShfgegWFL1JEl7T3DQVzmXbsXMjCQ\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "intelvault": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279ac036547837eba8\u0027,cH: \u0027AHPJ0ORDtG2fJfpTner8tC1T1f5NPLCXJgXJwuaNDso-1765406093-1.2.1.1-xmWb2j4dcLvZ2WTOFabjCujC8S9IRiR8tN1_mTFbqNlTwcVaka89BuSyW9qHo07m\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/intelvault?__cf_chl_tk=gn4f5CwCmjwCN_7M1kT.atvuIAkmQ_e6roQGennuP2Y-1765406093-1.0.1.1-GykpcbtkMKjBWVj.XJ5ntf9tj24goOVpgTvLAV8ifwo\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765406093\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/intelvault?__cf_chl_f_tk=gn4f5CwCmjwCN_7M1kT.atvuIAkmQ_e6roQGennuP2Y-1765406093-1.0.1.1-GykpcbtkMKjBWVj.XJ5ntf9tj24goOVpgTvLAV8ifwo\\\u0022,md: \u0027LAG9PLN_frTMd3sh_UuMz9zy10nEcgvlkvKsrt3.FgI-1765406093-1.2.1.1-_NlEYwe2LBtjyf1nEc8zKwzQeuvgOHurALNZkKFVghS4J9LC_hSiWd7tAhrmbvl2RDqrEsDf4rhTWTEWDszssY5XWsy_S4eELida7aIgIq.Hd.5E_C1YmS_rR4fuICmZ1G6Kwvl.6HFhUBqwGWR6gKfEDs_OpQNDDNYCySxxr0.aK5lghm9vvh7jXW0Ug5TswF21IXecuWh_qDVp0oDq_38sFp6Af4EWaHlyDC8aGzYfhZcofpaNRMQ0ZYpVEEkJYJRgJy0xwW2s2jXVQuOP71U38w8T3LHm3fjOQTZqhHh2sZnsmJ47nBUnLjsWLi3zfgSxiyEeiaFXI3MHaA4FInrCjJGolX2CDkfSBf49K4Icez58EPlWeIYTJSnd_iKvNDcmNQ4GxsKhuCq7YraasSuRzYjN8HzwhHO7RIdwwETaw8svSoJoOIclCgVmbG965q5RGIE0AKppIHH0Lb3z7En8CbkNZ.riD82y55KleXEOj6I3Z6G6U_OvulU45qjO_XSzixIj5i7OfCLyAMIippnNdHmCTv4X4M8TNpVKVpGonwsXdDcId9NP3H5Gs828CQW7KN6S8244epmVG0f2HvFVZrHOhYeJUEjRSYTpFqHGTiu5TET5gGQpQKTD4S6_QFSFTet.5HGRCMxWLD7hrgz102b6oMhCSoFnWXn06fvluDi8w__SxclqMS0YYsZRaqoAXnxqEDXyBGpqr04oE2BcZUNb4UdReLhdcmrr3zBMgUrgDkmLtYx7x4in9EE1NmY8V2.mLh0vPoY3dAms6laTD8EtcuWk9OKjl0VmLlH27PcQkhViSH.kjOFc3Vbqb_5wzXbnkQOfaExPJmnKoQ\u0027,mdrd: \u0027TuyCp6NxYp2RD0HxARm1nIt9F4.5qpC0A.A0ir5hXaE-1765406093-1.2.1.1-MCME7t5Ykg4qvc50d6dqrlwKy9jqXfTG4ue35SS3IO905It1BnsRaBWSRLXEi1dhicpQtMTytQdr72cpymLR71KCX8Wojt17OYjXARiZVsZplyHHPkKWrhRY6nnf3_EVWUrcmF8gbREEOHgzCJ_JSUUDuVc6n9qB7ggLXaES4h7N9P2iPPYWossW4cUXkgWQ9vlzMytmek1d6jzJU8BH_RuCwu5l.fN97imRhI0v0eE.jmSOjlBwSGcdOsL75yqOkBHHztNy1e7roTk99hLkJeJ.NtQP7wfFXSYT4KDZfse4bXfCtrRyK53CEih0M1ZNjicHG7Lq_kn7butLd17x_BWrilxIOGQSraZz_1cekFapEhtz_hsJizk4rdsvD0tnjlZ5O13a3POEGDAOoJIludMwsunP6S53et41lrL0KU6jpxs.zgXlOkmJyJIZAnPG9QS7cWfo6vug1_ThZOa84NeSYtuQ2kcraH1YJTWZs6c0EAx79zmBP3kbJ59m_w0GKSDQm7vVypzh8wFqGz4igdKNkezl1xeT1xlimSyQjFkgCz.99WEV5YYbHAiZbWf4fRhqm7yarJy985GkwgS5P47ihjCa4KytWXtELib5L.FgK_8dk7KPON6aVHYjSS3AggI9vxMyjXjMIpvqAqCgOorQwcFrhxzEc3xQKZqqfhm8iWAd3q12jLTNYJwM33NOEnBdG3aLy7NRbaZXRThZa83hIC9.axne2JaB_dNgNOH6llRhj96OUVmEPPJ30CQ6j8_GCfyKRhUuMIuuu_PqT.vU3st4JDBCaNusLa25rpKJhxohvsfIEqAdWCO1tc9w3GlGPLRO9YgtTD9GNwfpO4o7GM5YqKHtNsfHBFgoLXeGTAAeA0HM08qNh2HPzgJ0A4H_LpiUqsDu5RJLxoVCyAo89Q_hgafB09HzZcoNPctIr6AapBjI84WgFO_7IGhbtLI5RickTWpfamz3jhStpDxqd6DL9SY6CoNJOWfSb55x.FoZZCdVV_spvJ_daDl47JzVyEG.zyltj_fCaROXEuNk_ZszGmEi4XR2BPHvrWBwS04Y774HlhaIOmdUNGvzXFlRuo1r2qBsUBE3S0iEhOM_u1kAg_Re9dncdidHCX2of3uRM826Hy2rtiGZe8CGziJRUS7.ciDaXVfvXMpdAu23k5.KdqfKsTHFSPsBeOqpOHSQ6T_SULhV.M7RHRWQAaTPu4oJJnHg2MhZKwDvmAChro3cc2apG461JC7nEmd3Fd39AkM2QXbvAssCwEIn_pX0.Yz2dADFLGtXjBKZXri2chQVp062scWEx5XQVX9BtElcICAg0fbXRsuTgWTDv5Wz.DUzHm3jAWtiSt_ihDQXOX9OCbDP9ExVRvKH1vXztnVqm92iUj.KssRcJUYkRP_48CNgyJO6Thp04MQQ6lN_zkSZAfiKo2CR7FDnhn5VgcSr6ItVIHKMZ9hKAzbF4TzBX1Zix0ddxh8iCPQQFMOKhkm48qA7HA7pYHab0vV5zoSJupZ6WZGz3xfnuBYX.E5rv0JHr6k6N8up5dfXD7XQPElWT6I2mF7nLdMRL9tDgNk4fbWLs18TE3.476ha_6F_H6ZAFnfvg93kqcjhC7qgyKAh_a4mtJLJAv7Jp327MgLP1zmn_cLsif.CxSs84041bMUICrWOMg8loQgOOsmn5TJCAw99_4SbBQydptd_kXItrhoDCltNo2z1HcaBfdBiTvCD2ahpg3tIkUZ6z9c24M1yx5aaXMP1nL5.GhnXQ0ackSe8TgF2N.IdDF9iLlq_CBJL_kCWExRc7FcaGA8_cgJ7YxK.H1A7cpv4b_bwwyt0oNrz_cVfiJElPqV5khCjDYjYrc47Bec_ifdR9rxErC0WCMiYU8yRB5N9dmVEhgPCj_AWqYS5Ht2j4Lir49pGZRFQz7IfEa57xNrKiTPoNeC_kFUst0yNU.797bIhFnSm5TjdN_07psSnOb4F.S3_Be3dgrftgE_yz9htEDlkHiEQRY.E894Z8Dt6JBuBuuDufyzdjF6TAyMG07yQ8.Jf1rbYpe5mphqtoqG.Q_Z8QdsQDXjbxhJqmXdNMFt_HIE1C1nKERUTYwVq.Ooi_dzwnLo85wdrSvo5sPT6Dxkuh8m2oSN6p0KJcGHTVSB.PlyxK33OQSmg5lm4JRWrkYgvtpjnlIGO3cE2Rf3seYshLfetUgFdv4JaaLNlnchawJ9UPKJxGlUz0oD3BKhkhj_KmhnsqG3bfZBm3SfzRCDtz2UeC0z6neQ5vjj6o.18yQLkCQHIw9A4FrQ5Jlv8PNqh3Qx6P70igl4mR2MjFqQDd1SoMGQJgEo3wB8l5HBEQYPeLVUNV2B415HxR44EhJVvFqDKaO4YZeWYUoSi43DOPkgNvNqkZE5DohkKOarn8UlxSC8CZOtN507wryiWV7LpcJFYjNygMT7L0P54Z_qFOkH.AJYNcXln290WZtUJnCZ5PchDclsPu9hyiqPv4vKhl7tt0vPx.K7C2EmqBIKec9qACyUvuP3geCPAUzpv9IwYWFvIGBqpTzJBtnzj7W5WdRHxxiD49gcqp6ijNoNpghpVFkZuQUwPCEdh97ZEudYvJkCFtLSgw7fjzXH9Z6DNuLTNHin_pSWFdgH1xydxBxOkx4B5wBFIa9k6kgdTD2rjYPHc1lt4G5e8lVTcsD.pN9Z9GbFzS5d9igX40E7DI88ZC2_wT2SIrkUNdX7KGkl3.yfzA_plGljmfESnhzt7NCwYwGebdcOZ6RDkow5iNmVL.MV.O4JpC8BbfIMfaLZzZEAWdvpOYOQwnuYPjXhP1cTp1cdSs9yD0dIVPOKgYumX1daq2Zbi8r7K2Gj8oFguAcUjP0yudCuxijlXzlSk86sy1XKUmZBi3UJRx1PVXP9V3LMopPUQ2YnIfkj1QsXdJbBPKTkb6Y0Fq6clr9dU1aAp1qk3UtTAJuru6IHf66iJ.d9gtbRaVx0z8zVJDCADGAEhymMniUdmTtPF5Ir5hRbjNTUgL6apBzWbkzdCVLDYniO1mlt5lrIJ7n74nc_HVe8XUxPJddKKVmXbO8d.5r.oJzM291nE3fH0uk.XXvyfnEi2E8URhONOIhksFayGDKUM1PFs5ebeR0..kBoqvz_vdwlwA6mQgILahq55FDHDGegjJl96VpRlxlFoJLVEIm0E8Yoy8q.V0.j8me6gxvyqf7r1Qm1UT2Hb7N8f3QbS_FVWEndPM5X3BK8uZ.p.APkjRvFNCDFsRl3H1V6KuntoC5evH6NxwL.nPapd4b8Xs9rG4iO4qRGQPfeIZcyfg1zahl.AJKx1kOrO3EuYIEe1rFDvqKgH.5lB0T5ilzB7.ito5UVWiaTqQMhY9.aXFjplZsYFoJanqEtC6ZA7lsXELwl230UPUYK.kUqqHMLCdXiDN9y2.qjwGZ91eYLT5SM0zGtFLgDcbGohZT7e08hWRi_pS9nuse2EjMkyUmHqnnkDyC_Ea7SsPrHbSWsv7MlSqKKAjhm82bljQtglQp32YtkCnHhF8exlcoycZ4cWHYWB_aH.dmPcVGD7KB6d5ptK_w0RR6nAIuxbmzzsFE5jx2hnNDNalTWZo3kVjX0KcEUH8KLLtd18j7e62wlxnfHNBYDB_j1lXB9C8sf2Lh56nr6GyOjmukAd24cRBy8k4ziZ0gOftIZNsT39t7.GQNea8aPxgQ1NknLZ3DZ1ZBDuQu9xAskrp1Q7rKmVIbUxKi6aqPWKpPgUPTDUJrJufwpxocL8uXMFjnFwV8yWYLTpwPoucXBZPPHQhCuw7lWFdl58u1zQnspaiq1kfcWsPtwR7UcLmnKc2U500TBDX4Ao9ByFq0fNPgkLFlKEpeHKzrfgxGEOzeu3h.oBWe_Z9PecoV2b0iS_3NDA94bjKG7x3Mo36IS.o4Yepgv4jkExgmOJ40Wq.RRM9LkiaW0jVrdcsYT4_X8M3INKmAtOX6zAYs3Zlb6nJOR.MEvW_Cn84iQyKnbP0Pp57..ea2mEVacMbgk3kdtpjqNhWQjbIwJoPeuKqP9D9OXb5t_YQxfQyOezE5QozKNtNdcFjwTqGpjKQHaJ_AB0BEhfB2GOI7tXWPe8IIqTsleh04vrzmuA6ShQqBxc4DG.V5mRDTxbPv5.YIUUuGhvAcNp7qw9Ud20NyKhEGF6z8YwcGX2crsJ7VHHZ3.ZgMgscWs4yzts37IqXs.rPmyfhYRGGmc_WvK4bB_bL47I8URM3Q\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9ac036547837eba8\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/intelvault?__cf_chl_rt_tk=gn4f5CwCmjwCN_7M1kT.atvuIAkmQ_e6roQGennuP2Y-1765406093-1.0.1.1-GykpcbtkMKjBWVj.XJ5ntf9tj24goOVpgTvLAV8ifwo\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "xkeyscore": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "stealer_logs_27_06_2025": [
+          {
+            "login": "niomatrix78",
+            "password": "gia.89an",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "RGlUtI9NY0ps7eW1mdYoROkaZ3iIqThRr1OIJOwe5lqdRX93aUt2TxUUz13PLlTFN5B1C0mMDPyM4BsBic8Fmg==@com.roblox.client/",
+            "url_domain": "roblox.client",
+            "url_full_domain": "com.roblox.client",
+            "url_path": "/",
+            "url_subdomain": "com"
+          }
+        ],
+        "stealer_logs_28_06_2025": [
+          {
+            "login": "Niomatrix78",
+            "password": "Gianni123*",
+            "source_db": "stealer_logs_28_06_2025",
+            "url": "cliente.gdenlinea.net/pages/login",
+            "url_domain": "gdenlinea.net",
+            "url_full_domain": "cliente.gdenlinea.net",
+            "url_path": "/pages/login",
+            "url_subdomain": "cliente"
+          }
+        ]
+      },
+      "size": 2,
+      "took": 201
+    }
+  },
+  "oathnet_breaches": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {},
+      "size": 0,
+      "took": 1902
+    }
+  },
+  "breachbase": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279ac036553930eba8\u0027,cH: \u00274i7I7Zv56LY0NC3wwwCRQ8tKtnjyJsKniCwjBYg9ZIA-1765406093-1.2.1.1-GwsuW6YDh35Z2MINmXlpUngbKJaK51hTE5LQ.lgVzceWT9p35tQEzG8bYlmroKcD\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/breachbase?__cf_chl_tk=WDWmzzmsahfgFtjSZCH.Y6WDUqHP5mmFoBlhA9QTntg-1765406093-1.0.1.1-JVnHubB5NbI7XMQe0wgsaHWGCeANvt3sjBDCYuqtb0I\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765406093\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/breachbase?__cf_chl_f_tk=WDWmzzmsahfgFtjSZCH.Y6WDUqHP5mmFoBlhA9QTntg-1765406093-1.0.1.1-JVnHubB5NbI7XMQe0wgsaHWGCeANvt3sjBDCYuqtb0I\\\u0022,md: \u0027a6BepQ0BPR0.A7NQQWotBmPkwYJH5VkZJuztticCh10-1765406093-1.2.1.1-X_xMwGnR62OKYoQRtAVB574MD._AyeIqs34Bhks4tZFtNIUMiiyMMAK5H8xMQaTzaTzGwv54y15xZPtn9v79pRLsQsFRxRK8B1KSGSBA6se2q17pPx9s7pV2pFcVilYRiy5f1A.IxyEulSsmVhoH_4zDjiVSCIq_lLq33iGGD9OkuTw7H0w5_P_tyQ.kdNCvTjOXBp_92btPulaOnfUGSzREqe72pLTIcuLzis9cekd.P8JDielrRFsYMsYohjK3sKcy9xgIIwoyM0tDP7R7tVaN787jRmJZI.nUvYFrI.GAnOyR6RkdTvwdBKOscPcFIcxUzrz7uakV8mq3NcKyImS65fUTIc.eb64gTe1SeSAqcSRxPk7LNxzBQ7hCAsBp.qBIpTWiYi8pWXPsAl0.8aMk6eF_XwvCy9w4WMTcykc_OpCpKomwQSAxeZUBT7QY4XlFIV6EeYz_AIwRx32ItZyBe2_IUTnP74euW8Mj154HGSNS3V8FXO._NMkFQx7_CwY7chraYl.nuXkH.jHs7pBDBo8NHCYYp7hShuwDBK1QWmbiMb1NgqnBTHmw8Ho9cnp10ZLuUKJ4Abd3AGjbVAaU0G7GvmFNuAXgkB4W9mowALI89JZojSVhoDIiQIPZOFCO8rOnvjyioe1PSgmp8_.RP8n2TbTWtP_P3pMrCAZ5zPx43SItK1mj9AhpvHGfMoeF6GeRuQVaoTYph2p50pq.3n9UKgUfzPGf_nMYRdbi5oHF9L9eIarU3eAvOzwcc0C4aO6yH5scfGjYJIKCwYmA1Gb6ngSw1xN7nOPxJpdbU3J._D4_VvIE1db7sR.FRwCE3RmAgEJUBbathSCHuA\u0027,mdrd: \u0027tRDwsX2wRDrvqHXVMJq9P6wUTnc3rZPXxpDbFv.UuwQ-1765406093-1.2.1.1-7M9q.Mq5kG0L4i6CHdXyHFNMVkpfTSEhqE7SPg7Em0ucMD_gjG.v3eb0s9Mvwy1H_FzJqo41S8ve37IX8uT5vn3dSbCz7EolmgGVETpSi0xaJbQrva7L2t.Iahz9qvUTr0zyloVwXwVGDQA7ZANSwy4oyydYOzObvGNSA.y6B5nJZZbrls1KS4FpKT1jdcZUUEmw.GG35sao2nCDC2jk.WzB4rZ7gEKKfuQbL1mfNdnZkqrCoytycXNsUR2LmfcAk5T_86yRrT.UvmNbGGisdQtbZlTtgFccZ1fpaxhSGKTmn.EoyBJUJUBRlcG46.oQRvSMyfSLwtgcbhUIYbnj860i3X2mWD31foayTIOf.0ARZLx1ICOFFP82wnBi8NpBeFBivVRq6S8BwUJksKdvIyDUVB.CpzM6L6Ol96I6oL7TFMVTxKPOm2tUVq95pbr8r3d6UG9x80Z_Q8rwLYkvzWLJY_Kjzhq_OK.HAwqCYo31Pvnze7pqY8TL7NjwQXFrp8DhXNBUwuYm4.zrgjA.9Gfyp_28HQURj4Q2a69yqabzViNOPxYmyJJ6yrz9Puf_rgSAneZPEGAD2UvWejVgfnQaQkRt2pLtTBqC63xxzOEY0GKuyWXbldLK_9txNgRD2bFvh4JUjsBz8eAgMAZ4rYqj4ZWP1bS5G1Pk_zN8r7aJqM58QurKAAmMETflu4g0_Et.LLIYxP9El_133AZk3uG2hRiLQc6k3WWI31kcHrBGk2mkOnPCgwgrRQgTmLcGWt4VJwol8Yi_ZWzP3i..IH3zq3B.130fwD0dhV_trvVdW4fVqQJUQztMqzG2sYLFpeSrTSdASgqiWUzNLJtqB8Rf2So_dUpmbvCdLNLfN8PS64.IhRWe21wV8OKdH3XfedoT4zxWF_KYiKQOms7Tzgv0PPaukVwTMdfrA5HCV0UUm2Qc4xH7k6OXHt7eVfzqdDfCBk5eGUEvooNjekgcquIMNHxY7ZS31Rmizuj_3zCPmc24CVnDXD9zMSHKHBtBosGCAWwwlqhvnNjyGdWPLna.o7qb2gG8OpdfpwLAPUrlAlob9JepbX1_OFHhsIiVKvCAadk4oJf96dpOXKqyGfz15RZPRTeL1zG7TyfrsOW4rdw9NEByC5bSqiyApUU_oX7UZ76Rj2uULPgFPevSx_A.FVS1SQ4ElgSULVm6TtWFdo_yUlkFah_Zf2MqmeisrKoiTGMGoGIJ3SZXo47ynGGZ60gmn2QE2hnsofXU1Ei8D.em_5kcDQTF8U.kcrjaO.y7Y60MWpkh9v.R1k6044aOScjUOJ4t3pDGqgQMI.FagI8TZAumxEwqdKgE20rkniybyHjL3B0d1oYT9aG5QGNWBteiZH5mBeawdICpqjs0toM_pl6dTWzSMez2LtbbIa5qeqlKllWLaODp_tlA5fjesG1lQuhQu6DY4r5kOo5dVjGozjbPSruoAE6IVHrxmoB3X1WQIaReGctUn_u8fasi511CnBnBjBOuv4KC9xn9pd9TsazgVEBdxeIQ4L6H0_O6fpEMcmmjMlRiXmpuW1Dvtvp_chVUa4.7rTGTsjrklay3nMVBRak6rwuG9KGSlNxOiLQF.wES_MDJ81G2z1W2j1zOKNLTssyDL9LoOclq8Y9t5vckSPZDwlDW2Y4Kk5RiMe00dh8uGPul3BEaPQ2h_AUB8hmxAUiGyA_ZmzzHdAcXuh15cmVuzmoMRchnCKjdOE._Zuln_1kCNOgTQZerQ5clJt9JiO8fnvVVGqB64SY1J0v2R0kk01I9RHiCOVlPTGYKTRyyyflX2lWJKcd0GlpoakmJpatcim.0cxhn6EhOpHmuoqhRQLLcsfJviw9wIkkRWw8NKUHhaYMeKkVtxczkoF2f8vqMMY7t8mZqIetzMPAsYej65YjadaVBj8dnSIvc2mM4p08FBWXzHUjDMQDhSlliZb2IiJdixWW55MN.7lzgc_Bk9CInTF2okueJPMOwxR2o_jSTP8HEDD8jbM0oLAX6ocVJW12q2yP82WfLV9N6B.jsKXALaSXqW5ni6U6WZDGeCRJKXSlJp_0mb9uFSVfiOiEDzGAZ07miomUJMimTPD7VWowkLChN\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9ac036553930eba8\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/breachbase?__cf_chl_rt_tk=WDWmzzmsahfgFtjSZCH.Y6WDUqHP5mmFoBlhA9QTntg-1765406093-1.0.1.1-JVnHubB5NbI7XMQe0wgsaHWGCeANvt3sjBDCYuqtb0I\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "inf0sec_leaks": {
+    "success": true,
+    "data": {
+      "success": true,
+      "credit": "Lookup made by https://osintdog.com",
+      "service": "INF0SEC Leaks",
+      "results": {
+        "success": true,
+        "time_taken": "0.32s",
+        "count": 0,
+        "results": []
+      }
+    },
+    "results_count": 0,
+    "timestamp": "2025-12-10T22:34:53.998Z"
+  },
+  "crowsint": {
+    "success": true,
+    "data": {
+      "query": "Niomatrix78",
+      "searchType": "username",
+      "username": "Niomatrix78",
+      "ipAddress": "N/A",
+      "country": "N/A",
+      "city": "N/A",
+      "isp": "N/A",
+      "emails": [],
+      "passwords": [],
+      "sources": [],
+      "allIPs": [],
+      "totalBreaches": 0,
+      "ipCount": 0
+    },
+    "timestamp": "2025-12-10T22:34:53.552Z"
+  },
+  "inf0sec": {
+    "success": true,
+    "data": {
+      "success": true,
+      "credit": "Lookup made by https://osintdog.com",
+      "service": "INF0SEC Username",
+      "results": {
+        "success": true,
+        "time_taken": "0.15s",
+        "count": 0,
+        "results": {
+          "github": []
+        }
+      }
+    },
+    "results_count": 0,
+    "timestamp": "2025-12-10T22:34:53.844Z"
+  }
+}

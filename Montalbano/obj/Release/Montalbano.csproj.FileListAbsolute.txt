@@ -1,0 +1,20 @@
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano\bin\Release\Montalbano.exe.config
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano\bin\Release\Montalbano.exe
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano\bin\Release\Montalbano.pdb
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano\obj\Release\Montalbano.csproj.AssemblyReference.cache
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano\obj\Release\Montalbano.csproj.CoreCompileInputs.cache
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano\obj\Release\Montalbano.exe
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano\obj\Release\Montalbano.pdb
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano\bin\Release\websocket-sharp.dll
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano\bin\Release\websocket-sharp.xml
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano\obj\Release\Montalbano.csproj.Up2Date
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano\obj\Release\MainForm.resources
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano\obj\Release\Montalbano.csproj.GenerateResource.cache
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano\bin\Release\Guna.UI2.dll
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano\bin\Release\MetroSuite 2.0.dll
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano\bin\Release\FastColoredTextBox.dll
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano\bin\Release\FastColoredTextBox.xml
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano\bin\Release\Newtonsoft.Json.dll
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano\bin\Release\Newtonsoft.Json.xml
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano\obj\Release\Montalbano.Properties.Resources.resources
+C:\Users\nmjuk\Desktop\Computer\GitHub Repositories\Montalbano\Montalbano\obj\Release\Montalbano.exe.config

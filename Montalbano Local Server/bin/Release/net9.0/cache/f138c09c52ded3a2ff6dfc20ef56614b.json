@@ -1,0 +1,1931 @@
+{
+  "leakosint": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022LeakOSINT API error (400). Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "breachvip": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "ghosint.breachvip": [
+          {
+            "_breach_date": "2019-02-01T00:00:00Z",
+            "categories": [
+              "marketing"
+            ],
+            "domain": "enjoyhosting.net",
+            "email": "billing@enjoyhosting.net",
+            "source": "Verifications.io"
+          },
+          {
+            "_breach_date": "2019-02-01T00:00:00Z",
+            "categories": [
+              "marketing"
+            ],
+            "domain": "enjoyhosting.net",
+            "email": "billing@enjoyhosting.net",
+            "source": "Verifications.io"
+          }
+        ]
+      },
+      "size": 2,
+      "took": 2549
+    }
+  },
+  "xkeyscore_old": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022elasticsearch error: map[error:map[index:leaks index_uuid:_na_ reason:no such index [leaks] resource.id:leaks resource.type:index_or_alias root_cause:[map[index:leaks index_uuid:_na_ reason:no such index [leaks] resource.id:leaks resource.type:index_or_alias type:index_not_found_exception]] type:index_not_found_exception] status:404]. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "akula": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279a9c8332bd4a45f1\u0027,cH: \u0027z_s2v51p9YhPGuPlF0RVAMgkohU_VarEh1iqvzy3aiA-1765031754-1.2.1.1-5SlByFdFZ1aFE5WekEwUUJ06TL.FNeJQNJXoKZf25rm_ETHcSJzikz2m18CFnNSF\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/akula?__cf_chl_tk=TxisYZUru8MBM_B7r9jJGXDNFkyNF4HQ7YSemlfKJ74-1765031754-1.0.1.1-2pzxH02own_IV3UTRvI6GDzuKgGWnCGOXOdesoXodU4\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765031754\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/akula?__cf_chl_f_tk=TxisYZUru8MBM_B7r9jJGXDNFkyNF4HQ7YSemlfKJ74-1765031754-1.0.1.1-2pzxH02own_IV3UTRvI6GDzuKgGWnCGOXOdesoXodU4\\\u0022,md: \u0027Kl.p3xXZpX8nEzZHyAM7b4ItSw.kmMwi5XrywO_oV4k-1765031754-1.2.1.1-BluPqqRUiVgDeS0ta35KgQzZPgDZT9m7ojaNABe.XsVPJ2wt69T0dBsE9led3Z2JEGXu0BHCvZ9HYM9i76oV3EXap1z_bgRNesPiO_jysJ5BOXKgS4wfjwUO5aY5eki_ObtrDfFDFP9WRLbAk87iWjdXIOuk5KMyWjfsnyZZMvpWZrpl5JS1qR9yBFnlB9NEi_NmlETXQEX_uc9Zgu36Yuto790ZXPqy8cvp0EtwwaGxhTZyUaTEzmChq6mK1dRdjw7lqi5aKiowc.Yf2vNR_3bUf1gQMXUbIYdLs1ZOdVe.4jBNGPXJkFlCnfxZSg_gK1F__HMG33lHUXGQXFSpbFzUJwiUX32uf96MgSNVYA3aWwUVpYWaNrIlBEXIsNDC85mA0hdBRkiuEZUlDaPjqtw_Qw_ndNtimYHmGD81em5XhHCY1r6itULsJppDO1tx3NTLTCWA3R2gtH7X1L07XUuKJnIxC6_IeReoSNKhs.8Si6OhH4h0TUbUsttNj.LMaJRPw4dGoaYJ4sPCh9xxvz79Elkzddx2RRmPfyfgsuKJrEQfQuThthRAX6ucgbYCw4DKt1itTuxB6oAjCDDqpGjP9c92xkKnDTHrNaMFjSZBHvvPMdZ_Ldi1iSyKCgseSx.iDF4Y3mZ3wtvHX9qpM98JHCggblTqR0XBiHCdLnT8BEmvlH4G1R26nKfA0VMi90ATPONRqJieai923GK3b.BFZ57WCsWnb5CapXB.x72A0LCYpco45NiLsXyrXEavGHUFfOa_ZGuzKBswtB1msiP5TIVR0UKY11ihlbld_1ZojUWiRTcKbR0g3qC_Yz7fqtqJw36GAygsL6yUg7l_OQ\u0027,mdrd: \u0027AbUFpzgGg7.Fph8qSQ1.T5B0nPcsj5JZmkU0CuvqYto-1765031754-1.2.1.1-dIhKzmlB0AZQBZvo.7rmczd3ng2fu5W2.b8e0FXplMxA85MpiI3sxUd1ArU97bAoBiZEA5tNBnJgUiJZcSQyPpDl.VEj.4HbkcthzLmGgaWvQvOOpiU9aSGxsom5fIEmAVZlxVjJ.SAeZpEjbaaA4HrRN4ylNud9f9FbPpogTO.0pOXWnDvGekZsZLktYHNHcp2QzUZu6TbfIX2XTIkxWO7i4lS370W53R1Yh8.AsuBEpu2SUmVCI.J7d7x8EBRPp6yttS47T8Adznozv8adKiQUzc16z3nA9NpDa1qTZzvI2y4_bV1B64_QUW_f8VF9kbhPV_evAHrzYUDHDTUDztYaM.pWO1b_.BnrOqvNGp7rUd7dwgIKetSnDURm2jE_K5.aIbxiqCikJGELh1_ioIAVdukKOVVIGT1Y69nO4LWA2s3NWDPZdaeHz9YfIkohrV3887Z.TBPz7MS8K3ykrpZITocdAswjbnsIVjR5oiXD1_jwF4qEOPlFZYvBwNIe33vUxalAh1mdVBGeXtuXvRgprBjpqZit.I3rDKakYuvoHFZsO7bS6H2PP_lb8gi70Z7gkKPxEI1kFR6p6DL3KdqkZCAKJFCQjr7YkCIbEOFfrw4mZsnq_xq.VPFkHQIN5jwpdqVThmfUrO9djOC0IVg2IEHtbLFSZoQWvwqOtf6N1xm7CIujHVRpxec9DA_gFeq6Rv0C7PzBef6lkSzwzYbFcat0IQqAzH8qKpxtkZTLLJEKzRVqth28y1lhZ9uYPMcEBAgP5D4OT7YowfCHY2B36X_qEgwQ7yIvYdwqEbWBbEl4HVu0cyBJU9XJxXwtYlivZYWU8roKTvfiomFReHz0YPHJlVmgzbqearfropDhp7BsUEgx7uVF4Dssr4JNqwXzPjoeksx.YE.pWL0C8Xx7VpXuC90Pb3fyorOG_dpvRakZ4ZADEtqZOwsHKxMVof5FGlfdAYroUWATxGfdSOAJOGpzWnAYlyXXu7zUq4GrPIj1b02efAmVbRTKHcsBGoUwkSvlz.SlF6Cpc7ydphsxLIhafU8BMJXf7Dw013QX6HRIjWd1yDy3YecPiuNG5Unv07bQpbK6xCG7CuHykUPU0XO9P72r1NQeSNpH2egkUgsyYEkzMAp45EPY8ymnq9sidxeN1SLXQQYE3upii_WhSI9FWepKUy8AfQmf7fjYUUSY8rDXHWW4krfRfG6Ht6k3XUwj5DnVpCMB96zxR0svmam07mKkyPjCH6oojd_SlkJaOjSXKxhTozrVF4F9q3soAvs81XavqX4XZbdKgf0cOE76eUchsZPnfHOKNDVou1CcxQTWQprCmPB4PyEgZoXcEi2.MO3MR.XxwyYgXTm6sYhKklz.1AYi5359F0a7tzGLhVbnXQ98Qa.Nv9nqE4O_z3JC63l8mB3FzA7Y0VIwBiYSkedK1jJlJDOfzbkhdNE1yO5pcI.EOlrrGrYxhs.lEy5_LWOgiW5xirNfUP8OUtOvOsbRm8gWAmm25vaxYUhPD40hGxeNtznXgD5isK17oEum32QjrQ_I1SLVOWZhz96HKLvTMi7DleUylSyCKUn4rQ_GD5uYYeKABVi9vPT9VqnjEP8dCzHdZJRm5zqFkjbcs0q9XyMLSJtXh7wITru86Dvpad52K1PqgDcHVKO27Yx4wl5SdJJMoE7Rrf8v3H6oHdzQ7oGJ54ev64fY8fJGxnxkD_aNWUymn5EP.oHV_JCUsflyvMhIQPss7E2NGgCXoyF3r84tJ4KYm98JMkdyMa9EfPWaG4ysf4kGNV_jFY1YpWeyvsqBtQSCqR_YJTtm7xuPz_nWtyrFbqls.bOj_VviWHo3nZqhpDqEpu9wZ1Ao5dzIox9GGhHQk6iylJQ8H6mGLfDips7UZrlDOZlFvq4MiAV7SwyGi37JIHGM.eEtU1nkHL4l3PQBoNPwmcutxzSPT2B1H4PKmZBBn8xLrn4FrmYjvx6p.kB2_vZxdR8Gb8DyTW8L_c4Omyvoe0iuo9k5AG8.jCdN3YuROI4p8yWbItIAM1aOqcaakbyGn7A9L_DcS8AQGkxl9WeF2acEg0pfyt3OFlOaq2WrGGXlSH084k16A_wooLCGKa3N9ImOqXL9ZJn6Wkt_dg\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9a9c8332bd4a45f1\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/akula?__cf_chl_rt_tk=TxisYZUru8MBM_B7r9jJGXDNFkyNF4HQ7YSemlfKJ74-1765031754-1.0.1.1-2pzxH02own_IV3UTRvI6GDzuKgGWnCGOXOdesoXodU4\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "leakcheck": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "Onebip.com": [
+          {
+            "available_fields": [
+              "password",
+              "email"
+            ],
+            "breach_date": "2017-09",
+            "compilation": 0,
+            "email": "billing@enjoyhosting.net",
+            "password": "Matteo1990",
+            "passwordless": 0,
+            "source_db": "Onebip.com",
+            "unverified": 0
+          }
+        ],
+        "Stealer Logs": [
+          {
+            "available_fields": [
+              "password",
+              "origin",
+              "email"
+            ],
+            "compilation": 1,
+            "email": "billing@enjoyhosting.net",
+            "password": "Matteo90!",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0
+          },
+          {
+            "available_fields": [
+              "password",
+              "origin",
+              "email"
+            ],
+            "compilation": 1,
+            "email": "billing@enjoyhosting.net",
+            "password": "8oshvssw0",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0
+          },
+          {
+            "available_fields": [
+              "password",
+              "origin",
+              "email"
+            ],
+            "compilation": 1,
+            "email": "billing@enjoyhosting.net",
+            "password": "matteo90",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0
+          },
+          {
+            "available_fields": [
+              "password",
+              "origin",
+              "email"
+            ],
+            "compilation": 1,
+            "email": "billing@enjoyhosting.net",
+            "password": "gmouXgfkt",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0
+          }
+        ],
+        "WHMCS.com": [
+          {
+            "available_fields": [
+              "password",
+              "address",
+              "city",
+              "company_name",
+              "country",
+              "first_name",
+              "last_name",
+              "phone",
+              "state",
+              "zip",
+              "email"
+            ],
+            "breach_date": "2012-05",
+            "compilation": 0,
+            "email": "billing@enjoyhosting.net",
+            "password": "x0335x",
+            "passwordless": 0,
+            "source_db": "WHMCS.com",
+            "unverified": 0
+          }
+        ]
+      },
+      "size": 6,
+      "took": 587
+    }
+  },
+  "hackcheck": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "onebip.com": [
+          {
+            "email": "billing@enjoyhosting.net",
+            "id": "hcTBNfnpBE6eeFqYsWE5_onebip.com",
+            "password": "Matteo1990",
+            "source": {
+              "date": "2017-09",
+              "name": "onebip.com"
+            }
+          }
+        ]
+      },
+      "size": 1,
+      "took": 584
+    }
+  },
+  "oathnet_stealerlogs": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "stealer_logs": [
+          {
+            "LOG": "my.onebip.com/login:billing@enjoyhosting.net:8oshvssw0",
+            "_version_": 1845706955570544600,
+            "domain": [
+              "enjoyhosting.net",
+              "onebip.com"
+            ],
+            "email": [
+              "billing@enjoyhosting.net"
+            ],
+            "id": "06533b37aa0a20e8",
+            "path": [
+              "/login"
+            ],
+            "subdomain": [
+              "my.onebip.com"
+            ]
+          },
+          {
+            "LOG": "http://www.enjoyhosting.net/roundcube/|billing@enjoyhosting.net|Matteo90!",
+            "_version_": 1845650140641099800,
+            "domain": [
+              "enjoyhosting.net"
+            ],
+            "email": [
+              "billing@enjoyhosting.net"
+            ],
+            "id": "0f24971f41a5d645",
+            "path": [
+              "/roundcube"
+            ],
+            "subdomain": [
+              "www.enjoyhosting.net"
+            ]
+          },
+          {
+            "LOG": "https://www.whmcs.com/members/clientarea.php|billing@enjoyhosting.net|Matteo90!",
+            "_version_": 1845672401534189600,
+            "domain": [
+              "whmcs.com",
+              "enjoyhosting.net"
+            ],
+            "email": [
+              "billing@enjoyhosting.net"
+            ],
+            "id": "357004e9761f546b",
+            "path": [
+              "/members/clientarea.php"
+            ],
+            "subdomain": [
+              "www.whmcs.com"
+            ]
+          },
+          {
+            "LOG": "http://my.onebip.com/login|billing@enjoyhosting.net|8oshvssw0",
+            "_version_": 1845713236580630500,
+            "domain": [
+              "onebip.com",
+              "enjoyhosting.net"
+            ],
+            "email": [
+              "billing@enjoyhosting.net"
+            ],
+            "id": "4f270812dea4dd22",
+            "path": [
+              "/login"
+            ],
+            "subdomain": [
+              "my.onebip.com"
+            ]
+          },
+          {
+            "LOG": "http://mail.enjoyhosting.net/roundcube/|billing@enjoyhosting.net|Matteo90!",
+            "_version_": 1845669935962914800,
+            "domain": [
+              "enjoyhosting.net"
+            ],
+            "email": [
+              "billing@enjoyhosting.net"
+            ],
+            "id": "8dbed01d3aeee191",
+            "path": [
+              "/roundcube"
+            ],
+            "subdomain": [
+              "mail.enjoyhosting.net"
+            ]
+          },
+          {
+            "LOG": "https://my.onebip.com/login|billing@enjoyhosting.net|matteo90",
+            "_version_": 1845678031417376800,
+            "domain": [
+              "onebip.com",
+              "enjoyhosting.net"
+            ],
+            "email": [
+              "billing@enjoyhosting.net"
+            ],
+            "id": "d8537e2973adb6c7",
+            "path": [
+              "/login"
+            ],
+            "subdomain": [
+              "my.onebip.com"
+            ]
+          }
+        ],
+        "verifications.io": [
+          {
+            "_domain": "enjoyhosting.net",
+            "email": "billing@enjoyhosting.net"
+          }
+        ],
+        "whmcs.com": [
+          {
+            "_domain": "enjoyhosting.net",
+            "city": "Vigevano",
+            "country": "IT",
+            "email": "billing@enjoyhosting.net",
+            "hash": "13fe35df8500ca281f89dc35d285d9ee:Q#gPn",
+            "host": "host58-46-static.194-31-b.business.telecomitalia.it",
+            "id": "15635",
+            "language": "English",
+            "lastip": "31.194.46.58",
+            "name": "Matteo Andres Eduardo Pasquali",
+            "phone": "3935181713",
+            "state": "PV",
+            "username": "Enjoy Hosting"
+          }
+        ]
+      },
+      "size": 8,
+      "took": 1961
+    }
+  },
+  "osintsnow": {
+    "success": true,
+    "data": {
+      "query": {
+        "value": "billing@enjoyhosting.net",
+        "timestamp": "2025-12-06T14:35:59.582Z"
+      },
+      "services": {
+        "osintdog": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": true,
+            "data": {
+              "success": true,
+              "credit": "Lookup made by https://osintdog.com",
+              "search_term": "billing@enjoyhosting.net",
+              "search_type": "email",
+              "results": {
+                "keyscore": {
+                  "error": "Insufficient credits. Required: 1, Available: 0. Visit https://docs.keysco.re/ for more information.",
+                  "status": "failed",
+                  "http_status": 402
+                },
+                "snusbase": {
+                  "took": 118,
+                  "size": 2,
+                  "results": {
+                    "1669_VERIFICATIONS_IO_789M_MARKETING_022019": [
+                      {
+                        "email": "billing@enjoyhosting.net",
+                        "_domain": "enjoyhosting.net"
+                      }
+                    ],
+                    "0902_WHMCS_COM_134K_HOSTING_052012": [
+                      {
+                        "username": "Enjoy Hosting",
+                        "email": "billing@enjoyhosting.net",
+                        "lastip": "31.194.46.58",
+                        "hash": "13fe35df8500ca281f89dc35d285d9ee:Q#gPn",
+                        "name": "Matteo Andres Eduardo Pasquali",
+                        "_domain": "enjoyhosting.net",
+                        "id": "15635",
+                        "phone": "3935181713",
+                        "host": "host58-46-static.194-31-b.business.telecomitalia.it",
+                        "city": "Vigevano",
+                        "state": "PV",
+                        "country": "IT",
+                        "language": "English"
+                      }
+                    ]
+                  }
+                },
+                "hackcheck": {
+                  "found": 1,
+                  "databases": 1,
+                  "first_seen": "2017-09",
+                  "last_seen": "2017-09",
+                  "elapsed": "37ms",
+                  "results": [
+                    {
+                      "id": "hcTBNfnpBE6eeFqYsWE5_onebip.com",
+                      "email": "billing@enjoyhosting.net",
+                      "password": "Matteo1990",
+                      "full_name": "",
+                      "username": "",
+                      "ip_address": "",
+                      "phone_number": "",
+                      "hash": "",
+                      "other_fields": null,
+                      "sensitive_fields": null,
+                      "source": {
+                        "name": "onebip.com",
+                        "date": "2017-09"
+                      }
+                    }
+                  ]
+                },
+                "leakcheck": {
+                  "success": true,
+                  "quota": 999999,
+                  "found": 6,
+                  "result": [
+                    {
+                      "password": "Matteo1990",
+                      "source": {
+                        "name": "Onebip.com",
+                        "breach_date": "2017-09",
+                        "unverified": 0,
+                        "passwordless": 0,
+                        "compilation": 0
+                      },
+                      "email": "billing@enjoyhosting.net",
+                      "fields": [
+                        "password",
+                        "email"
+                      ]
+                    },
+                    {
+                      "password": "x0335x",
+                      "source": {
+                        "name": "WHMCS.com",
+                        "breach_date": "2012-05",
+                        "unverified": 0,
+                        "passwordless": 0,
+                        "compilation": 0
+                      },
+                      "address": "Corso milano 53",
+                      "city": "Vigevano",
+                      "company_name": "Enjoy Hosting",
+                      "country": "IT",
+                      "first_name": "Matteo Andres Eduardo",
+                      "last_name": "Pasquali",
+                      "phone": "3935181713",
+                      "state": "PV",
+                      "zip": "27029",
+                      "email": "billing@enjoyhosting.net",
+                      "fields": [
+                        "password",
+                        "address",
+                        "city",
+                        "company_name",
+                        "country",
+                        "first_name",
+                        "last_name",
+                        "phone",
+                        "state",
+                        "zip",
+                        "email"
+                      ]
+                    },
+                    {
+                      "source": {
+                        "name": "Stealer Logs",
+                        "breach_date": null,
+                        "unverified": 0,
+                        "passwordless": 0,
+                        "compilation": 1
+                      },
+                      "password": "Matteo90!",
+                      "origin": [
+                        "mail.enjoyhosting.net",
+                        "www.enjoyhosting.net",
+                        "www.whmcs.com"
+                      ],
+                      "email": "billing@enjoyhosting.net",
+                      "fields": [
+                        "password",
+                        "origin",
+                        "email"
+                      ]
+                    },
+                    {
+                      "source": {
+                        "name": "Stealer Logs",
+                        "breach_date": null,
+                        "unverified": 0,
+                        "passwordless": 0,
+                        "compilation": 1
+                      },
+                      "password": "8oshvssw0",
+                      "origin": [
+                        "my.onebip.com"
+                      ],
+                      "email": "billing@enjoyhosting.net",
+                      "fields": [
+                        "password",
+                        "origin",
+                        "email"
+                      ]
+                    },
+                    {
+                      "password": "matteo90",
+                      "source": {
+                        "name": "Stealer Logs",
+                        "breach_date": null,
+                        "unverified": 0,
+                        "passwordless": 0,
+                        "compilation": 1
+                      },
+                      "origin": [
+                        "my.onebip.com"
+                      ],
+                      "email": "billing@enjoyhosting.net",
+                      "fields": [
+                        "password",
+                        "origin",
+                        "email"
+                      ]
+                    },
+                    {
+                      "password": "gmouXgfkt",
+                      "source": {
+                        "name": "Stealer Logs",
+                        "breach_date": null,
+                        "unverified": 0,
+                        "passwordless": 0,
+                        "compilation": 1
+                      },
+                      "origin": [
+                        "da4.servicesnetwork.eu"
+                      ],
+                      "email": "billing@enjoyhosting.net",
+                      "fields": [
+                        "password",
+                        "origin",
+                        "email"
+                      ]
+                    }
+                  ]
+                }
+              }
+            },
+            "results_count": 0,
+            "timestamp": "2025-12-06T14:35:55.392Z"
+          },
+          "error": null
+        },
+        "osintcat": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": false,
+            "error": "{\u0022details\u0022:\u0022403 Client Error: Forbidden for url: https://api.minervaosint.com/search/email_osint\u0022,\u0022error\u0022:\u0022API Error\u0022,\u0022response\u0022:\u0022{\\\u0022error\\\u0022:\\\u0022USER_BANNED\\\u0022,\\\u0022message\\\u0022:\\\u0022This user has been banned due to suspicious query patterns that violate Minerva\u0027s Terms of Service or the purpose of your search was deemed unacceptable.\\\u0022}\u0022,\u0022status_code\u0022:403}\n",
+            "data": {},
+            "timestamp": "2025-12-06T14:35:56.327Z"
+          },
+          "error": null
+        },
+        "snusbase": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": true,
+            "data": {
+              "took": 102,
+              "size": 2,
+              "results": {
+                "1669_VERIFICATIONS_IO_789M_MARKETING_022019": [
+                  {
+                    "email": "billing@enjoyhosting.net",
+                    "_domain": "enjoyhosting.net"
+                  }
+                ],
+                "0902_WHMCS_COM_134K_HOSTING_052012": [
+                  {
+                    "username": "Enjoy Hosting",
+                    "email": "billing@enjoyhosting.net",
+                    "lastip": "31.194.46.58",
+                    "hash": "13fe35df8500ca281f89dc35d285d9ee:Q#gPn",
+                    "name": "Matteo Andres Eduardo Pasquali",
+                    "_domain": "enjoyhosting.net",
+                    "id": "15635",
+                    "phone": "3935181713",
+                    "host": "host58-46-static.194-31-b.business.telecomitalia.it",
+                    "city": "Vigevano",
+                    "state": "PV",
+                    "country": "IT",
+                    "language": "English"
+                  }
+                ]
+              }
+            },
+            "timestamp": "2025-12-06T14:35:54.920Z"
+          },
+          "error": null
+        },
+        "seon": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": true,
+            "data": {
+              "success": true,
+              "error": {},
+              "data": {
+                "id": "885e5cd6-62ad-4dba-8e60-6508e949c1cf",
+                "email": "billing@enjoyhosting.net",
+                "risk_scores": {
+                  "global_network_score": 20.22
+                },
+                "email_details": {
+                  "deliverable": false,
+                  "full_inbox": null,
+                  "valid_format": true,
+                  "minimum_age_months": 206,
+                  "earliest_profile_date": "2009-01-01 00:00:00",
+                  "email_randomness_score": 2.13
+                },
+                "email_domain_details": {
+                  "accept_all": false,
+                  "created": null,
+                  "custom": true,
+                  "disposable": false,
+                  "dmarc_enforced": false,
+                  "domain": "enjoyhosting.net",
+                  "expires": null,
+                  "free": false,
+                  "registered": null,
+                  "registered_to": null,
+                  "registrar_name": null,
+                  "spf_strict": false,
+                  "suspicious_tld": false,
+                  "tld": ".net",
+                  "updated": null,
+                  "valid_mx": false,
+                  "website_exists": false
+                },
+                "account_aggregates": {
+                  "total_registration": 0,
+                  "business": {
+                    "total_registration": 0,
+                    "technology": {
+                      "registered": 0,
+                      "checked": 32
+                    },
+                    "science_and_education": {
+                      "registered": 0,
+                      "checked": 6
+                    },
+                    "jobs_and_employment": {
+                      "registered": 0,
+                      "checked": 7
+                    },
+                    "money_transfer_remittance": {
+                      "registered": 0,
+                      "checked": 4
+                    }
+                  },
+                  "personal": {
+                    "total_registration": 0,
+                    "email_service": {
+                      "registered": 0,
+                      "checked": 6
+                    },
+                    "technology": {
+                      "registered": 0,
+                      "checked": 8
+                    },
+                    "adult_sites": {
+                      "registered": 0,
+                      "checked": 7
+                    },
+                    "delivery": {
+                      "registered": 0,
+                      "checked": 5
+                    },
+                    "ecommerce": {
+                      "registered": 0,
+                      "checked": 16
+                    },
+                    "entertainment": {
+                      "registered": 0,
+                      "checked": 35
+                    },
+                    "health_and_fitness": {
+                      "registered": 0,
+                      "checked": 5
+                    },
+                    "social_media": {
+                      "registered": 0,
+                      "checked": 21
+                    },
+                    "travel": {
+                      "registered": 0,
+                      "checked": 7
+                    },
+                    "betting_and_gaming": {
+                      "registered": 0,
+                      "checked": 8
+                    },
+                    "dating": {
+                      "registered": 0,
+                      "checked": 5
+                    },
+                    "real_estate": {
+                      "registered": 0,
+                      "checked": 3
+                    }
+                  }
+                },
+                "seon_fraud_history": {
+                  "fraudulent_decline_first_seen": null,
+                  "fraudulent_decline_last_seen": null,
+                  "fraudulent_decline_customer_hits": 0,
+                  "fraudulent_decline_hits": 0,
+                  "first_seen": null,
+                  "last_seen": null,
+                  "customer_hits": 0,
+                  "hits": 0,
+                  "flags": []
+                },
+                "breach_details": {
+                  "breaches": [
+                    {
+                      "date": "2009-01-01",
+                      "domain": "moneybookers.com",
+                      "name": "Money Bookers"
+                    },
+                    {
+                      "date": "2012-05-21",
+                      "domain": "whmcs.com",
+                      "name": "WHMCS"
+                    },
+                    {
+                      "date": "2019-02-25",
+                      "domain": "verifications.io",
+                      "name": "Verifications.io"
+                    },
+                    {
+                      "date": "2020-08-30",
+                      "domain": "",
+                      "name": "Hopamedia"
+                    },
+                    {
+                      "date": "2025-02-15",
+                      "domain": "",
+                      "name": "ALIEN TXTBASE Stealer Logs"
+                    },
+                    {
+                      "date": "2025-04-11",
+                      "domain": "",
+                      "name": "Synthient Stealer Log Threat Data"
+                    },
+                    {
+                      "date": "2025-04-11",
+                      "domain": "",
+                      "name": "Synthient Credential Stuffing Threat Data"
+                    }
+                  ],
+                  "first_breach": "2009-01-01",
+                  "haveibeenpwned_listed": true,
+                  "number_of_breaches": 7
+                },
+                "associated_domain_registrations": {
+                  "exists": false,
+                  "number_of_domains": 0,
+                  "domains": [],
+                  "first_registration_date": null
+                }
+              }
+            },
+            "timestamp": "2025-12-06T14:35:59.574Z"
+          },
+          "error": null
+        },
+        "keyscore": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": true,
+            "data": {
+              "Onebip.com": [
+                {
+                  "available_fields": [
+                    "password",
+                    "email"
+                  ],
+                  "breach_date": "2017-09",
+                  "compilation": 0,
+                  "email": "billing@enjoyhosting.net",
+                  "password": "Matteo1990",
+                  "passwordless": 0,
+                  "source_db": "Onebip.com",
+                  "unverified": 0
+                }
+              ],
+              "Stealer Logs": [
+                {
+                  "available_fields": [
+                    "password",
+                    "origin",
+                    "email"
+                  ],
+                  "compilation": 1,
+                  "email": "billing@enjoyhosting.net",
+                  "password": "Matteo90!",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0
+                },
+                {
+                  "available_fields": [
+                    "password",
+                    "origin",
+                    "email"
+                  ],
+                  "compilation": 1,
+                  "email": "billing@enjoyhosting.net",
+                  "password": "8oshvssw0",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0
+                },
+                {
+                  "available_fields": [
+                    "password",
+                    "origin",
+                    "email"
+                  ],
+                  "compilation": 1,
+                  "email": "billing@enjoyhosting.net",
+                  "password": "matteo90",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0
+                },
+                {
+                  "available_fields": [
+                    "password",
+                    "origin",
+                    "email"
+                  ],
+                  "compilation": 1,
+                  "email": "billing@enjoyhosting.net",
+                  "password": "gmouXgfkt",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0
+                }
+              ],
+              "WHMCS.com": [
+                {
+                  "available_fields": [
+                    "password",
+                    "address",
+                    "city",
+                    "company_name",
+                    "country",
+                    "first_name",
+                    "last_name",
+                    "phone",
+                    "state",
+                    "zip",
+                    "email"
+                  ],
+                  "breach_date": "2012-05",
+                  "compilation": 0,
+                  "email": "billing@enjoyhosting.net",
+                  "password": "x0335x",
+                  "passwordless": 0,
+                  "source_db": "WHMCS.com",
+                  "unverified": 0
+                }
+              ],
+              "ghosint.breachvip": [
+                {
+                  "_breach_date": "2019-02-01T00:00:00Z",
+                  "categories": [
+                    "marketing"
+                  ],
+                  "domain": "enjoyhosting.net",
+                  "email": "billing@enjoyhosting.net",
+                  "source": "Verifications.io"
+                },
+                {
+                  "_breach_date": "2019-02-01T00:00:00Z",
+                  "categories": [
+                    "marketing"
+                  ],
+                  "domain": "enjoyhosting.net",
+                  "email": "billing@enjoyhosting.net",
+                  "source": "Verifications.io"
+                }
+              ],
+              "onebip.com": [
+                {
+                  "email": "billing@enjoyhosting.net",
+                  "id": "hcTBNfnpBE6eeFqYsWE5_onebip.com",
+                  "password": "Matteo1990",
+                  "source": {
+                    "date": "2017-09",
+                    "name": "onebip.com"
+                  }
+                }
+              ],
+              "stealer_logs_26_06_2025": [
+                {
+                  "login": "billing@enjoyhosting.net",
+                  "login_domain": "enjoyhosting.net",
+                  "password": "matteo90",
+                  "source_db": "stealer_logs_26_06_2025",
+                  "url": "my.onebip.com/login",
+                  "url_domain": "onebip.com",
+                  "url_full_domain": "my.onebip.com",
+                  "url_path": "/login",
+                  "url_subdomain": "my"
+                }
+              ],
+              "stealer_logs_27_06_2025": [
+                {
+                  "login": "billing@enjoyhosting.net",
+                  "login_domain": "enjoyhosting.net",
+                  "password": "matteo90",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "my.onebip.com/",
+                  "url_domain": "onebip.com",
+                  "url_full_domain": "my.onebip.com",
+                  "url_path": "/",
+                  "url_subdomain": "my"
+                },
+                {
+                  "login": "billing@enjoyhosting.net",
+                  "login_domain": "enjoyhosting.net",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "mail.enjoyhosting.net/",
+                  "url_domain": "enjoyhosting.net",
+                  "url_full_domain": "mail.enjoyhosting.net",
+                  "url_path": "/",
+                  "url_subdomain": "mail"
+                },
+                {
+                  "login": "billing@enjoyhosting.net",
+                  "login_domain": "enjoyhosting.net",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "www.whmcs.com/members/clientarea.php",
+                  "url_domain": "whmcs.com",
+                  "url_full_domain": "www.whmcs.com",
+                  "url_path": "/members/clientarea.php",
+                  "url_subdomain": "www"
+                },
+                {
+                  "login": "billing@enjoyhosting.net",
+                  "login_domain": "enjoyhosting.net",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "www.enjoyhosting.net/roundcube/",
+                  "url_domain": "enjoyhosting.net",
+                  "url_full_domain": "www.enjoyhosting.net",
+                  "url_path": "/roundcube/",
+                  "url_subdomain": "www"
+                },
+                {
+                  "login": "billing@enjoyhosting.net",
+                  "login_domain": "enjoyhosting.net",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "www.whmcs.com/",
+                  "url_domain": "whmcs.com",
+                  "url_full_domain": "www.whmcs.com",
+                  "url_path": "/",
+                  "url_subdomain": "www"
+                },
+                {
+                  "login": "billing@enjoyhosting.net",
+                  "login_domain": "enjoyhosting.net",
+                  "password": "gmouXgfkt",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "da4.servicesnetwork.eu/roundcube/",
+                  "url_domain": "servicesnetwork.eu",
+                  "url_full_domain": "da4.servicesnetwork.eu",
+                  "url_path": "/roundcube/",
+                  "url_subdomain": "da4"
+                },
+                {
+                  "login": "billing@enjoyhosting.net",
+                  "login_domain": "enjoyhosting.net",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "www.enjoyhosting.net/",
+                  "url_domain": "enjoyhosting.net",
+                  "url_full_domain": "www.enjoyhosting.net",
+                  "url_path": "/",
+                  "url_subdomain": "www"
+                },
+                {
+                  "login": "billing@enjoyhosting.net",
+                  "login_domain": "enjoyhosting.net",
+                  "password": "8oshvssw0",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "my.onebip.com/",
+                  "url_domain": "onebip.com",
+                  "url_full_domain": "my.onebip.com",
+                  "url_path": "/",
+                  "url_subdomain": "my"
+                },
+                {
+                  "login": "billing@enjoyhosting.net",
+                  "login_domain": "enjoyhosting.net",
+                  "password": "8oshvssw0",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "my.onebip.com/login",
+                  "url_domain": "onebip.com",
+                  "url_full_domain": "my.onebip.com",
+                  "url_path": "/login",
+                  "url_subdomain": "my"
+                }
+              ],
+              "stealer_logs_30_06_2025": [
+                {
+                  "login": "billing@enjoyhosting.net",
+                  "login_domain": "enjoyhosting.net",
+                  "password": "Matteo90!",
+                  "source_db": "stealer_logs_30_06_2025",
+                  "url": "mail.enjoyhosting.net/roundcube/",
+                  "url_domain": "enjoyhosting.net",
+                  "url_full_domain": "mail.enjoyhosting.net",
+                  "url_path": "/roundcube/",
+                  "url_subdomain": "mail"
+                }
+              ]
+            },
+            "count": 20,
+            "took": 2411,
+            "source": "both",
+            "raw": {
+              "results": {
+                "Onebip.com": [
+                  {
+                    "available_fields": [
+                      "password",
+                      "email"
+                    ],
+                    "breach_date": "2017-09",
+                    "compilation": 0,
+                    "email": "billing@enjoyhosting.net",
+                    "password": "Matteo1990",
+                    "passwordless": 0,
+                    "source_db": "Onebip.com",
+                    "unverified": 0
+                  }
+                ],
+                "Stealer Logs": [
+                  {
+                    "available_fields": [
+                      "password",
+                      "origin",
+                      "email"
+                    ],
+                    "compilation": 1,
+                    "email": "billing@enjoyhosting.net",
+                    "password": "Matteo90!",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0
+                  },
+                  {
+                    "available_fields": [
+                      "password",
+                      "origin",
+                      "email"
+                    ],
+                    "compilation": 1,
+                    "email": "billing@enjoyhosting.net",
+                    "password": "8oshvssw0",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0
+                  },
+                  {
+                    "available_fields": [
+                      "password",
+                      "origin",
+                      "email"
+                    ],
+                    "compilation": 1,
+                    "email": "billing@enjoyhosting.net",
+                    "password": "matteo90",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0
+                  },
+                  {
+                    "available_fields": [
+                      "password",
+                      "origin",
+                      "email"
+                    ],
+                    "compilation": 1,
+                    "email": "billing@enjoyhosting.net",
+                    "password": "gmouXgfkt",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0
+                  }
+                ],
+                "WHMCS.com": [
+                  {
+                    "available_fields": [
+                      "password",
+                      "address",
+                      "city",
+                      "company_name",
+                      "country",
+                      "first_name",
+                      "last_name",
+                      "phone",
+                      "state",
+                      "zip",
+                      "email"
+                    ],
+                    "breach_date": "2012-05",
+                    "compilation": 0,
+                    "email": "billing@enjoyhosting.net",
+                    "password": "x0335x",
+                    "passwordless": 0,
+                    "source_db": "WHMCS.com",
+                    "unverified": 0
+                  }
+                ],
+                "ghosint.breachvip": [
+                  {
+                    "_breach_date": "2019-02-01T00:00:00Z",
+                    "categories": [
+                      "marketing"
+                    ],
+                    "domain": "enjoyhosting.net",
+                    "email": "billing@enjoyhosting.net",
+                    "source": "Verifications.io"
+                  },
+                  {
+                    "_breach_date": "2019-02-01T00:00:00Z",
+                    "categories": [
+                      "marketing"
+                    ],
+                    "domain": "enjoyhosting.net",
+                    "email": "billing@enjoyhosting.net",
+                    "source": "Verifications.io"
+                  }
+                ],
+                "onebip.com": [
+                  {
+                    "email": "billing@enjoyhosting.net",
+                    "id": "hcTBNfnpBE6eeFqYsWE5_onebip.com",
+                    "password": "Matteo1990",
+                    "source": {
+                      "date": "2017-09",
+                      "name": "onebip.com"
+                    }
+                  }
+                ],
+                "stealer_logs_26_06_2025": [
+                  {
+                    "login": "billing@enjoyhosting.net",
+                    "login_domain": "enjoyhosting.net",
+                    "password": "matteo90",
+                    "source_db": "stealer_logs_26_06_2025",
+                    "url": "my.onebip.com/login",
+                    "url_domain": "onebip.com",
+                    "url_full_domain": "my.onebip.com",
+                    "url_path": "/login",
+                    "url_subdomain": "my"
+                  }
+                ],
+                "stealer_logs_27_06_2025": [
+                  {
+                    "login": "billing@enjoyhosting.net",
+                    "login_domain": "enjoyhosting.net",
+                    "password": "matteo90",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "my.onebip.com/",
+                    "url_domain": "onebip.com",
+                    "url_full_domain": "my.onebip.com",
+                    "url_path": "/",
+                    "url_subdomain": "my"
+                  },
+                  {
+                    "login": "billing@enjoyhosting.net",
+                    "login_domain": "enjoyhosting.net",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "mail.enjoyhosting.net/",
+                    "url_domain": "enjoyhosting.net",
+                    "url_full_domain": "mail.enjoyhosting.net",
+                    "url_path": "/",
+                    "url_subdomain": "mail"
+                  },
+                  {
+                    "login": "billing@enjoyhosting.net",
+                    "login_domain": "enjoyhosting.net",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "www.whmcs.com/members/clientarea.php",
+                    "url_domain": "whmcs.com",
+                    "url_full_domain": "www.whmcs.com",
+                    "url_path": "/members/clientarea.php",
+                    "url_subdomain": "www"
+                  },
+                  {
+                    "login": "billing@enjoyhosting.net",
+                    "login_domain": "enjoyhosting.net",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "www.enjoyhosting.net/roundcube/",
+                    "url_domain": "enjoyhosting.net",
+                    "url_full_domain": "www.enjoyhosting.net",
+                    "url_path": "/roundcube/",
+                    "url_subdomain": "www"
+                  },
+                  {
+                    "login": "billing@enjoyhosting.net",
+                    "login_domain": "enjoyhosting.net",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "www.whmcs.com/",
+                    "url_domain": "whmcs.com",
+                    "url_full_domain": "www.whmcs.com",
+                    "url_path": "/",
+                    "url_subdomain": "www"
+                  },
+                  {
+                    "login": "billing@enjoyhosting.net",
+                    "login_domain": "enjoyhosting.net",
+                    "password": "gmouXgfkt",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "da4.servicesnetwork.eu/roundcube/",
+                    "url_domain": "servicesnetwork.eu",
+                    "url_full_domain": "da4.servicesnetwork.eu",
+                    "url_path": "/roundcube/",
+                    "url_subdomain": "da4"
+                  },
+                  {
+                    "login": "billing@enjoyhosting.net",
+                    "login_domain": "enjoyhosting.net",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "www.enjoyhosting.net/",
+                    "url_domain": "enjoyhosting.net",
+                    "url_full_domain": "www.enjoyhosting.net",
+                    "url_path": "/",
+                    "url_subdomain": "www"
+                  },
+                  {
+                    "login": "billing@enjoyhosting.net",
+                    "login_domain": "enjoyhosting.net",
+                    "password": "8oshvssw0",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "my.onebip.com/",
+                    "url_domain": "onebip.com",
+                    "url_full_domain": "my.onebip.com",
+                    "url_path": "/",
+                    "url_subdomain": "my"
+                  },
+                  {
+                    "login": "billing@enjoyhosting.net",
+                    "login_domain": "enjoyhosting.net",
+                    "password": "8oshvssw0",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "my.onebip.com/login",
+                    "url_domain": "onebip.com",
+                    "url_full_domain": "my.onebip.com",
+                    "url_path": "/login",
+                    "url_subdomain": "my"
+                  }
+                ],
+                "stealer_logs_30_06_2025": [
+                  {
+                    "login": "billing@enjoyhosting.net",
+                    "login_domain": "enjoyhosting.net",
+                    "password": "Matteo90!",
+                    "source_db": "stealer_logs_30_06_2025",
+                    "url": "mail.enjoyhosting.net/roundcube/",
+                    "url_domain": "enjoyhosting.net",
+                    "url_full_domain": "mail.enjoyhosting.net",
+                    "url_path": "/roundcube/",
+                    "url_subdomain": "mail"
+                  }
+                ]
+              },
+              "size": 20,
+              "took": 2411
+            }
+          },
+          "error": null
+        }
+      },
+      "summary": {
+        "totalServices": 5,
+        "successfulServices": 5,
+        "rateLimitedServices": 0,
+        "failedServices": 0,
+        "hasResults": true
+      },
+      "mode": "individual",
+      "timestamp": "2025-12-06T14:35:59.582Z"
+    }
+  },
+  "leaksight": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279a9c83341f7b45f1\u0027,cH: \u0027eIQlbUSmGYHtRLzyobcFMUdYH_oUKcoXwtduCxSekCE-1765031754-1.2.1.1-z9yZ4onvCLsi8SWmcey00J_y2IcsGFTZlgclzMZdfLVHrIGqZv40p5HANP8eUW6U\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/leaksight?__cf_chl_tk=i10QTXfu5ZdVcySBs4EbMMnVm.2V1ErNt12teOnc__s-1765031754-1.0.1.1-ettgHSckWfLoW8VunkFr4q8kF3q_RgqwR4oJ9RzFzdQ\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765031754\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/leaksight?__cf_chl_f_tk=i10QTXfu5ZdVcySBs4EbMMnVm.2V1ErNt12teOnc__s-1765031754-1.0.1.1-ettgHSckWfLoW8VunkFr4q8kF3q_RgqwR4oJ9RzFzdQ\\\u0022,md: \u0027NoquCOVO9yqxA0PEc8.MtNjquC0TbeYCQ3vsV4iIOJo-1765031754-1.2.1.1-ehbm5xBkzsfv8ls88Jm1spRRUbhGhGAmnF04QScsTZ37zOk6xGmvuWZ6gm.2gA9WoC3xgOnBelLCH1MAJlxAz6IcyAYkkT3A4zVm1bEaeNE6ZcG4Jg3ftgEEeTS7XMPP.Zj7S5ooKI8.MBGbQE45qJFxIT2pVH8BaP6B1n85QCVlY6jVO8gG01GfOS_WFj3Vt1wZkVZtF8BZsAFt1LonodDq5MiCBvEO_BszMqDd4UqimxWfZjLd4W4UzXgfo3o_7EJJlwYUIgneOI532R60Un8x9MnIH9ZUTy24m0.Rwz1YExVdymABaEWzHssXMsmSLeEyvT8TQw9YzfVibU5qMzpdWY53.rs7AnS.Ld9ENbvoX4TTT60F.kHK_uew8XDkORJBxcpu9XHfX1xUo4BiqLnhYhjXCyF8FlCm0Ztriei2Se4UdMrM08WTy8v.6Ey6MWVSGy14F2Ongeopc2zAfqe5egMFIvI3DXRSlcRtBxf5h5XxShVD563OZeHkNiDhEvby_rhn7oNsMm0gpXxS5mYOqld9oxJ9f8LztLbsWrD68522iGW8olbN.fvrSDsAIknetOQRYGkC4lLQkSvvk0muyJdAaTlTMuLHZ7yntjNWfuXfKiwn.zAh3lUTVU5nto8ZL9_iUYuqgC45fuTbu6hRxGD1o463BmACBMEFP1lMIa5qblk.MO3XKRsw0BjbVV9zx.YxbliKzUgBom37OoczQuEqKD63IsFCdd3EvP0l9dqwaUkENhF_pp8CRwrSCeOPehZlkbc4mtKDnsXLYhJPvr5oaGcbh5evSZTEZpPWRcQcyGxJd_ePNPj9J83iFkwzFw.wyJrPq7SpIvjtkg\u0027,mdrd: \u0027vwfy38hL6vQyCWRPMwGvEPym6jmS3OMYPAeJ3syDpok-1765031754-1.2.1.1-tHV95icimrBW202ZfstGp1vFJGcUpQrGWrAdDUhYbPYiYPmwhvFnDVCl7exiyqqEFqAXTgaY9Q2QAjenGGeJh_SHDfxd5sqLljobz82DlPtSeZTuUM84nlawVWeYzy6If_Ve__0ilGXaEcZmix4THVdI4TANkHXud2GkXLJYcEZ4C78YXmz_VGRodbQSI4b_HIMXS5KB03ZB2JsNCo0j4avKVd_y.d2oEGTeS0EJVsHZlWp1TOm6jJ_1TblKheqgP8CQL3UmQBhUJOnK2QdSmtCqtXnAl_kNgHQULUuP7FEKQxQMEpRGtr9ST1_nPeWGtqdxhQcpk_suGAXdZrF3GPqz3v1E4fLIBVawUFS33IatJNHwUaYVtcYJ1UWOOVWutENt6bvp1.uzgJ2jsPiJTQ9iPZM45.J7Eo8.D5NwJhtUtFZ9jZDzqpQV0RPiafPU_5GFfsngmE_6G6i1ELtsXqu_UZgRzGKMrj182Pphvq081E3iFsunZgQRRwWT82E832Q8agi5qF.3DgHetqe11G1d71Nf6myqwyQ1XihMjuetkslnYzdeaDi4KqPQ.gKfYtPxmetK_6O7pX2H.NtcC9TcQnCMkpwS8Mo5Z5mMs7NpX.E7x4dW1oUsGUdThSz8WpaSCwPqeDB5iwPmM0eSJeMo8Q01oq1O6Xd3HshVeecP_gFC0s1ZnbQPr8YhmdwZinfnHhgs5N1anDC9lrbBPZhw8rcPrFPKTGtevQh8c17K_jGIZRTILkp6ZhwOwAr.A_ot2e5ExuyXL4v4kPEY7RcMJ7NmxEIehAzBzdCCljfdGXGW.8ieDrQ5gTD_I0hcxTzJdA4pCEcxHnt87m9o4u8GKxNDCx8RxIijlS8QnolpsRQSAzAeQod4kLHbvSxdEPrsb7DrB2NacQqAsWpjyc3FnJiuVJhqKiwvj61paLFma8zFbPuJFwii3gRd7wsg7__Ly22P.l8_0KlCi_lzJSvpIg5Cov3YXiFSX5BIVMXbAr5Xsksn8gE94mwhGAJFTLfjP6u3kmhuTQh.Lr7oZ9kDUMbkn4QI_1l48ypT1QBVxlEBXrjVCm..PLPo83mZcRp7mTajYHGvQM2o1DD3BLKBzfLoTvkwAYNmn85F60fGmRKH4SjmHUqSeN.7.NIYjer.zGqn.ruVX6_HdgOcdyztv6gWLN0PRjjgVpXQYmD3v3fspaU1n7u1hhP09Hr3Z7VQL1JlghhfnvPeih7nWLeVBL8XEZ5dGsZvQAo_G6IqXsc_4rn8Gju3.TriX.vIkIWy6S_Mhnn9s.IyCmYjZe_x41.UGkMewCXn9iCDqlYiQMp.8PNiWXHcxTRcN0eUPwE2BxsnLLnyCoj_VFkeKwp0PSgFUbsJissg323EfqNuM_SrUZdwipyb0Ne0So47NnG5FTvSbFFlw8Q2az8gp1PkggkWTimKUnDgzjRjQPo6Ge669HIUewJJAKwwmPLF0Xpi0XInFD2h_dmd0Fw2x6U6PiSnNgeToNq7EbwLl9RK0cj8wDbIm0dzADXwes2kwEm_D3Zn5dEU7_50L4LS_VVt0AiqJ_WVOf9S3tlvWawmoN1ZGc_5ZlSJIWumjTyA01bKxOmjjMa8iBYsVoT_AlGH5D2n.2puKkgF7RHJFe4RqgQLuOjoab8D44F0SIXiFKPEGndlIusTRumBijTEQxbm9Jehi4nXi0V.07TmzFcUkf4HxAa7FXqLzz1r6tj57KfX1aJ6KqLnUrqzXQjHlk2xl.6s4amMKvVlR8lrPuvRUc1GdB1LGGn5Sn5p.eLMzQKhOZ1Q4WbzFYBpzt5dQo4Ithv1uiG6QBZXcd9_ajVHkXgXJz30I66PlfSR30WPHl8pjsohzbti2EoZdkuULQBA1R4DNV60iBTlecQvFTXp0_qN8CrQEjmpyHpPMuniiWRIVUQ3tCMPZhseVjkZ0cPwEtgnpwffipOvs4mjjKZ1eSFGeEHjDGiTEd7CpWQufI8ZKTfFcI43UyLrA8.3CJGBzavfasRYSakNeyNcRSOZqHB9KGdMRy8bgmweagtLgA8.rXzoR1ATv7BltOQNKZyEptv0pwnz.f7nVPyvCIs05D6PXYJccB1Tvw6UNfPgN7xvg.F6LUUz756meZFn1w\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9a9c83341f7b45f1\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/leaksight?__cf_chl_rt_tk=i10QTXfu5ZdVcySBs4EbMMnVm.2V1ErNt12teOnc__s-1765031754-1.0.1.1-ettgHSckWfLoW8VunkFr4q8kF3q_RgqwR4oJ9RzFzdQ\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "intelvault": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279a9c8332dd6d45f1\u0027,cH: \u0027Xk0_iPF4gNiGYUpLCSmaOCFn2buL0UWG0mZEBorFBhk-1765031754-1.2.1.1-wcQ3tFwYUM5klHK0ZtduQrYueK3WKjuWuQvX2j2o7PhEPcVT2aX1xF4bCakBySc4\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/intelvault?__cf_chl_tk=sjhIBhWdj5_lgva8MA2YEDiKTzs64ATdV3jomYAzQQs-1765031754-1.0.1.1-GCKFuB6vhi.TQqaHjZT.omwxJJh13mfNyTANi4k4GQc\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765031754\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/intelvault?__cf_chl_f_tk=sjhIBhWdj5_lgva8MA2YEDiKTzs64ATdV3jomYAzQQs-1765031754-1.0.1.1-GCKFuB6vhi.TQqaHjZT.omwxJJh13mfNyTANi4k4GQc\\\u0022,md: \u00275pz43n87BRKF1iCdUXhi8r7v0J_3gXSQsWsA2aa2BJE-1765031754-1.2.1.1-1FGyQ_X3rJUFabhupHPJQSyO71z6xxF33a53Tgqg7DLbUI6HYU2GrOjTFIkASvMd1.jqkXvmwAF3qpongZtSaXsXbLqG3gHPVGBrg0ad7fJl8zW9kxZOg777sBT9Px_Svue0ti98p18U4PO2O8E9p3khL8PhTmoSIZYpF.FhAiLBhuvjigyVI8QYnJ1Rag10E0ZSVDmkzm47fWOJVzo7sFQrkq0tKmh45zxos6rZ7f4bkmVicM5wbnuFLiHolV73ld5F_3P8iABQbp1hHXsP3fxCq_wKTYkbv4pDRP1FBjrJurCF.QA0scfYpdLBp9jeccVf4QHh6zG66qdbYpqSi1gYq1AWzpFkZXRr1nM71nEHLikv8LAmm0c1VKmN7W05h3MCT0lGc90nA_BwGJ1NkF..d3miHdCzcBwzGOzChNOLmnCy7YtUU2PUAyGMma2z28axM82NluaQ9J0cisE6UlJ3nwrJDVkk7cqEPb.6.D1sr4q1zB.xCVRfkVmZ.SiS7T1J.95Nz.Jiz5zUPchdCT4jfWSACPp3BSjFu9FV5j9AXSKjXpYGh_UuJj1d1V8FJ2lj3885aBVhH2Z8Iws9LMMz2vNVa5pQar9_WbtoPs2aIrqw5vk9YR4Bu0rj5jbKXhPRlTjWHkRyt4aiWzRxgMLK9QjtbRRHrW9dWDhFHBNMKBhxn8pSZJ2s1ssbKwAy1eJSK89iOdTQO1ByKWThouc4mQ2Gq2w6NLg1.C_jlPL69E4yTZXfZQH37bATUDzLLv_.tiektXpvyF31QH2BB4.pnhGzRgAv3nxIEGWd3x7uNFbMNkbiLZXtC_fGCjc3qmrCseN0x7JP6WqiPFODxQ\u0027,mdrd: \u0027SfbS7_K16EG.jenP68uCZCun6kNO06kIygLQLamXdo4-1765031754-1.2.1.1-Ck07RFh4X3Uce93MkZxhqdwuhAknlTmN0g3f3V7hkf_h2bSiRHqjK8YkttmyJFo_lA79hbYweBDEHmwaZmeIWjvqVXgdjDkIjz2Y7USpH3Tu7LRVka1b_GI7nAAAl3gWtjABdXmJBzzpQLafQgsY1uZbTQEo04zD.mF3miarp95aeUt8cYCHjornBL9_ZQsvGToIg7k9RWyNeBqMNF9WliaN3hSqFpvz3utcIWYy5IfA_OnCtW_edx5.yN945wbKn9r22kc6Q3nMSQpc20niYM7Mqzgeqxi5eA9G.17t3mcM5.nqcmSUe.MRp89IQu5X_rleXjbcwfuQpP1AiX4lbakLjVpYCIc2GqGGDma9ucKrcbFVgHcaokjwVBv4VJfmMqIv1TJYyhPXDvUA5oQuYzW69jtC5oHETKv.n80djVoBMjGrfn24.RuFpNReYV2GZrp2u8eBke.ypYmUszXRmsyeSzpANAHYvJvOh6ItD_RRDzvNz2ojlqOjEMvojGy9n8PRDu71JNTdRJYGJzIPys3I5tz258mpF4KGWwtS.RtEpqyhNJNT0SIPqU8mCIWHMZxfPU1eOYH6T6lVUFyXWEN9kPk0WCc8mFQdV.rZMfNumNgDnesYMnzpMyamlphyVAVvVqWuJi0RIM3A4okn1YqxnXEQKkMT28p94.jjWNK94FNI15mAa09WCS2dVjstDWxDDpReyxeEBHfAbFT2ZkiwJQOBUHh2oTpJ2sG_QWQitn50lrytbhkOgP8mPl0wg2efAfzhgtpbvjqNM.Lx_2wTxXaZTNIrbDx5EyvuIktICeQCuZ3RqnWMLL7w1y1e88j_LC2w3tx.MOvfHFISExqaQTc_Bv9ZXAbNyyfMQYy_nBosTNdVrWTffVYHSA66A6HzZEtUwHqzo4m0VQzIZLs4RVLOhlDRV26OqWJr.8ZrMfTpwuDcs9HRXcG7ty6qVKrE8.nJ6f40IqZ8Ov.mRhhgQB90Rz0IbQ6rEqBv7fRw_zHG1XSdr9LhwsMsT24l9ms4.j60ZbR0gdLFzAXSNh4YjWjnEXb8mY6MF7N1D5FbTtajH2mPk_BCvn.hQyk_.lhAP_68NlM.5NIGnB5WQcpdjLGFMm7UJ6CsyLqjtIR.K6F_MM8c3rP5B1yVDzzglthmXqw7ClQ2kjXxyjrbM3hUz4nagyEckoh99BsngCGPyasa.7MGPbx5g09xCbBm7Gx2tDNafaTzbzTv3GAwgZJ7YDFcmEgHOwh5unUbSAudXr.Z65vHQnCUGv07igDySHQGA6VaTx7hjUczbDKyGOHti4cbjvzq13S8KJgHIT114rrBThE.OIRHwZzpCFbyhYPEflCCZOigHzP7U_ylva1vfzh4Ja9YNjcVSGyQwuV.DJEa3nn_N6XWp__JxjAQfpxLAal6GIKw6ea.2ncD0dp4yq_50Ws6AEz.D4SQagQFKJgTHW3oO9FIr3twfJl6kiPhV.pOhhps9_fUWGVkiA1K6jXSlsGTy1INpGdYjQElJLIoAXKk_aaBJFu4p8Jqc0Yr9spzYjphfDXlwdpjV1zLRr899Zg5BF_gDdF4W9WsFWNFgltcq3vd7TR5MQQvnrY5dAocZnwmnVvWfyaHk4JR99b2lIUrH.Epq5OcrJuYjB3dg8nimRkyWpx7j3Pu6WucqwbGVWYV0X06uQ_U4X.RvufNZ8Jx4PNE9YggXfU8IVx4Bh.fjEhLswZLesjJ4N9.B_SPWKdsQuamxwcIraWEPfFcNSRSagkTvnG9uXNV5A1ICgFlHbvASXtw6ESQbre4kFUk67MVveiknwf9srDEkUkuX8vanB2M9MCOTgT9DtHllifVswe5Q59Tn9kwRq2C_hz.WgScYOZj83XKtaMbWi2sXAgrJMrpMYTWJNaSGT5CVWHOacoxvNGR4P5oBiY6EPPA8UzDEHTXx7HH8ddR._x6hZKyBwLyS7oRJPIzrgIf5PpfHyw_B9X6adGVwcWQspMe0kEEh4DlnPqZDKEkpBZfbPzxumfB6eIhCz9Uj.vR7aWeiI0Ba.Al2erFdt6Gz8ilMYpnjCZk6uwyPdKL2p0MZn4OVI9xG14drTQqxjoUymD3Uw8vhk4DZacwgTPan4ManTSmrpFRpgtvrQ\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9a9c8332dd6d45f1\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/intelvault?__cf_chl_rt_tk=sjhIBhWdj5_lgva8MA2YEDiKTzs64ATdV3jomYAzQQs-1765031754-1.0.1.1-GCKFuB6vhi.TQqaHjZT.omwxJJh13mfNyTANi4k4GQc\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "xkeyscore": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "stealer_logs_26_06_2025": [
+          {
+            "login": "billing@enjoyhosting.net",
+            "login_domain": "enjoyhosting.net",
+            "password": "matteo90",
+            "source_db": "stealer_logs_26_06_2025",
+            "url": "my.onebip.com/login",
+            "url_domain": "onebip.com",
+            "url_full_domain": "my.onebip.com",
+            "url_path": "/login",
+            "url_subdomain": "my"
+          }
+        ],
+        "stealer_logs_27_06_2025": [
+          {
+            "login": "billing@enjoyhosting.net",
+            "login_domain": "enjoyhosting.net",
+            "password": "matteo90",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "my.onebip.com/",
+            "url_domain": "onebip.com",
+            "url_full_domain": "my.onebip.com",
+            "url_path": "/",
+            "url_subdomain": "my"
+          },
+          {
+            "login": "billing@enjoyhosting.net",
+            "login_domain": "enjoyhosting.net",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "mail.enjoyhosting.net/",
+            "url_domain": "enjoyhosting.net",
+            "url_full_domain": "mail.enjoyhosting.net",
+            "url_path": "/",
+            "url_subdomain": "mail"
+          },
+          {
+            "login": "billing@enjoyhosting.net",
+            "login_domain": "enjoyhosting.net",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "www.whmcs.com/members/clientarea.php",
+            "url_domain": "whmcs.com",
+            "url_full_domain": "www.whmcs.com",
+            "url_path": "/members/clientarea.php",
+            "url_subdomain": "www"
+          },
+          {
+            "login": "billing@enjoyhosting.net",
+            "login_domain": "enjoyhosting.net",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "www.enjoyhosting.net/roundcube/",
+            "url_domain": "enjoyhosting.net",
+            "url_full_domain": "www.enjoyhosting.net",
+            "url_path": "/roundcube/",
+            "url_subdomain": "www"
+          },
+          {
+            "login": "billing@enjoyhosting.net",
+            "login_domain": "enjoyhosting.net",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "www.whmcs.com/",
+            "url_domain": "whmcs.com",
+            "url_full_domain": "www.whmcs.com",
+            "url_path": "/",
+            "url_subdomain": "www"
+          },
+          {
+            "login": "billing@enjoyhosting.net",
+            "login_domain": "enjoyhosting.net",
+            "password": "gmouXgfkt",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "da4.servicesnetwork.eu/roundcube/",
+            "url_domain": "servicesnetwork.eu",
+            "url_full_domain": "da4.servicesnetwork.eu",
+            "url_path": "/roundcube/",
+            "url_subdomain": "da4"
+          },
+          {
+            "login": "billing@enjoyhosting.net",
+            "login_domain": "enjoyhosting.net",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "www.enjoyhosting.net/",
+            "url_domain": "enjoyhosting.net",
+            "url_full_domain": "www.enjoyhosting.net",
+            "url_path": "/",
+            "url_subdomain": "www"
+          },
+          {
+            "login": "billing@enjoyhosting.net",
+            "login_domain": "enjoyhosting.net",
+            "password": "8oshvssw0",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "my.onebip.com/",
+            "url_domain": "onebip.com",
+            "url_full_domain": "my.onebip.com",
+            "url_path": "/",
+            "url_subdomain": "my"
+          },
+          {
+            "login": "billing@enjoyhosting.net",
+            "login_domain": "enjoyhosting.net",
+            "password": "8oshvssw0",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "my.onebip.com/login",
+            "url_domain": "onebip.com",
+            "url_full_domain": "my.onebip.com",
+            "url_path": "/login",
+            "url_subdomain": "my"
+          }
+        ],
+        "stealer_logs_30_06_2025": [
+          {
+            "login": "billing@enjoyhosting.net",
+            "login_domain": "enjoyhosting.net",
+            "password": "Matteo90!",
+            "source_db": "stealer_logs_30_06_2025",
+            "url": "mail.enjoyhosting.net/roundcube/",
+            "url_domain": "enjoyhosting.net",
+            "url_full_domain": "mail.enjoyhosting.net",
+            "url_path": "/roundcube/",
+            "url_subdomain": "mail"
+          }
+        ]
+      },
+      "size": 11,
+      "took": 400
+    }
+  },
+  "oathnet_breaches": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "stealer_logs": [
+          {
+            "LOG": "my.onebip.com/login:billing@enjoyhosting.net:8oshvssw0",
+            "_version_": 1845706955570544600,
+            "domain": [
+              "enjoyhosting.net",
+              "onebip.com"
+            ],
+            "email": [
+              "billing@enjoyhosting.net"
+            ],
+            "id": "06533b37aa0a20e8",
+            "path": [
+              "/login"
+            ],
+            "subdomain": [
+              "my.onebip.com"
+            ]
+          },
+          {
+            "LOG": "http://www.enjoyhosting.net/roundcube/|billing@enjoyhosting.net|Matteo90!",
+            "_version_": 1845650140641099800,
+            "domain": [
+              "enjoyhosting.net"
+            ],
+            "email": [
+              "billing@enjoyhosting.net"
+            ],
+            "id": "0f24971f41a5d645",
+            "path": [
+              "/roundcube"
+            ],
+            "subdomain": [
+              "www.enjoyhosting.net"
+            ]
+          },
+          {
+            "LOG": "https://www.whmcs.com/members/clientarea.php|billing@enjoyhosting.net|Matteo90!",
+            "_version_": 1845672401534189600,
+            "domain": [
+              "whmcs.com",
+              "enjoyhosting.net"
+            ],
+            "email": [
+              "billing@enjoyhosting.net"
+            ],
+            "id": "357004e9761f546b",
+            "path": [
+              "/members/clientarea.php"
+            ],
+            "subdomain": [
+              "www.whmcs.com"
+            ]
+          },
+          {
+            "LOG": "http://my.onebip.com/login|billing@enjoyhosting.net|8oshvssw0",
+            "_version_": 1845713236580630500,
+            "domain": [
+              "onebip.com",
+              "enjoyhosting.net"
+            ],
+            "email": [
+              "billing@enjoyhosting.net"
+            ],
+            "id": "4f270812dea4dd22",
+            "path": [
+              "/login"
+            ],
+            "subdomain": [
+              "my.onebip.com"
+            ]
+          },
+          {
+            "LOG": "http://mail.enjoyhosting.net/roundcube/|billing@enjoyhosting.net|Matteo90!",
+            "_version_": 1845669935962914800,
+            "domain": [
+              "enjoyhosting.net"
+            ],
+            "email": [
+              "billing@enjoyhosting.net"
+            ],
+            "id": "8dbed01d3aeee191",
+            "path": [
+              "/roundcube"
+            ],
+            "subdomain": [
+              "mail.enjoyhosting.net"
+            ]
+          },
+          {
+            "LOG": "https://my.onebip.com/login|billing@enjoyhosting.net|matteo90",
+            "_version_": 1845678031417376800,
+            "domain": [
+              "onebip.com",
+              "enjoyhosting.net"
+            ],
+            "email": [
+              "billing@enjoyhosting.net"
+            ],
+            "id": "d8537e2973adb6c7",
+            "path": [
+              "/login"
+            ],
+            "subdomain": [
+              "my.onebip.com"
+            ]
+          }
+        ],
+        "verifications.io": [
+          {
+            "_domain": "enjoyhosting.net",
+            "email": "billing@enjoyhosting.net"
+          }
+        ],
+        "whmcs.com": [
+          {
+            "_domain": "enjoyhosting.net",
+            "city": "Vigevano",
+            "country": "IT",
+            "email": "billing@enjoyhosting.net",
+            "hash": "13fe35df8500ca281f89dc35d285d9ee:Q#gPn",
+            "host": "host58-46-static.194-31-b.business.telecomitalia.it",
+            "id": "15635",
+            "language": "English",
+            "lastip": "31.194.46.58",
+            "name": "Matteo Andres Eduardo Pasquali",
+            "phone": "3935181713",
+            "state": "PV",
+            "username": "Enjoy Hosting"
+          }
+        ]
+      },
+      "size": 8,
+      "took": 1834
+    }
+  },
+  "breachbase": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279a9c83329d2345f1\u0027,cH: \u0027keOuNLEgDovGuuoLLW8HG1.jxoKfyQkekz9Z2EoL1S0-1765031754-1.2.1.1-rkf3Aflov.EldVbqts_TEuBBKmY_8FcVek5.xNJ_giIdHyl_CBItn8rdx3vh6DRq\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/breachbase?__cf_chl_tk=i3huiiwvCHqL2Ctj8mQr6R7eevR8z_ITkLeKbCE7LrA-1765031754-1.0.1.1-6zXVdNCJVTPIPXVGEjEN7zsUAZBda7y9JMRjHAOAfh8\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765031754\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/breachbase?__cf_chl_f_tk=i3huiiwvCHqL2Ctj8mQr6R7eevR8z_ITkLeKbCE7LrA-1765031754-1.0.1.1-6zXVdNCJVTPIPXVGEjEN7zsUAZBda7y9JMRjHAOAfh8\\\u0022,md: \u0027Jb2kh7Hhijv9XDbMzADXHIgt47EOxbuPuIsa7unOZew-1765031754-1.2.1.1-g5WwVfweOUqvT6HypRhBO6NaND2_kdVdeEpqBPcMDsUenYuAOCxoGLUGHNv481mM3jTk_bcOZxmiZ8OArOD__1UP.7jILt3qqHSbBqxBsGjl7E.CrGNDJlplbpsNyyFKKulfcCGRRHrc3eoz6wToklon6YRXDGJTNsLRyCktMEmfl70xLve4bwhCBnuskyis7iEcMzflbocbeINhQBKGWIhemFtYectzsQMKt0AFiZDgJ.g7Pi_OjGhOLIIDK97PLECbq44uR9p8WTdUrkOFaYYvHPEHjvTQvF2GnEPrpNBjqbLmdbnmtmNC2iC.cccJut.EiMa7KoPAfNG4bby8xJybRj5APx9wenWNJwTBh7EA30jeGCNf_CW_hAZFGqLOTV.peQ0MOFc0qnnIivcySr6L1_5UeF.ypT4n7v7DMkmBXasrcmHztddEZV8KTtKs934EBqqmwc1rmcMs19_NjgGqNnhM5qVsveelrbexcDkh6o9Dh7wr2sY3wxH6.Rtgu6NxPmFJq6MkOIdPyj9PZRQwqiHVYQ5JU0pRGv4slUhE45qNiy.L5AUv9RoL4CA.tUP8.OVFmx7cloYSj_IU0VQ2DsRAdma5MuaQdDqMkwDWsO1Waprwf8_fCbXSnlU_sKdt3.jlE3pUJm2Rx_rQVpZ8DSKd_VcvKFgtyFwF6luwqkqi.NsLksxq3XxaXNBbnDSTc5XZ07VDdsHz6r4ZkhXpYnHcFb0aKpIkMX9lGSYzz0ZcRAyZ7pDDABtGWVkv9_SIuikxXVYaAPJ8T_uW4cVwk6TuxMzcxHWS2k0w0KrSujqFhw7_.xHdlj89Kws6aq0mnUgCE3gEsA2CZgGUCQ\u0027,mdrd: \u0027NZcNFzLEyh49tBrTVc_uLiS2glqkPMv1lJbQ54jo9Cc-1765031754-1.2.1.1-opzdXQKpFojBkEWfE.Xu1qNT9Oekf5yVgPBrcmqLgTn39ygFEMvl5KJXcFXKEZZeX4r2r4WKA2A4XJ2OYc3YUQng2LHRfB2eWW7SuBGJRydhleatqYB2GTbWxQRQuMWDOQ8W_49B2JhMVhhh8UkruJOg4CRiP0kuU0dA4hoRsCnul_yv40QVB0KWjOsBnC5pWX51_F1oQM9NZ4Hq_fci.6JV9_.21flJmC4t_KcPvHPe69JhFW8PSPgDPfVQ9u9JToUGKnN9MvCkQ40QygLY1RjD1oJiKQ0LFI5suru3WJiEWBPwdJpUb1.eU.9ZkSrI7me0GkYQt_t7BkCMJIYMXorg_xq3hFqXZYdi7o6D5UG2C127CZH3_i1AxTdLVHuT526sVlVfgm6vJ9HsY9RaKSf3h.o6RDTJNA2xWLJ9GTK6OQDv2sBUhJflsDhi9jSLHFbn9jvIPjo6g21PAXxBCqb6l3XsUozgNws0NhRCtNo0csejaXrcn73YdGyb1BgIesxLGlpnxli9.g5djKhHmSTq.N2XTnaM7lmGsRb9SGXw2eAoxCOGibni9jAEH0_epo0Y11K3gdkHGvLatjORQIcnoZcYt2h9tUSqgg.rgEkMLm2MB4TUcnWYwv03zI_T64ad_cRwonZKdAIqzrJgFmFmhtmjS_PJobMhT1MyOnxfw6MgFiyVD_S1RlUfszoRIBV_Ake4b2AActl852W_bfmfdFVoQpfEQEf6Hy8No8Ci0ngev0pdUkSaPG7TDv3JsJ2iTLDgzi7QOXtm0Lm1m04aHNTMvQG0X14KEyMlfbQZRrqYhCMUziokcMRC2Sa0DFDnDRoSZjthdH56vANwZ0uO2MJe64Mc5__z9DjXQMm7Oq3FoNz4gxeCX1vlg_obTqDPzE1_wiCj_hIUBQUxz2xM5ffuWSbl2zfzSrAorKOraAmJDuIhevkVR_8YuRn2wUWFOmEuz_aW_2z.UyNmeIWTswtQzsmep2A_m1oRRRCPad0L3DBkpLx10lL6K29P9fKwizsgpBAzMmHpqe73LaSueUKWBIPelZ_D8Z.nt54PJkKCVWk1CCn4.SqncM3tPrbAIrFIE.u0BeqDeMif7AaH.PZNd8IWyMMXwtBJhjlUqDnvUSDYXWoDqudc6XpDMuhPeMYnHwE2WlCAxW1NOQSPYpwX85SiIQKSqmeXYjg4O.MaqNYAMZ6uyMfQ.0IIE77GBG.sQsZ3tawHvB_pxh104hnIXPtU5WqaFL8fggUVUY9fwEOLYMRjrXc_cOmFMkzY1rFqwy_pCYmzSP4SEkwP8jHhciE7f6cUi5FZ.Q2.NePzlWJhivo38b.mDzHRNZVh4fBBY3gztU3eMtuqyrbWM.wpnDRnemKIAJ77FieKKq0Fe0M.ymQjj1JYODyssUKlYASfY91TKdSsZnGdeEnHWnzDHio1CgwMxMQJLSelwiy2B6AuWpcVYpulZfTv8HHQI.pxk5Kuh3mGP_LWEj.Ky7eMFqlj076zxzmobr_aUIYWNUF_f55mUI8CmSOqhar0ant1Y635ivRigEMAU7HlCseGWQtPJedWMI5ClIOQm9gc3O9NaPbbtNUQdzuY7pLRUnFggLbwZlvr1H4XhvzFUTHz04Dv_3tkmEsX_uF_Be21tmQ6MtjmdaBHY2pJ2qGbpNwODrXfGsQhjNrmE2gWamAwG9DnpdAVyAfNFYVT.XgdOLUH7ApAoNAEF2JjdtomWAPsMAD7hRAHPXwjggRGDe6luDzM0OrhKNhLa_odjPeZ9iFYjF1L5csQwuANI4G_9p9qvrRneGjlRLAWqSWou.wVprH4vztBs78GrkgdW6vB03wuBEu6G5_yBSZvOjue5CH6vGBKpeexQTDlbkkVZou8cjZE.EbZjGhwtddfSxTSfdQPjOxkTMUiwl04FTJfdm7RAGHmhDx_3T5GCQtRFNSdAP927hholvTVMtmkB2T1Nbo_QgCzPb5S4X0Dxjf15I8BSIDG1wN0ub7x1gDfhdDh6Sk.xQ1sLwQ4vFkxDufIJ85nTf_nJItSD8CamABfzWuW4bVwKnmxN1Zl.YoHkuaToonqtr00xWvTAUDpL0sOCnBufHx71e.9rIYFXbIx6DWULbaM8y3KxAHxZQ\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9a9c83329d2345f1\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/breachbase?__cf_chl_rt_tk=i3huiiwvCHqL2Ctj8mQr6R7eevR8z_ITkLeKbCE7LrA-1765031754-1.0.1.1-6zXVdNCJVTPIPXVGEjEN7zsUAZBda7y9JMRjHAOAfh8\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "seon1": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "ghosint.seon": {
+          "account_details": {},
+          "applied_rules": [],
+          "breach_details": {
+            "breaches": [
+              {
+                "date": "2009-01-01",
+                "domain": "moneybookers.com",
+                "name": "Money Bookers"
+              },
+              {
+                "date": "2012-05-21",
+                "domain": "whmcs.com",
+                "name": "WHMCS"
+              },
+              {
+                "date": "2019-02-25",
+                "domain": "verifications.io",
+                "name": "Verifications.io"
+              },
+              {
+                "date": "2020-08-30",
+                "domain": "",
+                "name": "Hopamedia"
+              },
+              {
+                "date": "2025-02-15",
+                "domain": "",
+                "name": "ALIEN TXTBASE Stealer Logs"
+              },
+              {
+                "date": "2025-04-11",
+                "domain": "",
+                "name": "Synthient Stealer Log Threat Data"
+              },
+              {
+                "date": "2025-04-11",
+                "domain": "",
+                "name": "Synthient Credential Stuffing Threat Data"
+              }
+            ],
+            "first_breach": "2009-01-01",
+            "haveibeenpwned_listed": true,
+            "number_of_breaches": 7
+          },
+          "deliverable": false,
+          "domain_details": {
+            "accept_all": false,
+            "created": null,
+            "custom": true,
+            "disposable": false,
+            "dmarc_enforced": false,
+            "domain": "enjoyhosting.net",
+            "expires": null,
+            "free": false,
+            "registered": false,
+            "registered_to": null,
+            "registrar_name": null,
+            "spf_strict": false,
+            "suspicious_tld": false,
+            "tld": ".net",
+            "updated": null,
+            "valid_mx": false,
+            "website_exists": false
+          },
+          "email": "billing@enjoyhosting.net",
+          "score": 0
+        }
+      },
+      "size": 0,
+      "took": 1942
+    }
+  },
+  "inf0sec_leaks": {
+    "success": true,
+    "data": {
+      "success": true,
+      "credit": "Lookup made by https://osintdog.com",
+      "service": "INF0SEC Leaks",
+      "results": {
+        "success": true,
+        "time_taken": "0.32s",
+        "count": 2,
+        "results": [
+          {
+            "id": 1669,
+            "label": "VERIFICATIONS IO 789M MARKETING 022019",
+            "date": "022019",
+            "logs": [
+              {
+                "email": "billing@enjoyhosting.net",
+                "domain": "enjoyhosting.net"
+              }
+            ]
+          },
+          {
+            "id": 902,
+            "label": "WHMCS COM 134K HOSTING 052012",
+            "date": "052012",
+            "logs": [
+              {
+                "username": "Enjoy Hosting",
+                "email": "billing@enjoyhosting.net",
+                "lastip": "31.194.46.58",
+                "hash": "13fe35df8500ca281f89dc35d285d9ee:Q#gPn",
+                "name": "Matteo Andres Eduardo Pasquali",
+                "domain": "enjoyhosting.net",
+                "id": "15635",
+                "phone": "3935181713",
+                "host": "host58-46-static.194-31-b.business.telecomitalia.it",
+                "city": "Vigevano",
+                "state": "PV",
+                "country": "IT",
+                "language": "English"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "results_count": 0,
+    "timestamp": "2025-12-06T14:35:55.172Z"
+  },
+  "crowsint": {
+    "success": true,
+    "data": {
+      "query": "billing@enjoyhosting.net",
+      "searchType": "email",
+      "ipAddress": "N/A",
+      "country": "N/A",
+      "city": "N/A",
+      "isp": "N/A",
+      "emails": [],
+      "passwords": [],
+      "sources": [],
+      "allIPs": [],
+      "totalBreaches": 0,
+      "ipCount": 0
+    },
+    "timestamp": "2025-12-06T14:35:54.964Z"
+  },
+  "inf0sec": {
+    "success": true,
+    "data": {
+      "success": true,
+      "credit": "Lookup made by https://osintdog.com",
+      "service": "INF0SEC HLR",
+      "results": {
+        "success": true,
+        "time_taken": "0.19s",
+        "result": {
+          "active": false,
+          "number": null,
+          "country": null,
+          "country_code": null,
+          "network_provider": null,
+          "type": null,
+          "description": "cannot perform HLR lookup for this destination",
+          "mobile_country_code": null,
+          "mobile_network_code": null,
+          "is_ported": null,
+          "is_roaming": null,
+          "is_mobile": null
+        }
+      }
+    },
+    "results_count": 0,
+    "timestamp": "2025-12-06T14:35:55.054Z"
+  },
+  "seon2": {
+    "success": true,
+    "rate_limited": false,
+    "data": {
+      "success": true,
+      "data": {
+        "success": true,
+        "error": {},
+        "data": {
+          "id": "64054314-a81c-4a9f-88b4-5c5891620ae1",
+          "email": "billing@enjoyhosting.net",
+          "risk_scores": {
+            "global_network_score": 20.22
+          },
+          "email_details": {
+            "deliverable": false,
+            "full_inbox": null,
+            "valid_format": true,
+            "minimum_age_months": 206,
+            "earliest_profile_date": "2009-01-01 00:00:00",
+            "email_randomness_score": 2.13
+          },
+          "email_domain_details": {
+            "accept_all": false,
+            "created": null,
+            "custom": true,
+            "disposable": false,
+            "dmarc_enforced": false,
+            "domain": "enjoyhosting.net",
+            "expires": null,
+            "free": false,
+            "registered": null,
+            "registered_to": null,
+            "registrar_name": null,
+            "spf_strict": false,
+            "suspicious_tld": false,
+            "tld": ".net",
+            "updated": null,
+            "valid_mx": false,
+            "website_exists": false
+          },
+          "account_aggregates": {
+            "total_registration": 0,
+            "business": {
+              "total_registration": 0,
+              "technology": {
+                "registered": 0,
+                "checked": 32
+              },
+              "science_and_education": {
+                "registered": 0,
+                "checked": 6
+              },
+              "jobs_and_employment": {
+                "registered": 0,
+                "checked": 7
+              },
+              "money_transfer_remittance": {
+                "registered": 0,
+                "checked": 4
+              }
+            },
+            "personal": {
+              "total_registration": 0,
+              "email_service": {
+                "registered": 0,
+                "checked": 6
+              },
+              "technology": {
+                "registered": 0,
+                "checked": 8
+              },
+              "adult_sites": {
+                "registered": 0,
+                "checked": 7
+              },
+              "delivery": {
+                "registered": 0,
+                "checked": 6
+              },
+              "ecommerce": {
+                "registered": 0,
+                "checked": 18
+              },
+              "entertainment": {
+                "registered": 0,
+                "checked": 33
+              },
+              "health_and_fitness": {
+                "registered": 0,
+                "checked": 5
+              },
+              "social_media": {
+                "registered": 0,
+                "checked": 21
+              },
+              "travel": {
+                "registered": 0,
+                "checked": 7
+              },
+              "betting_and_gaming": {
+                "registered": 0,
+                "checked": 8
+              },
+              "dating": {
+                "registered": 0,
+                "checked": 5
+              },
+              "real_estate": {
+                "registered": 0,
+                "checked": 3
+              }
+            }
+          },
+          "seon_fraud_history": {
+            "fraudulent_decline_first_seen": null,
+            "fraudulent_decline_last_seen": null,
+            "fraudulent_decline_customer_hits": 0,
+            "fraudulent_decline_hits": 0,
+            "first_seen": null,
+            "last_seen": null,
+            "customer_hits": 0,
+            "hits": 0,
+            "flags": []
+          },
+          "breach_details": {
+            "breaches": [
+              {
+                "date": "2009-01-01",
+                "domain": "moneybookers.com",
+                "name": "Money Bookers"
+              },
+              {
+                "date": "2012-05-21",
+                "domain": "whmcs.com",
+                "name": "WHMCS"
+              },
+              {
+                "date": "2019-02-25",
+                "domain": "verifications.io",
+                "name": "Verifications.io"
+              },
+              {
+                "date": "2020-08-30",
+                "domain": "",
+                "name": "Hopamedia"
+              },
+              {
+                "date": "2025-02-15",
+                "domain": "",
+                "name": "ALIEN TXTBASE Stealer Logs"
+              },
+              {
+                "date": "2025-04-11",
+                "domain": "",
+                "name": "Synthient Stealer Log Threat Data"
+              },
+              {
+                "date": "2025-04-11",
+                "domain": "",
+                "name": "Synthient Credential Stuffing Threat Data"
+              }
+            ],
+            "first_breach": "2009-01-01",
+            "haveibeenpwned_listed": true,
+            "number_of_breaches": 7
+          },
+          "associated_domain_registrations": {
+            "exists": false,
+            "number_of_domains": 0,
+            "domains": [],
+            "first_registration_date": null
+          }
+        }
+      },
+      "timestamp": "2025-12-06T14:35:59.687Z"
+    },
+    "error": null
+  }
+}

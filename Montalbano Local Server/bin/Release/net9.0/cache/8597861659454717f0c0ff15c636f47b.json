@@ -1,0 +1,536 @@
+{
+  "leakosint": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {},
+      "size": 0,
+      "took": 72
+    }
+  },
+  "breachvip": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "ghosint.breachvip": []
+      },
+      "size": 0,
+      "took": 666
+    }
+  },
+  "xkeyscore_old": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022elasticsearch error: map[error:map[index:leaks index_uuid:_na_ reason:no such index [leaks] resource.id:leaks resource.type:index_or_alias root_cause:[map[index:leaks index_uuid:_na_ reason:no such index [leaks] resource.id:leaks resource.type:index_or_alias type:index_not_found_exception]] type:index_not_found_exception] status:404]. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "akula": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279ac025b81af13cd1\u0027,cH: \u0027u8fgxKKiB1mkLLrfpXp0BfRtXyXfPzKzPHpl6dp_EXY-1765405413-1.2.1.1-A4V4_czwv8wrvdeE0syalpJNhenNDg8hAWly6p.HaYBNSH0h6wObWbDd6uHoSxK4\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/akula?__cf_chl_tk=XupdMAET9FFx81DeFkwX0fEUbqyt5dHU.uIO3re8KxY-1765405413-1.0.1.1-5X5z4yE90mnbkOs6OuHc62vYJfwpoi8FQ9eOUw4WGU0\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765405413\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/akula?__cf_chl_f_tk=XupdMAET9FFx81DeFkwX0fEUbqyt5dHU.uIO3re8KxY-1765405413-1.0.1.1-5X5z4yE90mnbkOs6OuHc62vYJfwpoi8FQ9eOUw4WGU0\\\u0022,md: \u00278gVLbn6mK381G2hGPOBnxVoVrDKos1NhGymcUdhxwhc-1765405413-1.2.1.1-jIbD4q0IIfGvxJ3RfXG5u5qV3YufneNybEzJBRPJMgP7QJQSvKJ2y1KRAU.TZB10p1NEipfqjXztG4wvIN55UIL8cTx.MJAOXYd0FhdSPUG7Bsvk9m19ZKWJRNHP1xsKCO7C_s75Zk9mVMK4_Zgk2D78GJZJcvK2PuBr4GUyL71fxCDsfH5tfm70CCdjl9G1FmWja2EGfl4yWMIuqj37j1uwCakiwCO7BUoL3p1_IcP8c3uHrOug3o9t1Y5634rDXYX6uiJQfsW2wXOr83ZPtviT5wEEN9Bn6dkW146vRwVAK0_fNB3bOZQ1n79O7rfzOUYy6mk2lZ3liu._OIUoAy9AQTDgdFHLtOcuci6E6bbL1MXRWQI.WgIFmmeOIxN5fEJ4gueoDW8kUwGE0yGrtO6VUtuAll9t9P8ol9ydkzbUbQElcL3QEKklfzSrYfPoISpnOwZPIOyMNa4vCIPmk1OtyyQ28YHN7zYvBl1OYmgccDVGlB35sK66s77ZqW.4xa_DB1syjYxjiEtkLLm4jpFkJrtDZwW_9lLP02UMiTdrtxODZ_aVItRZ2UJtkoXz1Qj.VgDBnZdqT7Ggzkn5fNRP93qJIwU1IIXOLfCgsYPqgXzbrm3yjwbICaiyXqQbTQClhVmgRcUFEBSP_0ISdEY.Jr0OhkqIBQpDcVqnWebBZdej.tZMWZrelBQzUAlXW6DiAhuZ054TLnzJXui8WqSudMLX.A4_mv.kcU4t8ze_996UV6pfK0dFVtiSQypP.6G3ApkBYr8Aek03b11FXF47A34Mpn62Z9lzDA7OuB_lF2ew26ld7708eHh8WSGochbHQ29S.znx0U0z4PrIdA\u0027,mdrd: \u00276QtmM4KG0ZAmQVNK9UhX9AJ7CpEd.vIqtWwga5MfRp4-1765405413-1.2.1.1-aCznQb6JjzRaK4LKB3TTHPTtoqjheFWvD75UC9.5KYYdORNIlKPdZKq86kFq1XEFJ5RB4uVz5aa2Q11_DSzcvsZpyPCB7Qf.rU_5ctyACtVnmz2DOHU6BAM2z6j7CMajRj6AES2ndrKdvLUhV.c.zDvHKdSwGrGrxFo3f9jXbS_2PwhfnA4DGJEti1JISadNRYuLg.i1634PCXse6yrJ4TZ8Bz_RLJYVnQ6BdFQ74LZM2g7z.2BftH69S4JcoE6T4aa8lkg1lMrJR7Z7cB8ZSgH9b9IsTJVPCv.qVa0_gKhM3twxM8p2sGlM5k.5lDTXqWqo.FvUcsWLYlWeiZ157pQK.AzJA9s4nTJByQGpWTjmiIl42lIqJO3JRFjGsJmBFE19npaBEnT4Ik9KVa3a6PEYaTVjgnlndYEuSXaHWuQodqdfiWwhn.4aBFuZ3j.I2eTU4J2iZxlhdopBJYMSXUqX_EbwmdCKfieLuwujIDiltxo1uabFNCsv1hK6lP.ewDnAelR8l0iDgKQZnB5rel3v4kxiNcZaaDyerCKH1NwZSFXNLj_8O0y3GnmdxIxjyZc4GUY1TO1zeGkg_K3oSv9zz4qt7YIX4TUs3hcQCdSvIWBVHX4teGRmglPlHCI8v4OUYypzYITgEfZuCO2iPmRK4VX__98sRLOns2KDG.r4RuS1vbvqDhPfo_gCQScx6e3RMqMPxduqfG2sbdIvyDz_N7pLXNOtkcXCeaReapmT0G9Xwjbq65YXnroe4HqRlRRPpRDzrMmMMxxGKiNTn8JNJBODhLk_XzO45k4oqg1.qWZ0f3eX914MzIDCdOub9u7Tlwvu9hs16Qinz3zmomECdPWJJWbrukIqzruV1yrwiAuQEX0PHbZILUfX0L2BrXtrZrdUcYHHA.Od4ggjKrt.F366VzQiB1aE8U_gRUitjSI1pkgYpJY0IB14PVIr96O2C7FHGHS6vcuVG2QC_uoebbE7ebfIVR0c1gH6UIy33yHX3sTbHoHRpvJtn5DfCJzLEleq36qFoBYzVzaiMXvxkdj7vnqzdsVxIXk9kbB10.eJXHdVXAMUGGWG8GsMA3ulGQoWhsLlxqTJmDuqKA0hMCSK7E.GsFntg9RoPBmk5LSc5t.lmPvuU.9yHyZAWHKe.10m6RJOqN._eHfeeGWNkrKVwxoVeRf6UxsrlrTazyqL32AJuD20cZHI1h_hqw.glBs6fikmvagZ3DybKTTjWzqDxtzCGm92bE_1b8Y5uxTxfsA0pZZc0aOzR631Cq_VqjSwxg76FbO6gCfvOLe7BDf6X81JZDD6BASSFSXQYkrtqiR7fq3R5f10zFtooHIYAGadjFkpt2GWxfTCof6izQlJyVeInWisv9vhT._9WnSg1Xrx1Rsrrpy6aaM_e2yg.xYWO6Lh1HtWymyakRMcZI0DMmNO7cQusMZBSmZbHD.gCfGpeLseko6iR2ZP3LBdFu3tCFGfgngdCalB.sThcQxpKP0PrxVov.6OdhtpJ5qIel0a79xH7BVtO9n4IXOfb_gUhveVEHAdsl753S89d0zw0G9ZcZVZvwijafBlej0HxUc6I7Yy9p7Tjir6WufN0zPg_mfXiljHMg5TuKhFnBn8slfP3gz_zJwlyJkEekQ5HCmkXF4NFpIPT7E14WLL.HrrcBP5OhLBKMd6FPtUkuiHHLMrx8zgofbbPUGrbuQ_s72Xpcqbv.aV6i8WJ19K3VL2FgZnF2Py0Z4W8Vj2M0mTV2vaQlxGe1hhXcYds0746xhD2GgPfEdRq_0dj1PWD0ZEidn8tEtWD9N3KITdaKfcEg.o3fUgGhc_MgfMLVd.zx9jH0YV3gFTOgWr9DBq3rILGXSvqpOpcGNWvq_nrsUzxVPhCz4odsyYF75ThgMRQdYNfGBiApsJUnVl6D3Bw6NSk2cO2GpGKUs7UPzZpeEJF_3LCI4ueRKWmo5_be3ZHFkIdQ3Ad8GZREjRtei4Enrv3Erw9LQwLM3ctmeRYavdVVWKeqXzbKpiCbJKb9uqzBaryPL3DHQlftrdnyUpdXbNp8l55LaZ7aaoY4iLS1TwBdGn1E.bdbG6a3w\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9ac025b81af13cd1\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/akula?__cf_chl_rt_tk=XupdMAET9FFx81DeFkwX0fEUbqyt5dHU.uIO3re8KxY-1765405413-1.0.1.1-5X5z4yE90mnbkOs6OuHc62vYJfwpoi8FQ9eOUw4WGU0\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "leakcheck": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "Stealer Logs": [
+          {
+            "available_fields": [
+              "password",
+              "username",
+              "origin"
+            ],
+            "compilation": 1,
+            "password": "Aotebellissimo",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0,
+            "username": "Blazesonda066"
+          },
+          {
+            "available_fields": [
+              "username",
+              "password",
+              "origin"
+            ],
+            "compilation": 1,
+            "password": "Blaze066",
+            "passwordless": 0,
+            "source_db": "Stealer Logs",
+            "unverified": 0,
+            "username": "Blazesonda066"
+          }
+        ]
+      },
+      "size": 2,
+      "took": 60
+    }
+  },
+  "hackcheck": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {},
+      "size": 0,
+      "took": 164
+    }
+  },
+  "oathnet_stealerlogs": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "unknown": [
+          {
+            "_version_": 1830909553337696300,
+            "discordid": "672561102755725333",
+            "id": "65b79b053a7d85ba",
+            "username": [
+              "blazesonda066"
+            ]
+          }
+        ]
+      },
+      "size": 1,
+      "took": 1908
+    }
+  },
+  "osintsnow": {
+    "success": true,
+    "data": {
+      "query": {
+        "value": "Blazesonda066",
+        "timestamp": "2025-12-10T22:23:43.161Z"
+      },
+      "services": {
+        "osintdog": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": true,
+            "data": {
+              "success": true,
+              "credit": "Lookup made by https://osintdog.com",
+              "search_term": "Blazesonda066",
+              "search_type": "username",
+              "results": {
+                "leakcheck": {
+                  "success": true,
+                  "quota": 999999,
+                  "found": 2,
+                  "result": [
+                    {
+                      "password": "Aotebellissimo",
+                      "source": {
+                        "name": "Stealer Logs",
+                        "breach_date": null,
+                        "unverified": 0,
+                        "passwordless": 0,
+                        "compilation": 1
+                      },
+                      "username": "Blazesonda066",
+                      "origin": [
+                        "android-app:tv.twitch.android.app"
+                      ],
+                      "fields": [
+                        "password",
+                        "username",
+                        "origin"
+                      ]
+                    },
+                    {
+                      "source": {
+                        "name": "Stealer Logs",
+                        "breach_date": null,
+                        "unverified": 0,
+                        "passwordless": 0,
+                        "compilation": 1
+                      },
+                      "username": "Blazesonda066",
+                      "password": "Blaze066",
+                      "origin": [
+                        "signup.euw.leagueoflegends.com",
+                        "steamcommunity.com",
+                        "store.steampowered.com"
+                      ],
+                      "fields": [
+                        "username",
+                        "password",
+                        "origin"
+                      ]
+                    }
+                  ]
+                },
+                "keyscore": {
+                  "error": "Insufficient credits. Required: 1, Available: 0. Visit https://docs.keysco.re/ for more information.",
+                  "status": "failed",
+                  "http_status": 402
+                },
+                "snusbase": {
+                  "took": 72,
+                  "size": 0,
+                  "results": {}
+                },
+                "hackcheck": {
+                  "found": 0,
+                  "databases": 0,
+                  "first_seen": "",
+                  "last_seen": "",
+                  "elapsed": "14ms",
+                  "results": []
+                }
+              }
+            },
+            "results_count": 0,
+            "timestamp": "2025-12-10T22:23:33.622Z"
+          },
+          "error": null
+        },
+        "osintcat": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": false,
+            "error": "The operation was aborted due to timeout",
+            "data": {},
+            "timestamp": "2025-12-10T22:23:43.156Z"
+          },
+          "error": null
+        },
+        "snusbase": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": true,
+            "data": {
+              "took": 95,
+              "size": 0,
+              "results": {}
+            },
+            "timestamp": "2025-12-10T22:23:33.359Z"
+          },
+          "error": null
+        },
+        "seon": {
+          "success": false,
+          "rate_limited": false,
+          "data": null,
+          "error": "SEON does not support query type: username. Supported types are: email, phone, ip"
+        },
+        "keyscore": {
+          "success": true,
+          "rate_limited": false,
+          "data": {
+            "success": true,
+            "data": {
+              "Stealer Logs": [
+                {
+                  "available_fields": [
+                    "password",
+                    "username",
+                    "origin"
+                  ],
+                  "compilation": 1,
+                  "password": "Aotebellissimo",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0,
+                  "username": "Blazesonda066"
+                },
+                {
+                  "available_fields": [
+                    "username",
+                    "password",
+                    "origin"
+                  ],
+                  "compilation": 1,
+                  "password": "Blaze066",
+                  "passwordless": 0,
+                  "source_db": "Stealer Logs",
+                  "unverified": 0,
+                  "username": "Blazesonda066"
+                }
+              ],
+              "ghosint.breachvip": [],
+              "stealer_logs_27_06_2025": [
+                {
+                  "login": "Blazesonda066",
+                  "password": "Blaze066",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "signup.euw.leagueoflegends.com/it/signup/index",
+                  "url_domain": "leagueoflegends.com",
+                  "url_full_domain": "signup.euw.leagueoflegends.com",
+                  "url_path": "/it/signup/index",
+                  "url_subdomain": "signup.euw"
+                },
+                {
+                  "login": "Blazesonda066",
+                  "password": "Blaze066",
+                  "source_db": "stealer_logs_27_06_2025",
+                  "url": "steamcommunity.com/openid/login",
+                  "url_domain": "steamcommunity.com",
+                  "url_full_domain": "steamcommunity.com",
+                  "url_path": "/openid/login"
+                }
+              ],
+              "stealer_logs_28_06_2025": [
+                {
+                  "login": "Blazesonda066",
+                  "password": "Blaze066",
+                  "source_db": "stealer_logs_28_06_2025",
+                  "url": "store.steampowered.com/login/",
+                  "url_domain": "steampowered.com",
+                  "url_full_domain": "store.steampowered.com",
+                  "url_path": "/login/",
+                  "url_subdomain": "store"
+                },
+                {
+                  "login": "Blazesonda066",
+                  "password": "Aotebellissimo",
+                  "source_db": "stealer_logs_28_06_2025",
+                  "url": "dKranQB7c5H2WKHJF5rygyRh5-vrf7ZVODNX_XoJgJ5YncxgwK7vbH1kZrYCLmv68MEawe5nFA-sfKQk9mrbFQ==@tv.twitch.android.app/",
+                  "url_domain": "android.app",
+                  "url_full_domain": "tv.twitch.android.app",
+                  "url_path": "/",
+                  "url_subdomain": "tv.twitch"
+                }
+              ]
+            },
+            "count": 6,
+            "took": 576,
+            "source": "both",
+            "raw": {
+              "results": {
+                "Stealer Logs": [
+                  {
+                    "available_fields": [
+                      "password",
+                      "username",
+                      "origin"
+                    ],
+                    "compilation": 1,
+                    "password": "Aotebellissimo",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0,
+                    "username": "Blazesonda066"
+                  },
+                  {
+                    "available_fields": [
+                      "username",
+                      "password",
+                      "origin"
+                    ],
+                    "compilation": 1,
+                    "password": "Blaze066",
+                    "passwordless": 0,
+                    "source_db": "Stealer Logs",
+                    "unverified": 0,
+                    "username": "Blazesonda066"
+                  }
+                ],
+                "ghosint.breachvip": [],
+                "stealer_logs_27_06_2025": [
+                  {
+                    "login": "Blazesonda066",
+                    "password": "Blaze066",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "signup.euw.leagueoflegends.com/it/signup/index",
+                    "url_domain": "leagueoflegends.com",
+                    "url_full_domain": "signup.euw.leagueoflegends.com",
+                    "url_path": "/it/signup/index",
+                    "url_subdomain": "signup.euw"
+                  },
+                  {
+                    "login": "Blazesonda066",
+                    "password": "Blaze066",
+                    "source_db": "stealer_logs_27_06_2025",
+                    "url": "steamcommunity.com/openid/login",
+                    "url_domain": "steamcommunity.com",
+                    "url_full_domain": "steamcommunity.com",
+                    "url_path": "/openid/login"
+                  }
+                ],
+                "stealer_logs_28_06_2025": [
+                  {
+                    "login": "Blazesonda066",
+                    "password": "Blaze066",
+                    "source_db": "stealer_logs_28_06_2025",
+                    "url": "store.steampowered.com/login/",
+                    "url_domain": "steampowered.com",
+                    "url_full_domain": "store.steampowered.com",
+                    "url_path": "/login/",
+                    "url_subdomain": "store"
+                  },
+                  {
+                    "login": "Blazesonda066",
+                    "password": "Aotebellissimo",
+                    "source_db": "stealer_logs_28_06_2025",
+                    "url": "dKranQB7c5H2WKHJF5rygyRh5-vrf7ZVODNX_XoJgJ5YncxgwK7vbH1kZrYCLmv68MEawe5nFA-sfKQk9mrbFQ==@tv.twitch.android.app/",
+                    "url_domain": "android.app",
+                    "url_full_domain": "tv.twitch.android.app",
+                    "url_path": "/",
+                    "url_subdomain": "tv.twitch"
+                  }
+                ]
+              },
+              "size": 6,
+              "took": 576
+            }
+          },
+          "error": null
+        }
+      },
+      "summary": {
+        "totalServices": 5,
+        "successfulServices": 4,
+        "rateLimitedServices": 0,
+        "failedServices": 1,
+        "hasResults": true
+      },
+      "mode": "individual",
+      "timestamp": "2025-12-10T22:23:43.161Z"
+    }
+  },
+  "room101": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279ac025b8db713cd1\u0027,cH: \u0027Bpxpp9MYVM_7NYDeDatilmjq7uOFfpekBPOleFXN4Ec-1765405413-1.2.1.1-e4VRmMP2NAfpQEm4CNhvDLfsdCbb_.RRbcGt5qJvnPbQYBaDmiAJiK2kHGvYdJE_\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/room101\\\\/analyze\\\\/Blazesonda066?model=gpt-4\\u0026sources=true\\u0026use_case=investigation\\u0026__cf_chl_tk=agLQHJ6W_z1LbH9sppNhJg8f.vLHvsu70zFxCqqusIU-1765405413-1.0.1.1-waukzSHA8729X6ikWuZ1sgcgQQxxhjK65E3txfQSwi4\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765405413\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/room101\\\\/analyze\\\\/Blazesonda066?model=gpt-4\\u0026sources=true\\u0026use_case=investigation\\u0026__cf_chl_f_tk=agLQHJ6W_z1LbH9sppNhJg8f.vLHvsu70zFxCqqusIU-1765405413-1.0.1.1-waukzSHA8729X6ikWuZ1sgcgQQxxhjK65E3txfQSwi4\\\u0022,md: \u0027CoS1OGndYLYw_c__SyuCVBtWJX..ptYle_z6GmMHsMk-1765405413-1.2.1.1-9AMNQly36lFogBO5w53c8gnu78ZvyYc6oQp4WOAtYvBOFC6XJGBbcpXEBtYvx0jcFE1tFVWIWtP3i4s1xEwrdYllnEfhzR.8utmaz4VbRHP.8DMtSZ_z.N12N1iKxhKMdNqb6Wun9_tmeAJmaTzHkZVwgq0yRsQRIfbr0oouddccPxOKqQ3CNx1yIZmmk2KvNk5MIfU7t9QzCDoQ1VUTIMUwTOHQFx5JY6rKVrZiWlR0wKKNNITptXkK2WHGNCHu9bS6ruy3pFsQ_t7dbAzCFmY_Sm.4WVKO5aYKyIM0rKwH_rEOqWCp0k4xPJhfXMn_cVkQUbW2964RrXZFnz65R3yBvAu2xg9zfdsJqKS099hI4F6h3GXwLoqGlOyC44F2ImiSEguD1fqWyEv2p2h16i0LjOj0v1PLjgUOC7cf_y4xYS1ixLnAgEjLRSO7H6EkpvdWord5OWh9b2IDYZB9k7q2XaouOG_VpFpTNRBhvz9Zjc2.0mIV0NdVPzZ63aeB9t.lTGATzakMjXHBO_VGiOAt6fSSDr6S39JrqXMnIT7TrfFjmgSAyKlv4Ii9Kcm3jFbXKJzfYezXb3KiqCkOUsnyR1EHjc07XzT8nfMA62sdNvkdFp72i8bWJFXnqJSurxO4AnqZ.uoU3hwibZr2MOMfwQwdRX8c.gGHLhU.ClIqHwtEdKHzTHJI9B_PL9V9aXicaCeeaDR4SHtMtsNg5ts8f1F14OZbfTRtEtGm_IbbhR9X1zYY4FxtviHPyqPlCN5xOHA2DZuCYshNjUGFB4kSUU6qoK1kAW7uKaKcgjdcj.4U_zI9en8Qal1OClXGqyY46_4O.RX3GDzyo7VxjiGC2aB3KLAP31G6q0v.PyhPyCd0nRHVeesmf9YH7.a2Npdl.kUezTI3Bd2zZ9_AvoLPTXDxiSoguxbNB4N74nE\u0027,mdrd: \u0027lCd_MNc7rvi8dwYAaaD6v_XTVa6leaD5YX4s41CqRXE-1765405413-1.2.1.1-z3dcJEHvAW.ej5LzhOlCUK5GsOYeecugNZdqF.PvtbYJq4LcTlnFWqorR4xX8cd61LPc_2wXs0q1ykIXdDNnB0Wim7U90Keiqawgl1.uT581pa6iQ_iOcgVK8nsGc0CwGAJ5Y0QR8qkATVLXiRc9clVbFekH9TgyENltzDLEk1abG6e2meXhmQpQEUrCpMw_THFf9KhYhA9KfWARwzQVoQPjKO0Kv2.8KtokL_kk1yrLwqVxFdGHE458oavK50k32FiWEOdJxvzLPgvo.HykPSHJEcoMJr7AR8vGZHJ6bZ51WBg9ENW.NiLVee0WnghptdmIZHg7QcX5_B_GTP7r0vkvHeCqgjHRjwWQ9m74wjtSGjPKKnDNWBtEHWlhkiEbPq2fhpPE4va8rwmaQ_yTA.ZnYVNJSb6ePFo9bC96ahYLiM90TrxcbjKZ_zPB2GuihCkogzLDhhWuF1j0KzKoIWoG0worfcPfv9mUVCSf2FKjEP2NvGEldPXrIZ2PWc30g3tGSSjTVF9A3LQpwegy.x7njDEdguLjcXvVj0kjF.7bxBJQPjsnSm_1KaN.z6MgFQl.7sw9CUHtyvUx9xu2uouBn8DbOMyqj7ZXwyxWiT5zz72hRstlc6GbGkiXKIAwKwXNQtnKdceDFBx6kdThOVmkgdWPbJ91PyC5avz73pbRJWR.n5G4YKwi.fHQ.CAl4BP5jrx4br7o0WUmaPoRcG2cFVKNUBDCYGHOrIVPoyutiBY1rjDWRVbrtQw.1p957lWePK1tzunvnOXhEw4pb9Z_5YRxMnIelaLM1CCltaSCl4fqSdG_6oXUoMBAHIHi70QpLfYxlCv8RGGwoYMzHM4ZWpt8g_QStva94dI6ZXiTruI.mMskYyjJcww9MTqGRAQE5TToe2pmuIdfHExuUy9gavpSc.6HCtUpnrlSUqlfflbgAdl_LFd8ALdmR12Mu.cPDIob2WfrvKGvFUgo0HSvibnOeiUCxZrQjZbTpgSaijdYiLZWCnAhhE7UNnahcRSTmDW9oELSp8uOwTFLNDtkNaxpwdRMhfcRr7razVpHBghfASh.otzXueg5c6ZjOUam8aS3TsOtuClDvzmxE0z7ka1lnuoyBJTt.TR1btvK_RgbDZzGEnBZVs44PLkjvxQDJawMWZ9R488_7xJK9DKTlszrrqDrwxI4LhOy.IE0.T1SzOswQJJ4wxYR5iD_5GmacTrSk0RiyJzFmy6ZiGWClmT1Z1s.XNsCKg4NVZA5I_48zpOyCAxD1CUjmR__0uhG_nf7a.g1Am4U7O9eQAaVk4FYUVsgIB8eIneOexNmW2ZKoKiWaCQX5LfigQ2t820IevxHfR_mGqwQrg8mwR_kXH1VKCalXBuQ5yse7K3VHD1BOb39Tl5d2KAo0Wh1zzj8H_8VtqHg9E.YAuQ9fNiucrIXp9RCSaAz6STws0L6ihLs5_poRcr88f8mhJLaJH1ixJT9fU74HiUzDtU1YPkZJSPUVZcfXU25CN5zp7tIBszTYCMTas97YnDsXZLNXgPuo2jEcYgf7bFqMtZ9U1yRlk.QAXgckHczXYIu3An_eqfz2K7ac8jX21uNydOiH1hZJWNyVCD59A1dgBlyZ0dDZwvzsPsrpw9zeZOb1JRGY6DSj7pkY39qL7vanc.4wclCEf_8r4CSTtDdWg_h_mXwjyFWu5fI03MWwZoVqxJsK5YQWxqeMeOl8BxmI662ETBOmtZPMrFJyu1lJ.Ro0g509JnA_r.cRAixqieSIBcChddTkqvghxkBoVu.9NZNL3N8_lpxu_8ufM.E1HaOVIWhpMkZw5VEx8TGRUCziqYyQpeCg2sRE0H81C6UR4i4xLppKRREd6NQaTfd5T.Vh1UjhXc2H_4y56pPwik4ptzgWiRgCp0yiRwEBSZJzKf.ycblmDWLoIB3oe6KOsfOg84YRjCJGS3H1T7gYqdOWy3QtILFsDRFBzSc8i3GnLLviJBI.Cz6.LDWwYJnnvK4xA\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9ac025b8db713cd1\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/room101\\\\/analyze\\\\/Blazesonda066?model=gpt-4\\u0026sources=true\\u0026use_case=investigation\\u0026__cf_chl_rt_tk=agLQHJ6W_z1LbH9sppNhJg8f.vLHvsu70zFxCqqusIU-1765405413-1.0.1.1-waukzSHA8729X6ikWuZ1sgcgQQxxhjK65E3txfQSwi4\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "leaksight": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279ac025b8bb623cd1\u0027,cH: \u0027rbWQEslkG108ak6.xcxPKgi8UkL4r6EuERwXD4hoZk8-1765405413-1.2.1.1-BCM1UbWHcmEh4CqMX3pYEzqzA2xlBSn2mePm2Bnq78mj1Eyg96yh7EnWBwddvSLi\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/leaksight?__cf_chl_tk=FTLMdWSt4r5yB_aJjb_xsjgI_bG8L76YnCOOGFD6PNk-1765405413-1.0.1.1-fSmE8VSp1doiydEPSENQTuOiy00Tko4gTu_STofn3Bs\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765405413\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/leaksight?__cf_chl_f_tk=FTLMdWSt4r5yB_aJjb_xsjgI_bG8L76YnCOOGFD6PNk-1765405413-1.0.1.1-fSmE8VSp1doiydEPSENQTuOiy00Tko4gTu_STofn3Bs\\\u0022,md: \u0027yGiMH_jUprzoFKpfg9HP0BZkLGVawf8EqL0Laf1im7o-1765405413-1.2.1.1-o2jU0YmuCV3vg5Uqi1dLrb_1HF01XG0iK1aqrLAxibVItxWIQx7HxAK3tPsAXxbn1m__iDlQ34MFoB1KQQESkolsN8O_dXV0NADPvNd5bBud0E3pkVbzZDanjb9n4A.XFrKTzSQztMpd2dslQfbog4_yF5MmHrhJJyPvr01Cfxe34c8ed0bd1aAChpIDkFwFhZINp5AqgAsj0NwTcn1.kaMSys88GSjtxYPfbSZZ6sotAqm1QoXhoMAx3xXiI6_3mWlk2ZBgGT6ErBTL4M.D__PkyEr2kVMEgNaqLu7ZoqCvJrOvlpCARyieRMrGCUlRCDAPxAg2WiNcv7KtJnMhzEIrmPt2Y10JHsLu.iyHFjmeEHhZc8Kd8LO5LBkUgxutqR1Nu9eOA1hAHAAvfGcwjWfEHPhBjEqKzocXBp_aicRiWChxmJVjGPODYmAIi4uRfiItcT1aICW8RNUPHdMGpi.a0yywB_.Acv5.OakI5JB72ukpRTMtYLNR9By35uJcXWovEpv9c627ULwn9rYDmVT.n3IOtJ3vNHYIyjiiKiAh0XHt001fJcRPllwtsZVhGTdon8RkPiARj0DHoBrMJ0QsDZfMnabX6GHAPFcvcwOPCq7IQIDLoM2ugSqxEXDCkcbEGXuItn6RqzfcTJLW363n_pp8C1BGsDrj.v3Fe7u7Cca_mLj27e4ClPBq3nZqMX3jKXXl1kJc4dGqjVHiA64g.iowJfmWxxoqWzkI_gAaEdzkTdOzdun9M7HGRlTzlCxyAnfuGUKB_wU2.lxsIyUkWasmnYHT5Ic55sHFNKop2ueacBKqIPgFlTotx71s6Z9i8FvIyIetCJgYqIgZqA\u0027,mdrd: \u0027wlQpeXx5Cb6321uugaRbuRQEx9enC4wSnFReIBHDsaY-1765405413-1.2.1.1-E_3p4tD1Mt.agt3x9bABL7ryPCqIziOxpupkUNz7r.rUIS7wwXPtFpA4MtePu4unty1hFOxi0OJQ_1ubqUNTRbePM0XhmwlLbHOhzeLGxrwdIEhxp4_ljmfsao9OKbzWSWV5CNU38BNDJl6Ph9C509Uxt2PbMOBiwcEODHYWx9_KgiKQOA2snNrom0jfss65iGQBNVsYBCFmLgvvOXeSSv1UV8pyRcsdFvEppXNEe1cjzEjtX8gKHXV8NmG_LNqMUnzAD8wJGR9QI8JPaPIgY._NntD.juwnALolTlXiSmU5ijNljyLozrIX3.cKRLSR7xs.hDoQQRHhO2UM2hYJmDAWYwwT4j9Z7f4zbvuYp4YNiczAl.Ua2cHR4gJ8fwQCfwaF6s0Hjji2kfSsJitsrfIp8w.ha3y5ctBHjVMnDaIH7Pa5VWrS6i0oF1QfsDn.eNWkGX_MI3EJVxnzeV44vAWJlbo3DM7U3pw3SAkixNXvrA_3HK5v7SN2AA0VyXZEpn8INSM1U6X8Gd0TPRkeg7PF6AW6Xl2sApHnN4ud.xGbJET8mJAMgYccjyGc3jnCg6zLvZbMOAYUz25Fg2RsvJEMWAntl797glBbw8BwVYRE5DkjMzjemkco_at0hjjSzPZNKHqcqZsw1VZxYM.Vn_o7vDMsJFQiSQm69hW0FwJxuhfXKKn7m57XErUt9DDk1QvViORawy.ewuhIUbGXiwqGclzwizrVq87sRUbidT6tCDI7upxa8M9ofKgY4ceID7IfgmHd6Te5XTYevg0vDZmKMcvMvTTGlKBPE_BL8uNjSmEZJSxKoZnsKxhT5fq7PcuECxzoBck268_Ua7gQlf6njWrcu2x4QRzqD41X4MFt9Kevv0cyOqDIpQxH3sScgQsHx9cdKRGBeVqpiGhgkpJt9.6svg.H2qdEBChKUvC.wL.3V5RU36up70nL8nRUIjOoOBuqgUyypLxQ4tmgyQzGhoWwehu5iPSHHpKXEIbv8belJRk8bt6kC0CD0o.wYbAe3WS8Vtzq984JMQ_SEGUfgnUCrpKbE2WcDBJBUdO5JSe_ORv1Vixac4y.quVx7wlybOdZ5.HFq.MVNLu8J1JbDIjLJIBDjKdseqhh1YD67IvFKdhsyAN8V.MOYoEyIPSGfnkIFkPLtvfD1qnTbIgdkmA_BksQg1TzYaEUsjIu5qIPGu83P8624gohRUUR7S5rOQxUSGVTwGXgmmpClk92LckDHggwL9hxko0XtnJWX1DuGsNukGmyPpSOVjES65GifuR6uHRAVxKisxDpmKTE_XBbJJZfFXDQ9hok4uO0CcpUWEULC5i81upINQRvxRw857QCH68jkk6h.CZYK6Pc.ttOCr4PuS1bmXLwpTpiSFQ5qdKs6_M_e3TQS4b5z9ytJmCdazTUNhy0Z2t8gtz_HvxEjaGlt823R_W1a8jGAxMJ4arz23.2wY.eFcHJYxd45mXBH8z6pKgDKpkmsw0M0FONNty3chPdg5uBzEEw7aB_FAxsMlG4QuAcM9KlYRQieV20lfRMLTISLL.UmWMVLtIpvBx6Y0YR8wlXKr3JoQN1zP3J51a_4eymb2xoKSIstYMv8nskISqTVVAn4iCVZiLVZTz4lBF7iTQpz21MD8O3Xjj3rnckVP9hXYPPVhQRGs7drMrNhuVYuZaWsdoYhGYl3BmFV19m.gFgNdREYHhnb8ixEy9jdXBLQlzSDzpxoXOd6Qll3FOmOvopt7m8.NYdVTmf8dGiWujwtJUuayoGiNO31cnB90R_MHa7t2xJOcB_nW8ilxJpregrskTjNTFitnQZT741lnPJ8Q.9yNrwITtQS.j_cLGweDk1IZf14KORTH3oTtXswjrFWdVRtQJB7FW3jly2J5Z8BEEyrTroENDYS1yY0P1VsOSu0xdnqBOaxpS_r5fYPbalgdvonok9MtMeo4YUDGKsbRGfSc2K34JzjlQ2fgWhDkKyXfyr2TxdEKLlXXeQ4YEPjnnLfHNWmsKW7dzAfRkHYYq0ZEec8NhxmrZuxmUQaf_zJy.s2Nf2Fi2SFJFf7oQff0nyt62ucOzPZvmt0r_xXYo\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9ac025b8bb623cd1\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/leaksight?__cf_chl_rt_tk=FTLMdWSt4r5yB_aJjb_xsjgI_bG8L76YnCOOGFD6PNk-1765405413-1.0.1.1-fSmE8VSp1doiydEPSENQTuOiy00Tko4gTu_STofn3Bs\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "intelvault": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279ac025b89b553cd1\u0027,cH: \u0027GpyE1eNGOJiNO1PsGh2.R.UFdPPZAxFCWs.E3fvOPTM-1765405413-1.2.1.1-ClLFTjD0.zn0LIaCT52UDho6ne8SEZ8_6QPYWbtkVKbuc0CAZWRWOyQXn8dNLprv\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/intelvault?__cf_chl_tk=9RC.hoiBCWDyZ5KxJ8UXw3d2AOmXUVbqD.25OpMrN_Q-1765405413-1.0.1.1-SSRfFz6ttncqHAKHRvYNHE3Zxu25YKtx3cbFvfJ1DhI\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765405413\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/intelvault?__cf_chl_f_tk=9RC.hoiBCWDyZ5KxJ8UXw3d2AOmXUVbqD.25OpMrN_Q-1765405413-1.0.1.1-SSRfFz6ttncqHAKHRvYNHE3Zxu25YKtx3cbFvfJ1DhI\\\u0022,md: \u0027G9zusLUTsvVtBeqBu5.dhqLYKUZg1Jn2.3yLalwyOuU-1765405413-1.2.1.1-aTMVlWKQBUML59pXqgxnmWpwaYf3IZkzlU2FVNBf2GLtjsSrsSkkOt3xibl9PB41QucWGxN.qVQUra.qrM4Mhp_le._bGJu7g41p2xpFtEQS4I04WbLGaHgNQOj2reLhNwO9_Acd6vmNKn2sw7n_BxWUPwx.AbsBVrLxVcBv8tppE.ouEP5GiJ75kyarPk1BnggIlrz5Pu9ehwWORm_jW.RH1IqMYEgrMSUf3wNELhB_.y6xpgK0ctYrKpvjGi94_xuVz7CsO0E_gYy6wo1I5849deYtepqhUqueDDr_wJTDRdIbnDa4.U7Ja6LKqtjluR_upsFmlRHoLz8vbjWTa4AnD7IEHrDuipgn2FKI9cuGCeo7RsKTWHsBu8jFwJAFinnzAFCAdjcGnhPkNtQWOuUHMcrevxY4cBx2cbLgwZT2Chu3IXkCKa4x33ZmAfcBDq9nTYQ6D.lLbI6a9J4UkDXK6aV4KDtjZIhbgAWzzGw1McA0wGOBhTt.pT_7pbMLiPFdIyk9h5aNpl1zYeiz2yFRy5FmSjQYmbQF0AoeqJQpUqpcrUrr.l.Y8.u3ls22nj4WxMMxsYv2Gk0GCL6JoMb9Tn759bmTWOGG3ZyHjNzMTkWv.O7_xo03gT5EKdQVap_FSSB7N_a2yFBoJyGU0E3JWCqWpKCs4rz2M7n4HOPEA4UnDNAgt6BmRmaawrto3bUmFm_t.Q9R3avXSAqbrhQclKOYK71UH30VZa62uHG47SLLQKIklvH5M5.80o8Awvtwi3jd9EHE7HG0bL2CtldmPvdUOZB.BCLXwU0oAEu6mWoSCcZcq99QPxjnFdEXoYU4mga2RN3MaHUPApXXwA\u0027,mdrd: \u0027PdBnPPhhw6IMly7aEYPi3C685vLabQ00qAFQJyMFv_4-1765405413-1.2.1.1-zC5ahltHQxFx7H.wIsIYIDQtJgUmjWT.dwMCFE1YQ2_NO.fCeC2seq.NyL4tw3DzAeB9w7vkMR5K9aVIB5HdM.yTChOiDDPg.dMmITA7JwUqS6InSV8piBSbFkqRC4pKegjEibGZd5XBU7XeCBKBe1s.g7gCDIWcQE1LXJm6rL0JHvgi7OUk9u.xOuO6PhVYaCoJLY4wbBc2Asubt3nBAm5xkcqJtYJaJWW8fgHQaKaGIKQ0pEbI9f2krKMblBmP.d808K0ABLm4XU25YXG67UtqRPnktq26SaciWebd0aeg3wcSG.VGTKHF0.sY_f5XFgwsoSVqcRtFZVnpu7YTVQpbIl_82HGanX5hgvO5dvWMKdmnqzQyXleHvonXnp.Ha_tEs5Cv_iiVO8vc1kqxVGnaK_384pIfPpajxImkCUV1ShR.x9YwCMyKit6fvM.65qA9C6MCiSn_1wcDioUxsaBR6vRQ4kHi.zHtCpDR7haHaX0cElz3hU93fUAtaGPM1SmywQ1XG4Byf2Ipf94285hr2nulbwk7i1Xcxi5vs7HNUlguNzw7pYKP_BjOleoyG4NVG.AeiOEyg7uI97rJVznc.XbZ4lWdj2nG9FZuK_IWUFCOrgWGyeUWDFhicjVBE6ldtLhSkm_Cx8wy6YxpFwtG0JNO0lonfErJNCyZHI9AB3T6bDAe6c2ykyHC3nzsHxIrUYxxZDW8mhk8rkCv8pJ1DY_kSp2wAZC7AfVZzBKCDc0ZQPAiIVdrvss.0EJ9BDyVLNdeEfkfyPwo6RMFq5qiha8WeTW3T4fD7M4qwWFUYRzk6LG6Bd0ONeSz38OGtMthfQQ0VngAZTVpB1RFdiNsR.CiADJ9GkRIUONf8KK8__7ta60vPe1dba6bWBzsgnqCerZRvlOYewu1qcLfb7_FOAywT9knzL7Nw68tCZsgvjWpJJLEXjqEyxlwIlOZg3GxcgNpUTtgUJNwY.q5mKn6bLjlpmS5X3nyeEuYQnMOlnYgNiWMf81YyAOQeUKuR.0BZxG5exUJEp1CfsNNWvpZ.1wqGi.2OwATnpezJI6u2J6feRXPpJg7Aa4tOLQ1rDv0nqVQRZR6AUbIZbJxVPBMF9xG51fE5VpPUbzQJ5fv8Cb.hNwaMpE4e8y_9xdJJFPmM17o4XOYY9Xt44DxujhmlptinfVawOmAMGKadsqQys2BnrirUpb3lcAUPjC5lxmWM_LlF149ecvkCa33aXdMXohac0Czke8jw9ui3HpDPWOUzDjdw_Bkx512EVQIrzEc1UPMhp064viQyUaZ_VYyatGiP0Jod.CzyQ_1AVMcTJs7Zp3K1sLo.cvrnHgZNfB4S.W9l82ix08Es4s_LWJBjGIok.MCWwSDp8fpkGlgIEvVD8wwi0RLHZ53t1Cl8jR1Me.2vXhY3pKvbjV_b9zDosSU6VCN1QeiALcm2Me9Tkae2OvkAKZmqmjRpoyakitYBLXcl2LjrqT_u7HAX_KAHRsmLPDJQqWau2wu.EKHx3g8wKeaS4v566EFa6RW4YpvKqxjJIQg.aJYeggcJK8ohMlYDMuG4kC52UzLO8_lLPoJiw4jC6u0iXbXZh7Qt6eXbCUi5zNfYv5zc676wQYo9ZI5RBxKKt5GYZmb71VQ_PSHnq8VPZ3JoVOgIkGk4SmVrvCi9_5Kxoa2QjIzZuhi1MSkGK1tlSiYwPx2ARVI1LfKMpq6sKd2tupZSbfjBcZaNSCg6cB3U0jJaKIY3NHa1DjjLQ_lZQEysCzavY8dKQnJFz3cAXArdZx2ZNJIx2JX8cnk2l0KqYGtxMrQFkjFB8eGtANNdoclJrxTzgJWgTrwxpAuZeO4Sl3un_9c8OOg.T6EQPfacP_Zu8OugWPnz5nKGtN0JjONXDiF5BC20KW4IBAmrZF70eVb852pwxnge6ioITIM7FQtJc.B9c9cZLZAMsiuT9wUzgJUo8imCNe.mTp_6upyynl8RkKXLHiroVpy3bk455Z7tGzdYgHh8iHQH799oi57mtryCpdmZhMzqHbHlwMtdtrL63_Y5eXRdVpMHQ94rLqFoYyhohZ1IKDVNvee_yq.07DpPjt5b8g98DShA40Kc_CeThP7\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9ac025b89b553cd1\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/intelvault?__cf_chl_rt_tk=9RC.hoiBCWDyZ5KxJ8UXw3d2AOmXUVbqD.25OpMrN_Q-1765405413-1.0.1.1-SSRfFz6ttncqHAKHRvYNHE3Zxu25YKtx3cbFvfJ1DhI\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "xkeyscore": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "stealer_logs_27_06_2025": [
+          {
+            "login": "Blazesonda066",
+            "password": "Blaze066",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "signup.euw.leagueoflegends.com/it/signup/index",
+            "url_domain": "leagueoflegends.com",
+            "url_full_domain": "signup.euw.leagueoflegends.com",
+            "url_path": "/it/signup/index",
+            "url_subdomain": "signup.euw"
+          },
+          {
+            "login": "Blazesonda066",
+            "password": "Blaze066",
+            "source_db": "stealer_logs_27_06_2025",
+            "url": "steamcommunity.com/openid/login",
+            "url_domain": "steamcommunity.com",
+            "url_full_domain": "steamcommunity.com",
+            "url_path": "/openid/login"
+          }
+        ],
+        "stealer_logs_28_06_2025": [
+          {
+            "login": "Blazesonda066",
+            "password": "Blaze066",
+            "source_db": "stealer_logs_28_06_2025",
+            "url": "store.steampowered.com/login/",
+            "url_domain": "steampowered.com",
+            "url_full_domain": "store.steampowered.com",
+            "url_path": "/login/",
+            "url_subdomain": "store"
+          },
+          {
+            "login": "Blazesonda066",
+            "password": "Aotebellissimo",
+            "source_db": "stealer_logs_28_06_2025",
+            "url": "dKranQB7c5H2WKHJF5rygyRh5-vrf7ZVODNX_XoJgJ5YncxgwK7vbH1kZrYCLmv68MEawe5nFA-sfKQk9mrbFQ==@tv.twitch.android.app/",
+            "url_domain": "android.app",
+            "url_full_domain": "tv.twitch.android.app",
+            "url_path": "/",
+            "url_subdomain": "tv.twitch"
+          }
+        ]
+      },
+      "size": 4,
+      "took": 186
+    }
+  },
+  "oathnet_breaches": {
+    "success": true,
+    "message": "KeyScore search completed successfully",
+    "data": {
+      "results": {
+        "unknown": [
+          {
+            "_version_": 1830909553337696300,
+            "discordid": "672561102755725333",
+            "id": "65b79b053a7d85ba",
+            "username": [
+              "blazesonda066"
+            ]
+          }
+        ]
+      },
+      "size": 1,
+      "took": 1729
+    }
+  },
+  "breachbase": {
+    "success": false,
+    "error": "KeyScore API error: 400 Bad Request - {\u0022error\u0022:\u0022OSINTdog API error (403): \\u003c!DOCTYPE html\\u003e\\u003chtml lang=\\\u0022en-US\\\u0022\\u003e\\u003chead\\u003e\\u003ctitle\\u003eJust a moment...\\u003c/title\\u003e\\u003cmeta http-equiv=\\\u0022Content-Type\\\u0022 content=\\\u0022text/html; charset=UTF-8\\\u0022\\u003e\\u003cmeta http-equiv=\\\u0022X-UA-Compatible\\\u0022 content=\\\u0022IE=Edge\\\u0022\\u003e\\u003cmeta name=\\\u0022robots\\\u0022 content=\\\u0022noindex,nofollow\\\u0022\\u003e\\u003cmeta name=\\\u0022viewport\\\u0022 content=\\\u0022width=device-width,initial-scale=1\\\u0022\\u003e\\u003cstyle\\u003e*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\\\u0022Segoe UI\\\u0022,Roboto,\\\u0022Helvetica Neue\\\u0022,Arial,\\\u0022Noto Sans\\\u0022,sans-serif,\\\u0022Apple Color Emoji\\\u0022,\\\u0022Segoe UI Emoji\\\u0022,\\\u0022Segoe UI Symbol\\\u0022,\\\u0022Noto Color Emoji\\\u0022}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width \\u003c= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width \\u003c= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(\\\u0022data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI\u002BPHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8\u002BPC9zdmc\u002B\\\u0022);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}\\u003c/style\\u003e\\u003cmeta http-equiv=\\\u0022refresh\\\u0022 content=\\\u0022360\\\u0022\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003cdiv class=\\\u0022main-wrapper\\\u0022 role=\\\u0022main\\\u0022\\u003e\\u003cdiv class=\\\u0022main-content\\\u0022\\u003e\\u003cnoscript\\u003e\\u003cdiv class=\\\u0022h2\\\u0022\\u003e\\u003cspan id=\\\u0022challenge-error-text\\\u0022\\u003eEnable JavaScript and cookies to continue\\u003c/span\\u003e\\u003c/div\\u003e\\u003c/noscript\\u003e\\u003c/div\\u003e\\u003c/div\\u003e\\u003cscript\\u003e(function(){window._cf_chl_opt = {cvId: \u00273\u0027,cZone: \u0027osintdog.com\u0027,cType: \u0027managed\u0027,cRay: \u00279ac025b81af33cd1\u0027,cH: \u0027lO7DqrpmPg3t5szxhovil9dzPCBA74QzvFVAm25.UVo-1765405413-1.2.1.1-HzVzNaHxspi_IoeHhuAcqKBZOUCZ9tHCmPVHMRJyr4Oh4SHatAlUG_B2FiwnbiTD\u0027,cUPMDTk:\\\u0022\\\\/api\\\\/breachbase?__cf_chl_tk=uBvuX7Zf4xZSk5ich5iu_yOa2QpiEroTCGDFKibf4ZI-1765405413-1.0.1.1-5VcufMf3LD1ZIrPfFXz0PuJd9eMs6dKY9bppFpCH9H0\\\u0022,cFPWv: \u0027g\u0027,cITimeS: \u00271765405413\u0027,cTplC:0,cTplV:5,cTplB: \u00270\u0027,fa:\\\u0022\\\\/api\\\\/breachbase?__cf_chl_f_tk=uBvuX7Zf4xZSk5ich5iu_yOa2QpiEroTCGDFKibf4ZI-1765405413-1.0.1.1-5VcufMf3LD1ZIrPfFXz0PuJd9eMs6dKY9bppFpCH9H0\\\u0022,md: \u0027Iq7xl53rdpMXWavCeRh_PkDa8KcbxiR1eeShRhS8eGw-1765405413-1.2.1.1-lDD_lPHTItMaRFqa9eCDkPUFI1PHI1u6196J9AiprzPYz7t7BMNRfqkl3Frw11MSMyLfVnW1YdtwWiFj2BIzCVi7aMwNmmLQNGp9S.lxjXX4wfg3mCI.VNKm4H3c_6HJYCi7uYiLzhYARGc8SRNWl0WLjKiqEOHywN4bgOwNM96uT5zRqb9z3kvyvQ9GGsdIFTUjFxpbxBgnsHB6OLgxel2uSfrVdHN24fzw8VPXsBuBuBDk.T8jn03NDkeGICqkP_If9XHRO11l89feiNDLot6Bchxuo_Wk7tuuT3Dh7MGojtfQFcB0OkB_Ua8Xk1zOBhsTHX0wh0Ipaod2deUon9SKV1EUMA8gvSQu5rc73b.BteAQdWBNm5n6XH4ZUuSVXHC52Uwh4Cu1fLgQioLuOSX7IS0_yDaWpcRsNiWP1Kg3mMeMqoNWlrNwm2KKq9yfCSwwgNJo3nD2oiRIzSK5i5NKrnit9GvzHxryBQltRXkH2d17vCJRp3xPJD6XoLAimdV7GpvgV6MxJD8aYQxxnyVX18QkL0BCOZmYH9WGjdi7bbEA67gkKe.PRKulOtILoVK8AINFHZhlPKRpCBeRuuYqkTc_NDNDVah_52eM4JAGEIplIRzNnpGvHrHFDA8XkdTyVEv5bmF.Oj3jnUrRDv.wNPXhN_quJj3j8UPdYTeOR.oHDO_iz5Top0m_ofO63HZSoOKI.1Sx1qcgpz6JLz_Ahg4a1hduaO3zNtX1jrfVSVYq4GYdFp_1huJ92X8yvcaCDjaFHt6qg02NMDDt6fUZx4Ob7uRr3.fMYDw0yfZvyvr47caDO0m5P0o5CqkfjPyg6r.cgHIGKpwsrAKvYA\u0027,mdrd: \u0027ZHIfXwcBd5jlGF5rf5Vx3_k5QKfGA8pkjjcgn1hNXV4-1765405413-1.2.1.1-lC.Lo5x3WNM9MZWiksIz7IAz.lRULbcGkP0O0BRKikFGGdBRomZ9M6ruBYhzVYGyc_2anvsVZCdmRBBW.YidMp2CMblEaBmYM_FB3o1ezjaizVRcRmwaTZO3vTL__R7nuSpfytwduJBYb5N3vcB27tjv4e06ohzmUMcMtCVp__3BlfDshIWsYInQ78mpmwpxCIWL7WKKMZ02yXDpjPXgxhkpXpTYELoBg_7.ul7kETN2.GXVKobub0eiujpGGz0s8CQLenSCi3oH9Iimb.GNBm22tR4elu.sEB5s7JFaQ31Zotcx8dgDuxCmsdjDy8NSzE8ISrZraML4Rc9u9Rax5wHMV6ODhAnbpQ56Hp7_G7IynJ7tFCwE_rw91mFwePQLchf_hA3tHMwYcBzMG5nbzhd7KLbp.pUxEQ3gk2etLe1qEyT5jWd5HdURSSIz1KjtlDZdzhwgpGo1UvIo2O8paqXEbyV9bDR.2wTOM.waXXsZsrVO0UPXX6Sy7NwZGrNxnrSTD5QebKTRteFWS6BqVi56Uwx4R0fYPbI7vzfoWbgffPfvJQBw7tMI.aLSRAnmnp5CLMgZwKfMqy6ng3mv.eCNYYlf3b1Hb_hQjBTFho_WhCgaQvKe8_Nrmvxfc7kZ03VPIp_rHWxYWvPUSYX8AFZDJfAw9abQtI7_8kQNMq6Ljok41YxieYOKdoWBrFnTR3cvSTbcHS5oaaye2vBLWB0vBOAb8oVlmSps5z3X5DQSpWkCea_JSuFUGMQLrz3ZcHbcMqzoTKiJNj1u65zJMxpesrQHR7pTlWBC1yq_3Bm3OMk.DcdtPLfoBkwe9VlK25qzRmliqrFlchGPRIM2bmH1TBO3mZe_JDLpRWYicsMunNwesKXt_p19lyxxSi4Z4EO5w2EBye7ZHbdABGQZvH3wKHMSW7z_yOPRRg9qwzECwLFpeoQCprM2FcuFvYbYbd3ELlRUSg3famntBXcw8e1FMXns0zCXMd9bqg5mUoQ08UNkVBL9ky8CTKxYcqi2ltDXFFMLZX0ZxtHysl447PF25ltSxKf3tn_0KmT6IHt9X4bk.0mLhDgSUHB56xOodl8lnJ2xCMpl4hSsFBusZZZzOJ0OEmmdhBsNqszXWtnm8_qTtrl18oQ3JgcCZAEzP9Yyt4sirI6SKXVAcnJz5zbuk4I94axt7k3MswKz7WTVVSkEREZD6uGAG2qmyv9bn9hzlGmpFTZtyS73.1xw9yRCKndBOtqDk8SCpxoQLaYSisSw0soOGI1ux5Ti0d6RUqxvcI6j3X8q3eU8w5G8Dy1iu7Suw9yAWpduMJ47XlM06kFaLijF2Co7MN.TiV8N_mHIbHIJk0kg7I3jw9y0BHuR5lswHI4ZBQ70CXE7s9fHSsTrvs1hl9m.cP9wsDE0szwELWOtfLNqvkil1aWiyv2QTQHZD__cvagi23Kc.y1QC686QEv3PfY7pqiJQ4Z1j9djvbrgCeMYaxWDKABAL1R08QvkisoBvvM95Wfyd0uQu1gpKBGwjAVoseFuAhhE0Ex6LlGjWOZ8NTDalUhiE_A2_ZUtmfHu9cSovQIM1x3DeOJ94of0gibQpFwkg_1St65PkYLQfttJL2vKFdbwwvjjk.hAkzGcif67bTSHlKQvUWRjzVIVf.HmjAkFdokb65vBXNSJ9COLjIMpEMYBNMtMnViC9OPu_rwKkpW_zjnFijAyfdCqS30t1f7HTe18p7oKCRBHaSapSOXkXqRFrq1iGXDW_tOzfcBHm823sRJRYn_oE3REu.lmhUlw7tLde5rxmft7mLHN1GJ73VXEE0dk166Wsi2jlC_U43C2QDePSz4L3cKxQ98nWmfX3cclY1bkyZ50EMHWHHKbVCSmBV0H6_WRFKKu82qGGEkToWVp7KppmMRAXnFqOKtM3L9qoJEokcvoLF8sZTJYiE.k00Ib44Y6GYtclG_412e17Iu7fozoIAm4hRCEkD0Cz8FGVUlui6Acx_dhB7GewiHW0x.0glvXrU6m.esIm5292hSFYCtwtHiLNGji29jnFvd9yyf.B_fkmaPJKcnjYnHOBDAk5k4FRlBGprKY_j4diZK6maomMz7r1AOsv6oLPd0F\u0027,};var a = document.createElement(\u0027script\u0027);a.src = \u0027/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9ac025b81af33cd1\u0027;window._cf_chl_opt.cOgUHash = location.hash === \u0027\u0027 \\u0026\\u0026 location.href.indexOf(\u0027#\u0027) !== -1 ? \u0027#\u0027 : location.hash;window._cf_chl_opt.cOgUQuery = location.search === \u0027\u0027 \\u0026\\u0026 location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf(\u0027?\u0027) !== -1 ? \u0027?\u0027 : location.search;if (window.history \\u0026\\u0026 window.history.replaceState) {var ogU = location.pathname \u002B window._cf_chl_opt.cOgUQuery \u002B window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\\\u0022\\\\/api\\\\/breachbase?__cf_chl_rt_tk=uBvuX7Zf4xZSk5ich5iu_yOa2QpiEroTCGDFKibf4ZI-1765405413-1.0.1.1-5VcufMf3LD1ZIrPfFXz0PuJd9eMs6dKY9bppFpCH9H0\\\u0022\u002B window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName(\u0027head\u0027)[0].appendChild(a);}());\\u003c/script\\u003e\\u003c/body\\u003e\\u003c/html\\u003e. Visit https://docs.keysco.re/ for more information.\u0022}"
+  },
+  "inf0sec_leaks": {
+    "success": true,
+    "data": {
+      "success": true,
+      "credit": "Lookup made by https://osintdog.com",
+      "service": "INF0SEC Leaks",
+      "results": {
+        "success": true,
+        "time_taken": "0.33s",
+        "count": 0,
+        "results": []
+      }
+    },
+    "results_count": 0,
+    "timestamp": "2025-12-10T22:23:33.587Z"
+  },
+  "crowsint": {
+    "success": true,
+    "data": {
+      "query": "Blazesonda066",
+      "searchType": "username",
+      "username": "Blazesonda066",
+      "ipAddress": "N/A",
+      "country": "N/A",
+      "city": "N/A",
+      "isp": "N/A",
+      "emails": [],
+      "passwords": [],
+      "sources": [],
+      "allIPs": [],
+      "totalBreaches": 0,
+      "ipCount": 0
+    },
+    "timestamp": "2025-12-10T22:23:33.298Z"
+  },
+  "inf0sec": {
+    "success": true,
+    "data": {
+      "success": true,
+      "credit": "Lookup made by https://osintdog.com",
+      "service": "INF0SEC Username",
+      "results": {
+        "success": true,
+        "time_taken": "0.17s",
+        "count": 0,
+        "results": {
+          "github": []
+        }
+      }
+    },
+    "results_count": 0,
+    "timestamp": "2025-12-10T22:23:33.444Z"
+  }
+}
